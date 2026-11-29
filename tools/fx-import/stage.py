@@ -14,7 +14,7 @@ from PIL import Image
 
 FIRST_SLOT = 128
 SLOT_COUNT = 64
-RUNTIME = Path(__file__).resolve().parent / "runtime" / "dd2_fx_import.lua"
+RUNTIME = Path(__file__).resolve().parent / "runtime"
 
 
 def quantity(value, label, low, high):
@@ -153,7 +153,8 @@ def stage(manifest, output, ffmpeg):
         (data / "effects.json").write_text(json.dumps(effects, ensure_ascii=False), encoding="utf-8")
         autorun = overlay / "reframework/autorun"
         autorun.mkdir()
-        copyfile(RUNTIME, autorun / RUNTIME.name)
+        for script in ("dd2_fx_import.lua", "dd2_fx_volume.lua"):
+            copyfile(RUNTIME / script, autorun / script)
         overlay.rename(output)
     print(f"Staged {len(assets)} assets and {len(effects)} effects in {output}")
 

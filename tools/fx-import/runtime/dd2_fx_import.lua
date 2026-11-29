@@ -1,5 +1,6 @@
 local folder = "coh-direct-fx/"
 local effects = json.load_file(folder .. "imports/effects.json")
+local game_volume = require("dd2_fx_volume")
 local selected, distance = 1, 3.0
 local queued, active, alternate
 local voice = 0
@@ -78,17 +79,19 @@ re.on_frame(function()
     local mode = active.ignore_depth and 2 or (depth(-0.5) > depth(-400) and 1 or 0)
     local packets, pending = {}, false
     local elapsed = time - active.starts
+    local volume
     for index, cue in ipairs(active.cues) do
         if elapsed < cue.at + cue.duration then
             pending = true
             if elapsed >= cue.at then
                 if cue.kind == "sound" then
+                    volume = volume or game_volume()
                     if not active.voices[index] then
                         voice = voice % 16000000 + 1
                         active.voices[index] = voice
                     end
                     packets[#packets + 1] = string.pack("<I4I4fff", protocol(cue.slot), 3,
-                        active.voices[index], cue.gain, cue.loop and 1 or 0) .. string.rep("\0", 68)
+                        active.voices[index], cue.gain * volume, cue.loop and 1 or 0) .. string.rep("\0", 68)
                 else
                     packets[#packets + 1] = draw_packet(cue, active.origin, world, view,
                         mode, (elapsed - cue.at) / cue.duration)

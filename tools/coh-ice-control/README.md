@@ -1,6 +1,6 @@
 # Homecoming powers and effects in Dragon’s Dogma 2
 
-This is the Homecoming adapter for the [DD2 FX importer](../fx-import/README.md). Lua reads Homecoming’s original FX event, particle, and behavior records and sends timed draw and sound requests. The shared Direct3D 12 ReShade add-on renders geometry, particles, and decals using the original textures. XAudio2 plays the sound cues from locally decoded PCM. DD2 handles combat and status effects.
+This is the Homecoming adapter for the [DD2 FX importer](../fx-import/README.md). Lua reads Homecoming’s original FX event, particle, and behavior records and sends timed draw and sound requests. The shared Direct3D 12 ReShade add-on renders geometry, particles, and decals using the original textures. XAudio2 plays the sound cues from locally decoded PCM at DD2’s Master and SFX volume levels, with 6 dB of headroom. DD2 handles combat and status effects.
 
 ## What works
 

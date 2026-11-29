@@ -47,4 +47,5 @@ $scripts = @(
     "ddon_reborn_coh_power_catalog.lua"
 )
 foreach ($script in $scripts) { Copy-Item -LiteralPath "$payload/$script" -Destination $autorun }
+Copy-Item -LiteralPath "$PSScriptRoot/../fx-import/runtime/dd2_fx_volume.lua" -Destination $autorun
 Write-Output "Staged the DD2 overlay in $stage"

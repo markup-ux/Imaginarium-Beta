@@ -7,6 +7,7 @@ local function load_file(name)
 end
 
 local fx = require("coh_direct_fx")
+local game_volume = require("dd2_fx_volume")
 local direct_ice = require("coh_direct_ice_root")
 local catalog = fx.open_catalog(load_file("fxinfo.bin"), "effects")
 local mesh_effects = {
@@ -245,6 +246,7 @@ local function append_particles(camera, packets, time)
     local view = camera:call("get_ViewProjMatrix")
     local projection = camera:call("get_ProjectionMatrix")
     local listener = world[3]
+    local volume
     local function draw(entry, point, size, opacity)
         if #packets >= 256 then return end
         local shape = {scale = size, flat = entry.flat, rotation = point.rotation, tint = {1, 1, 1, opacity}}
@@ -252,8 +254,9 @@ local function append_particles(camera, packets, time)
     end
     local function play(id, voice, gain, loop)
         if #packets >= 256 or gain <= 0 then return end
+        volume = volume or game_volume()
         packets[#packets + 1] = string.pack("<I4I4fff", ((0x30 + id) << 24) | 0x465843, 3,
-            voice, gain, loop and 1 or 0) .. string.rep("\0", 68)
+            voice, gain * volume, loop and 1 or 0) .. string.rep("\0", 68)
     end
     for index = #previews, 1, -1 do
         local preview = previews[index]
