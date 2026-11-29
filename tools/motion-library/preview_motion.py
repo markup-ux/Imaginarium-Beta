@@ -21,6 +21,12 @@ CHAINS = (
     ("Left leg", ("Hip", "L_Leg_Upper", "L_Leg_Lower", "L_Leg_Ankle")),
 )
 ROLES = list(dict.fromkeys(role for _, chain in CHAINS for role in chain))
+FINGER_CHAINS = tuple(
+    (f"{label} {digit.lower()} finger", (f"{side}_Arm_Hand",) +
+     tuple(f"{side}_Hand_{digit}F_{segment}" for segment in range(1, 4)))
+    for side, label in (("R", "Right"), ("L", "Left"))
+    for digit in ("Thumb", "Index", "Middle", "Ring", "Pinky")
+)
 
 
 def world_matrices(locals_, parents):
@@ -134,15 +140,20 @@ def target_pose(joints, motion, source_feet=None, *, limb_targets=None):
 
 
 def render_data(label, pose, indices):
-    positions = pose[..., :3, 3][:, [indices[role] for role in ROLES]]
+    fingers = [(label, chain) for label, chain in FINGER_CHAINS if all(role in indices for role in chain)]
+    roles = ROLES + [role for _, chain in fingers for role in chain[1:]]
+    positions = pose[..., :3, 3][:, [indices[role] for role in roles]]
     grip = pose[:, indices["R_PropA"], :3, :]
     root = pose[:, indices["root"], :3, 3]
-    return {
+    view = {
         "label": label,
         "positions": np.round(positions, 5).tolist(),
         "grip": np.round(grip, 5).tolist(),
         "root": np.round(root, 5).tolist(),
     }
+    if fingers:
+        view["chains"] = [[label, [roles.index(role) for role in chain]] for label, chain in (*CHAINS, *fingers)]
+    return view
 
 
 def scene_html(label, fps, frames, views, skeletal=True, *, heading="", note="", transition=None, stages=None, times=None, effect=None, world=False):

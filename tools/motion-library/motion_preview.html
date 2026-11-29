@@ -839,10 +839,11 @@ __GEOMANCER_SCRIPT__</script>
     if (!points) return;
     for (const [label, chain] of (view.chains ?? data.chains)) {
       const color = label.startsWith('Right') ? '#ffbd71' : label.startsWith('Left') ? '#83c9ff' : '#d6dce8';
-      for (let i = 1; i < chain.length; i++) line(points[chain[i - 1]], points[chain[i]], color, 3.2);
+      const finger = label.endsWith(' finger');
+      for (let i = 1; i < chain.length; i++) line(points[chain[i - 1]], points[chain[i]], color, finger ? 1.4 : 3.2);
       ctx.fillStyle = color;
       for (const i of chain) {
-        ctx.beginPath(); ctx.arc(...project(points[i]), 3.3, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(...project(points[i]), finger ? 1.7 : 3.3, 0, Math.PI * 2); ctx.fill();
       }
     }
     if (view.grip) {

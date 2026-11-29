@@ -16,7 +16,7 @@ from scipy.spatial.transform import Rotation
 from preview_coh import (BONES, BODY_LABELS, FACING, SOURCE, frame_view, limb_alignment,
                          native_parts, pose, relaxed_finger_tracks)
 from preview_ffxi import dd2_underwear, motion_keys
-from preview_motion import CHAINS, ROLES, scene_html, target_pose
+from preview_motion import scene_html, target_pose
 
 
 ROOT = Path(__file__).resolve().parent
@@ -480,7 +480,6 @@ def dd2_comparison(library, body, source_rig, bind, source_frames, title, source
     view.pop("between_palms", None)
     view.pop("equipment", None)
     view["root"] = (source_displacement * scale).round(5).tolist()
-    view["chains"] = [[name, [ROLES.index(role) for role in chain]] for name, chain in CHAINS]
     frame_view(view, geometry, [])
     return view
 

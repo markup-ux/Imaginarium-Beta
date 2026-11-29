@@ -6,7 +6,7 @@ import numpy as np
 from scipy.spatial.transform import Rotation
 
 from preview_mesh import Part, packed_mesh, skin_vertices
-from preview_motion import CHAINS, ROLES, target_pose, world_matrices
+from preview_motion import target_pose, world_matrices
 from preview_ffxi import motion_keys
 from viewer_materials import Material
 
@@ -284,5 +284,4 @@ def target_view(library, gender, title, info, bind, world, names, mapped, floor)
         return library.dd2_reference(gender), False
     view = library.dd2_model_view(gender, motion, f"DD2 retarget · {gender.title()}")
     view["root"] = root.round(5).tolist()
-    view["chains"] = [[name, [ROLES.index(role) for role in chain]] for name, chain in CHAINS]
     return view, True
