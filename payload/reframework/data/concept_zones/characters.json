@@ -1,0 +1,281 @@
+{
+  "models": [
+    {
+      "path": "concept_zones/main/characters/skeletalmeshactor_3_posed",
+      "name": "Emote_Stomp_M2 / SkeletalMeshComponent0",
+      "position": [
+        5.706305535366822,
+        0.3816259642758416,
+        73.91257179938464
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "clip": 1,
+      "source_motion": "concept_zones/main/characters/skeletalmeshactor_3.motlist",
+      "source_mesh": "concept_zones/main/characters/skeletalmeshactor_3"
+    },
+    {
+      "path": "concept_zones/main/characters/skeletalmeshactor_1_posed",
+      "name": "SelectScreen_Idle / SkeletalMeshComponent0",
+      "position": [
+        15.382445806168764,
+        15.271491510416194,
+        -127.54485141684889
+      ],
+      "rotation": [
+        0,
+        -0.99619472,
+        0,
+        0.0871557519
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "clip": 1,
+      "source_motion": "concept_zones/main/characters/skeletalmeshactor_1.motlist",
+      "source_mesh": "concept_zones/main/characters/skeletalmeshactor_1"
+    },
+    {
+      "path": "concept_zones/main/characters/skeletalmeshactor_6",
+      "name": "randomness_Anim / SkeletalMeshComponent0",
+      "position": [
+        -4.234668650483645,
+        16.493522495170538,
+        -452.8937048388985
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion": "concept_zones/main/characters/skeletalmeshactor_6.motlist",
+      "clip": 1
+    },
+    {
+      "path": "concept_zones/main/characters/m_med_nrw_body",
+      "name": "BP_ThirdPersonCharacter / CharacterMesh0",
+      "position": [
+        -180.2465086563135,
+        9.483345717060905,
+        -356.9547574076516
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        6.083978937480238e-09
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "path": "concept_zones/main/characters/m_med_nrw_shs_runningshoes",
+      "name": "BP_ThirdPersonCharacter / Feet",
+      "position": [
+        -180.2465086563135,
+        9.483345717060905,
+        -356.9547574076516
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        6.083978937480238e-09
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "path": "concept_zones/main/characters/m_med_nrw_top_crewneckt_nrm",
+      "name": "BP_ThirdPersonCharacter / Torso",
+      "position": [
+        -180.2465086563135,
+        9.483345717060905,
+        -356.9547574076516
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        6.083978937480238e-09
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "path": "concept_zones/main/characters/m_med_nrw_btm_jeans_nrm",
+      "name": "BP_ThirdPersonCharacter / Legs",
+      "position": [
+        -180.2465086563135,
+        9.483345717060905,
+        -356.9547574076516
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        6.083978937480238e-09
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "path": "concept_zones/main/characters/elio_facemesh",
+      "name": "BP_ThirdPersonCharacter / Face",
+      "position": [
+        -180.2465086563135,
+        9.483345717060905,
+        -356.9547574076516
+      ],
+      "rotation": [
+        0,
+        1.0,
+        0,
+        6.083978937480238e-09
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "path": "concept_zones/main/characters/m_med_nrw_body",
+      "name": "BP_ThirdPersonCharacter2 / CharacterMesh0",
+      "position": [
+        -478.2003228234574,
+        100.78699429124836,
+        -164.42796100917138
+      ],
+      "rotation": [
+        0,
+        0.9806824340450945,
+        0,
+        0.19560665519196688
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "path": "concept_zones/main/characters/m_med_nrw_shs_runningshoes",
+      "name": "BP_ThirdPersonCharacter2 / Feet",
+      "position": [
+        -478.2003228234574,
+        100.78699429124836,
+        -164.42796100917138
+      ],
+      "rotation": [
+        0,
+        0.9806824340450945,
+        0,
+        0.19560665519196688
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "path": "concept_zones/main/characters/m_med_nrw_top_crewneckt_nrm",
+      "name": "BP_ThirdPersonCharacter2 / Torso",
+      "position": [
+        -478.2003228234574,
+        100.78699429124836,
+        -164.42796100917138
+      ],
+      "rotation": [
+        0,
+        0.9806824340450945,
+        0,
+        0.19560665519196688
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "path": "concept_zones/main/characters/m_med_nrw_btm_jeans_nrm",
+      "name": "BP_ThirdPersonCharacter2 / Legs",
+      "position": [
+        -478.2003228234574,
+        100.78699429124836,
+        -164.42796100917138
+      ],
+      "rotation": [
+        0,
+        0.9806824340450945,
+        0,
+        0.19560665519196688
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "path": "concept_zones/main/characters/elio_facemesh",
+      "name": "BP_ThirdPersonCharacter2 / Face",
+      "position": [
+        -478.2003228234574,
+        100.78699429124836,
+        -164.42796100917138
+      ],
+      "rotation": [
+        0,
+        0.9806824340450945,
+        0,
+        0.19560665519196688
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "name": "Main lower walk",
+      "map": "Main",
+      "x": -75,
+      "y": 13.56131911,
+      "z": -360
+    }
+  ]
+}

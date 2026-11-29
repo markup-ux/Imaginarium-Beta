@@ -1,0 +1,28 @@
+{
+  "bolt_size": 1.7999999523162842,
+  "boulder_size": 1.0,
+  "colors": {
+    "Magick Bolt": {
+      "overall": {
+        "x": 0.3534732758998871,
+        "y": 0.7489610314369202,
+        "z": 0.7831858396530151
+      }
+    }
+  },
+  "desired_bolts": 3,
+  "desired_boulders": 7,
+  "desired_glacies": 5,
+  "desired_lightning": 10,
+  "desired_orbs": 10,
+  "desired_rocks": 0,
+  "enabled": true,
+  "fire_size": 70,
+  "glacies_size": 0.8500000238418579,
+  "lightning_size": 1.940000057220459,
+  "orb_size": 1,
+  "rain_radius": 8.800000190734863,
+  "rock_size": 1.0,
+  "selected_style": 1,
+  "version": 1
+}

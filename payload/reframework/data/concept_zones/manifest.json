@@ -1,0 +1,4261 @@
+{
+  "maps": {
+    "Main": {
+      "parts": [
+        {
+          "name": "main_surface_000",
+          "min_x": -2992.0996,
+          "min_z": 1687.6196,
+          "max_x": -2676.1033,
+          "max_z": 2238.0493,
+          "path": "concept_zones/main/main_surface_000"
+        },
+        {
+          "name": "main_surface_001",
+          "min_x": -2868.8606,
+          "min_z": 1704.547,
+          "max_x": -2704.085,
+          "max_z": 2186.453,
+          "path": "concept_zones/main/main_surface_001"
+        },
+        {
+          "name": "main_surface_002",
+          "min_x": -2737.5144,
+          "min_z": 1901.21,
+          "max_x": -2503.6858,
+          "max_z": 1996.9781,
+          "path": "concept_zones/main/main_surface_002"
+        },
+        {
+          "name": "main_surface_003",
+          "min_x": -2737.5144,
+          "min_z": 1730.3401,
+          "max_x": -2140.0225,
+          "max_z": 2003.4417,
+          "path": "concept_zones/main/main_surface_003"
+        },
+        {
+          "name": "main_surface_004",
+          "min_x": -2735.6426,
+          "min_z": 1040.1323,
+          "max_x": -2035.325,
+          "max_z": 2001.7319,
+          "path": "concept_zones/main/main_surface_004"
+        },
+        {
+          "name": "main_surface_005",
+          "min_x": -2500.0024,
+          "min_z": 1826.0504,
+          "max_x": -2283.262,
+          "max_z": 1944.2025,
+          "path": "concept_zones/main/main_surface_005",
+          "material_path": "concept_zones/main/main_surface_005_refined.mdf2",
+          "water_materials": {
+            "concept": "concept_zones/main/main_surface_005_water_concept_refined.mdf2",
+            "dd2": "concept_zones/main/main_surface_005_water_dd2_refined.mdf2"
+          },
+          "mesh_path": "concept_zones/main/main_surface_005_watervertex.mesh"
+        },
+        {
+          "name": "main_surface_006",
+          "min_x": -2303.9792,
+          "min_z": 1808.8253,
+          "max_x": -2225.4277,
+          "max_z": 1843.1039,
+          "path": "concept_zones/main/main_surface_006",
+          "material_path": "concept_zones/main/main_surface_006_refined.mdf2"
+        },
+        {
+          "name": "main_surface_007",
+          "min_x": -2307.4473,
+          "min_z": 1040.1356,
+          "max_x": -2037.761,
+          "max_z": 1903.7587,
+          "path": "concept_zones/main/main_surface_007"
+        },
+        {
+          "name": "main_surface_008",
+          "min_x": -620.365,
+          "min_z": -36.427307,
+          "max_x": -600.32794,
+          "max_z": 12.900314,
+          "path": "concept_zones/main/main_surface_008"
+        },
+        {
+          "name": "main_surface_009",
+          "min_x": -392.45084,
+          "min_z": -505.39688,
+          "max_x": -383.06912,
+          "max_z": -447.24863,
+          "path": "concept_zones/main/main_surface_009",
+          "material_path": "concept_zones/main/main_surface_009_refined.mdf2",
+          "water_materials": {
+            "concept": "concept_zones/main/main_surface_009_water_concept_refined.mdf2",
+            "dd2": "concept_zones/main/main_surface_009_water_dd2_refined.mdf2"
+          },
+          "mesh_path": "concept_zones/main/main_surface_009_watervertex.mesh"
+        },
+        {
+          "name": "main_surface_010",
+          "min_x": -392.45084,
+          "min_z": -450.63547,
+          "max_x": -389.064,
+          "max_z": -447.24863,
+          "path": "concept_zones/main/main_surface_010"
+        },
+        {
+          "name": "main_surface_011",
+          "min_x": -392.37183,
+          "min_z": -450.55646,
+          "max_x": -389.143,
+          "max_z": -447.32764,
+          "path": "concept_zones/main/main_surface_011"
+        },
+        {
+          "name": "main_surface_012",
+          "min_x": -392.24323,
+          "min_z": -450.2212,
+          "max_x": -391.20444,
+          "max_z": -449.18683,
+          "path": "concept_zones/main/main_surface_012"
+        },
+        {
+          "name": "main_surface_013",
+          "min_x": -392.37183,
+          "min_z": -450.55646,
+          "max_x": -389.143,
+          "max_z": -447.5524,
+          "path": "concept_zones/main/main_surface_013"
+        },
+        {
+          "name": "main_surface_014",
+          "min_x": -392.82452,
+          "min_z": -451.00916,
+          "max_x": -389.1744,
+          "max_z": -447.35513,
+          "path": "concept_zones/main/main_surface_014"
+        },
+        {
+          "name": "main_surface_015",
+          "min_x": -392.82452,
+          "min_z": -451.00916,
+          "max_x": -388.6903,
+          "max_z": -448.94205,
+          "path": "concept_zones/main/main_surface_015"
+        },
+        {
+          "name": "main_surface_016",
+          "min_x": -392.82452,
+          "min_z": -449.09314,
+          "max_x": -388.6903,
+          "max_z": -446.87494,
+          "path": "concept_zones/main/main_surface_016"
+        },
+        {
+          "name": "main_surface_017",
+          "min_x": -392.82452,
+          "min_z": -448.94205,
+          "max_x": -388.6903,
+          "max_z": -446.87494,
+          "path": "concept_zones/main/main_surface_017"
+        },
+        {
+          "name": "main_surface_018",
+          "min_x": -608.29584,
+          "min_z": -235.06998,
+          "max_x": -213.6094,
+          "max_z": -26.626083,
+          "path": "concept_zones/main/main_surface_018",
+          "material_path": "concept_zones/main/main_surface_018_refined.mdf2"
+        },
+        {
+          "name": "main_surface_019",
+          "min_x": -654.7316,
+          "min_z": -246.08128,
+          "max_x": -193.22672,
+          "max_z": 173.06377,
+          "path": "concept_zones/main/main_surface_019",
+          "material_path": "concept_zones/main/main_surface_019_refined.mdf2"
+        },
+        {
+          "name": "main_surface_020",
+          "min_x": -516.79004,
+          "min_z": -98.80571,
+          "max_x": -421.64258,
+          "max_z": 109.43675,
+          "path": "concept_zones/main/main_surface_020"
+        },
+        {
+          "name": "main_surface_021",
+          "min_x": -347.43848,
+          "min_z": -368.48465,
+          "max_x": -244.771,
+          "max_z": -265.05164,
+          "path": "concept_zones/main/main_surface_021"
+        },
+        {
+          "name": "main_surface_022",
+          "min_x": -501.43994,
+          "min_z": -232.15247,
+          "max_x": -213.6094,
+          "max_z": -26.731384,
+          "path": "concept_zones/main/main_surface_022"
+        },
+        {
+          "name": "main_surface_023",
+          "min_x": -550.7765,
+          "min_z": -58.989952,
+          "max_x": -210.05017,
+          "max_z": -40.534554,
+          "path": "concept_zones/main/main_surface_023"
+        },
+        {
+          "name": "main_surface_024",
+          "min_x": -183.05624,
+          "min_z": -423.68518,
+          "max_x": -165.96341,
+          "max_z": -371.0206,
+          "path": "concept_zones/main/main_surface_024",
+          "material_path": "concept_zones/main/main_surface_024_refined.mdf2"
+        },
+        {
+          "name": "main_surface_025",
+          "min_x": -248.53818,
+          "min_z": -391.73822,
+          "max_x": -60.344658,
+          "max_z": -154.18567,
+          "path": "concept_zones/main/main_surface_025",
+          "material_path": "concept_zones/main/main_surface_025_refined.mdf2",
+          "water_materials": {
+            "concept": "concept_zones/main/main_surface_025_water_concept_refined.mdf2",
+            "dd2": "concept_zones/main/main_surface_025_water_dd2_refined.mdf2"
+          },
+          "mesh_path": "concept_zones/main/main_surface_025_watervertex.mesh"
+        },
+        {
+          "name": "main_surface_026",
+          "min_x": -189.21751,
+          "min_z": -369.31442,
+          "max_x": -172.8654,
+          "max_z": -361.44864,
+          "path": "concept_zones/main/main_surface_026",
+          "material_path": "concept_zones/main/main_surface_026_refined.mdf2"
+        },
+        {
+          "name": "main_surface_027",
+          "min_x": -190.0137,
+          "min_z": -371.0043,
+          "max_x": -169.47919,
+          "max_z": -359.6823,
+          "path": "concept_zones/main/main_surface_027",
+          "material_path": "concept_zones/main/main_surface_027_refined.mdf2"
+        },
+        {
+          "name": "main_surface_028",
+          "min_x": -189.89061,
+          "min_z": -370.5389,
+          "max_x": -167.58752,
+          "max_z": -357.7963,
+          "path": "concept_zones/main/main_surface_028",
+          "material_path": "concept_zones/main/main_surface_028_refined.mdf2"
+        },
+        {
+          "name": "main_surface_029",
+          "min_x": -193.2221,
+          "min_z": -364.9133,
+          "max_x": -189.16725,
+          "max_z": -361.64697,
+          "path": "concept_zones/main/main_surface_029",
+          "material_path": "concept_zones/main/main_surface_029_refined.mdf2"
+        },
+        {
+          "name": "main_surface_030",
+          "min_x": -195.0406,
+          "min_z": -362.06647,
+          "max_x": -191.867,
+          "max_z": -361.63373,
+          "path": "concept_zones/main/main_surface_030",
+          "material_path": "concept_zones/main/main_surface_030_refined.mdf2"
+        },
+        {
+          "name": "main_surface_031",
+          "min_x": -196.54306,
+          "min_z": -363.13538,
+          "max_x": -193.6877,
+          "max_z": -361.64706,
+          "path": "concept_zones/main/main_surface_031",
+          "material_path": "concept_zones/main/main_surface_031_refined.mdf2"
+        },
+        {
+          "name": "main_surface_032",
+          "min_x": -197.55583,
+          "min_z": -364.83432,
+          "max_x": -195.43697,
+          "max_z": -362.2186,
+          "path": "concept_zones/main/main_surface_032",
+          "material_path": "concept_zones/main/main_surface_032_refined.mdf2"
+        },
+        {
+          "name": "main_surface_033",
+          "min_x": -197.99033,
+          "min_z": -367.1457,
+          "max_x": -196.85808,
+          "max_z": -363.58066,
+          "path": "concept_zones/main/main_surface_033",
+          "material_path": "concept_zones/main/main_surface_033_refined.mdf2"
+        },
+        {
+          "name": "main_surface_034",
+          "min_x": -197.99731,
+          "min_z": -367.297,
+          "max_x": -188.85168,
+          "max_z": -365.75992,
+          "path": "concept_zones/main/main_surface_034",
+          "material_path": "concept_zones/main/main_surface_034_refined.mdf2"
+        },
+        {
+          "name": "main_surface_035",
+          "min_x": -189.00919,
+          "min_z": -369.37222,
+          "max_x": -170.43983,
+          "max_z": -365.92062,
+          "path": "concept_zones/main/main_surface_035",
+          "material_path": "concept_zones/main/main_surface_035_refined.mdf2"
+        },
+        {
+          "name": "main_surface_036",
+          "min_x": -188.12071,
+          "min_z": -368.37228,
+          "max_x": -160.40549,
+          "max_z": -362.2622,
+          "path": "concept_zones/main/main_surface_036",
+          "material_path": "concept_zones/main/main_surface_036_refined.mdf2"
+        },
+        {
+          "name": "main_surface_037",
+          "min_x": -164.42126,
+          "min_z": -364.9133,
+          "max_x": -160.38121,
+          "max_z": -361.59833,
+          "path": "concept_zones/main/main_surface_037",
+          "material_path": "concept_zones/main/main_surface_037_refined.mdf2"
+        },
+        {
+          "name": "main_surface_038",
+          "min_x": -166.25455,
+          "min_z": -362.04565,
+          "max_x": -163.07124,
+          "max_z": -361.58447,
+          "path": "concept_zones/main/main_surface_038",
+          "material_path": "concept_zones/main/main_surface_038_refined.mdf2"
+        },
+        {
+          "name": "main_surface_039",
+          "min_x": -167.75703,
+          "min_z": -363.13538,
+          "max_x": -164.90164,
+          "max_z": -361.64706,
+          "path": "concept_zones/main/main_surface_039",
+          "material_path": "concept_zones/main/main_surface_039_refined.mdf2"
+        },
+        {
+          "name": "main_surface_040",
+          "min_x": -168.7698,
+          "min_z": -364.83432,
+          "max_x": -166.65094,
+          "max_z": -362.2186,
+          "path": "concept_zones/main/main_surface_040",
+          "material_path": "concept_zones/main/main_surface_040_refined.mdf2"
+        },
+        {
+          "name": "main_surface_041",
+          "min_x": -169.20428,
+          "min_z": -367.1457,
+          "max_x": -168.07205,
+          "max_z": -363.58066,
+          "path": "concept_zones/main/main_surface_041",
+          "material_path": "concept_zones/main/main_surface_041_refined.mdf2"
+        },
+        {
+          "name": "main_surface_042",
+          "min_x": -169.21127,
+          "min_z": -367.297,
+          "max_x": -160.06564,
+          "max_z": -365.75992,
+          "path": "concept_zones/main/main_surface_042",
+          "material_path": "concept_zones/main/main_surface_042_refined.mdf2"
+        },
+        {
+          "name": "main_surface_043",
+          "min_x": -199.31265,
+          "min_z": -380.73428,
+          "max_x": -157.74794,
+          "max_z": -359.3201,
+          "path": "concept_zones/main/main_surface_043",
+          "material_path": "concept_zones/main/main_surface_043_refined.mdf2",
+          "water_materials": {
+            "concept": "concept_zones/main/main_surface_043_water_concept_refined.mdf2",
+            "dd2": "concept_zones/main/main_surface_043_water_dd2_refined.mdf2"
+          },
+          "mesh_path": "concept_zones/main/main_surface_043_watervertex.mesh"
+        },
+        {
+          "name": "main_surface_044",
+          "min_x": -184.92932,
+          "min_z": -383.99838,
+          "max_x": -173.0559,
+          "max_z": -361.07318,
+          "path": "concept_zones/main/main_surface_044",
+          "material_path": "concept_zones/main/main_surface_044_refined.mdf2",
+          "water_materials": {
+            "concept": "concept_zones/main/main_surface_044_concept_water_atlas_pillar_hd.mdf2",
+            "dd2": "concept_zones/main/main_surface_044_water_dd2_refined.mdf2"
+          },
+          "mesh_path": "concept_zones/main/main_surface_044_watervertex.mesh",
+          "water_fallbacks": {
+            "concept": "concept_zones/main/main_surface_044_concept_water_atlas.mdf2"
+          },
+          "base_water_materials": {
+            "concept": "concept_zones/main/main_surface_044_concept_water_atlas.mdf2"
+          },
+          "water_animations": {
+            "concept_zones/main/main_surface_044_concept_water_atlas_pillar_hd.mdf2": {
+              "Concept_0007": "project_water_pillar_hd_atlas"
+            },
+            "concept_zones/main/main_surface_044_concept_water_atlas.mdf2": {
+              "Concept_0007": "project_water_pillar_atlas"
+            }
+          }
+        },
+        {
+          "name": "main_surface_045",
+          "min_x": -182.74704,
+          "min_z": -382.011,
+          "max_x": -175.22609,
+          "max_z": -378.02975,
+          "path": "concept_zones/main/main_surface_045",
+          "material_path": "concept_zones/main/main_surface_045_refined.mdf2"
+        },
+        {
+          "name": "main_surface_046",
+          "min_x": -198.80984,
+          "min_z": -210.57425,
+          "max_x": -122.08485,
+          "max_z": -154.77425,
+          "path": "concept_zones/main/main_surface_046",
+          "material_path": "concept_zones/main/main_surface_046_refined.mdf2"
+        },
+        {
+          "name": "main_surface_047",
+          "min_x": -192.50983,
+          "min_z": -135.19925,
+          "max_x": -166.99484,
+          "max_z": -115.1743,
+          "path": "concept_zones/main/main_surface_047"
+        },
+        {
+          "name": "main_surface_048",
+          "min_x": -400.74432,
+          "min_z": -699.3365,
+          "max_x": 213.89563,
+          "max_z": -99.33649,
+          "path": "concept_zones/main/main_surface_048",
+          "water_materials": {
+            "concept": "concept_zones/main/main_surface_048_water_concept_refined.mdf2",
+            "dd2": "concept_zones/main/main_surface_048_water_dd2_refined.mdf2"
+          },
+          "mesh_path": "concept_zones/main/main_surface_048_watervertex.mesh"
+        },
+        {
+          "name": "main_surface_049",
+          "min_x": -59.088623,
+          "min_z": -398.8618,
+          "max_x": -34.06463,
+          "max_z": -379.6439,
+          "path": "concept_zones/main/main_surface_049",
+          "material_path": "concept_zones/main/main_surface_049_refined.mdf2"
+        },
+        {
+          "name": "main_surface_050",
+          "min_x": -61.629482,
+          "min_z": -401.31128,
+          "max_x": -32.020737,
+          "max_z": -377.42322,
+          "path": "concept_zones/main/main_surface_050",
+          "material_path": "concept_zones/main/main_surface_050_refined.mdf2"
+        },
+        {
+          "name": "main_surface_051",
+          "min_x": -6.057293,
+          "min_z": -454.74216,
+          "max_x": -0.9927261,
+          "max_z": -450.08316,
+          "path": "concept_zones/main/main_surface_051",
+          "material_path": "concept_zones/main/main_surface_051_refined.mdf2"
+        },
+        {
+          "name": "main_surface_052",
+          "min_x": -6.057293,
+          "min_z": -454.74216,
+          "max_x": -0.9927261,
+          "max_z": -449.67758,
+          "path": "concept_zones/main/main_surface_052"
+        },
+        {
+          "name": "main_surface_053",
+          "min_x": -5.939108,
+          "min_z": -454.62396,
+          "max_x": -1.1109111,
+          "max_z": -449.79578,
+          "path": "concept_zones/main/main_surface_053",
+          "material_path": "concept_zones/main/main_surface_053_refined.mdf2"
+        },
+        {
+          "name": "main_surface_054",
+          "min_x": -5.7468467,
+          "min_z": -451.8438,
+          "max_x": -4.1934853,
+          "max_z": -450.29712,
+          "path": "concept_zones/main/main_surface_054",
+          "material_path": "concept_zones/main/main_surface_054_refined.mdf2"
+        },
+        {
+          "name": "main_surface_055",
+          "min_x": -5.939108,
+          "min_z": -454.28787,
+          "max_x": -1.1109111,
+          "max_z": -449.79578,
+          "path": "concept_zones/main/main_surface_055",
+          "material_path": "concept_zones/main/main_surface_055_refined.mdf2"
+        },
+        {
+          "name": "main_surface_056",
+          "min_x": -6.6160946,
+          "min_z": -454.58286,
+          "max_x": -1.1578662,
+          "max_z": -449.11877,
+          "path": "concept_zones/main/main_surface_056",
+          "material_path": "concept_zones/main/main_surface_056_refined.mdf2"
+        },
+        {
+          "name": "main_surface_057",
+          "min_x": -6.6160946,
+          "min_z": -452.20987,
+          "max_x": -0.43392444,
+          "max_z": -449.11877,
+          "path": "concept_zones/main/main_surface_057"
+        },
+        {
+          "name": "main_surface_058",
+          "min_x": -6.6160946,
+          "min_z": -455.30096,
+          "max_x": -0.43392444,
+          "max_z": -451.98392,
+          "path": "concept_zones/main/main_surface_058"
+        },
+        {
+          "name": "main_surface_059",
+          "min_x": -6.6160946,
+          "min_z": -455.30096,
+          "max_x": -0.43392444,
+          "max_z": -452.20987,
+          "path": "concept_zones/main/main_surface_059"
+        },
+        {
+          "name": "main_surface_060",
+          "min_x": -251.00995,
+          "min_z": -658.7743,
+          "max_x": 216.99045,
+          "max_z": -82.77425,
+          "path": "concept_zones/main/main_surface_060",
+          "material_path": "concept_zones/main/main_surface_060_refined.mdf2"
+        },
+        {
+          "name": "main_surface_061",
+          "min_x": -251.00986,
+          "min_z": -629.97424,
+          "max_x": 209.79013,
+          "max_z": -96.99423,
+          "path": "concept_zones/main/main_surface_061",
+          "material_path": "concept_zones/main/main_surface_061_refined.mdf2"
+        },
+        {
+          "name": "main_surface_062",
+          "min_x": -266.06482,
+          "min_z": -659.391,
+          "max_x": 217.6723,
+          "max_z": -67.943695,
+          "path": "concept_zones/main/main_surface_062",
+          "material_path": "concept_zones/main/main_surface_062_refined.mdf2"
+        },
+        {
+          "name": "main_surface_063",
+          "min_x": -174.67749,
+          "min_z": -549.7041,
+          "max_x": 111.000374,
+          "max_z": -96.23851,
+          "path": "concept_zones/main/main_surface_063"
+        },
+        {
+          "name": "main_surface_064",
+          "min_x": -277.43793,
+          "min_z": -463.29266,
+          "max_x": 105.3368,
+          "max_z": -55.182495,
+          "path": "concept_zones/main/main_surface_064"
+        },
+        {
+          "name": "main_surface_065",
+          "min_x": -262.01575,
+          "min_z": -646.02484,
+          "max_x": 228.2536,
+          "max_z": -75.934204,
+          "path": "concept_zones/main/main_surface_065",
+          "material_path": "concept_zones/main/main_surface_065_refined.mdf2"
+        },
+        {
+          "name": "main_surface_066",
+          "min_x": -204.20984,
+          "min_z": -617.1493,
+          "max_x": 200.56512,
+          "max_z": -75.934204,
+          "path": "concept_zones/main/main_surface_066",
+          "material_path": "concept_zones/main/main_surface_066_refined.mdf2"
+        },
+        {
+          "name": "main_surface_067",
+          "min_x": -245.9195,
+          "min_z": -615.6898,
+          "max_x": 215.94739,
+          "max_z": -100.857254,
+          "path": "concept_zones/main/main_surface_067"
+        },
+        {
+          "name": "main_surface_068",
+          "min_x": -71.60015,
+          "min_z": -365.85175,
+          "max_x": -55.08836,
+          "max_z": -351.68127,
+          "path": "concept_zones/main/main_surface_068"
+        },
+        {
+          "name": "main_surface_069",
+          "min_x": -5.7532682,
+          "min_z": -284.87238,
+          "max_x": -0.13875008,
+          "max_z": -280.1368,
+          "path": "concept_zones/main/main_surface_069",
+          "material_path": "concept_zones/main/main_surface_069_refined.mdf2"
+        },
+        {
+          "name": "main_surface_070",
+          "min_x": -5.842367,
+          "min_z": -284.63275,
+          "max_x": -0.1436944,
+          "max_z": -280.10815,
+          "path": "concept_zones/main/main_surface_070",
+          "material_path": "concept_zones/main/main_surface_070_refined.mdf2"
+        },
+        {
+          "name": "main_surface_071",
+          "min_x": -5.789369,
+          "min_z": -284.90216,
+          "max_x": -0.18489456,
+          "max_z": -280.31873,
+          "path": "concept_zones/main/main_surface_071",
+          "material_path": "concept_zones/main/main_surface_071_refined.mdf2"
+        },
+        {
+          "name": "main_surface_072",
+          "min_x": -4.8529983,
+          "min_z": -284.84534,
+          "max_x": -0.47086453,
+          "max_z": -279.57404,
+          "path": "concept_zones/main/main_surface_072",
+          "material_path": "concept_zones/main/main_surface_072_refined.mdf2"
+        },
+        {
+          "name": "main_surface_073",
+          "min_x": -6.3166895,
+          "min_z": -285.55273,
+          "max_x": 0.031868577,
+          "max_z": -278.61346,
+          "path": "concept_zones/main/main_surface_073",
+          "material_path": "concept_zones/main/main_surface_073_refined.mdf2"
+        },
+        {
+          "name": "main_surface_074",
+          "min_x": -6.28486,
+          "min_z": -285.564,
+          "max_x": 0.04633069,
+          "max_z": -278.01443,
+          "path": "concept_zones/main/main_surface_074",
+          "material_path": "concept_zones/main/main_surface_074_refined.mdf2"
+        },
+        {
+          "name": "main_surface_075",
+          "min_x": -6.280589,
+          "min_z": -284.64597,
+          "max_x": 0.030391097,
+          "max_z": -278.03394,
+          "path": "concept_zones/main/main_surface_075",
+          "material_path": "concept_zones/main/main_surface_075_refined.mdf2"
+        },
+        {
+          "name": "main_surface_076",
+          "min_x": -86.47,
+          "min_z": -337.3546,
+          "max_x": -34.415733,
+          "max_z": -291.33157,
+          "path": "concept_zones/main/main_surface_076",
+          "material_path": "concept_zones/main/main_surface_076_refined.mdf2"
+        },
+        {
+          "name": "main_surface_077",
+          "min_x": -43.017246,
+          "min_z": -305.6982,
+          "max_x": -35.406506,
+          "max_z": -297.02145,
+          "path": "concept_zones/main/main_surface_077",
+          "material_path": "concept_zones/main/main_surface_077_refined.mdf2"
+        },
+        {
+          "name": "main_surface_078",
+          "min_x": -42.95649,
+          "min_z": -305.77432,
+          "max_x": -34.942158,
+          "max_z": -296.9185,
+          "path": "concept_zones/main/main_surface_078",
+          "material_path": "concept_zones/main/main_surface_078_refined.mdf2"
+        },
+        {
+          "name": "main_surface_079",
+          "min_x": -43.026905,
+          "min_z": -305.878,
+          "max_x": -34.936005,
+          "max_z": -296.81754,
+          "path": "concept_zones/main/main_surface_079",
+          "material_path": "concept_zones/main/main_surface_079_refined.mdf2"
+        },
+        {
+          "name": "main_surface_080",
+          "min_x": -42.90188,
+          "min_z": -305.72876,
+          "max_x": -35.051056,
+          "max_z": -296.9749,
+          "path": "concept_zones/main/main_surface_080",
+          "material_path": "concept_zones/main/main_surface_080_refined.mdf2"
+        },
+        {
+          "name": "main_surface_081",
+          "min_x": -42.889286,
+          "min_z": -305.6217,
+          "max_x": -35.531242,
+          "max_z": -297.00497,
+          "path": "concept_zones/main/main_surface_081",
+          "material_path": "concept_zones/main/main_surface_081_refined.mdf2"
+        },
+        {
+          "name": "main_surface_082",
+          "min_x": -42.30108,
+          "min_z": -305.6972,
+          "max_x": -35.11201,
+          "max_z": -297.2279,
+          "path": "concept_zones/main/main_surface_082",
+          "material_path": "concept_zones/main/main_surface_082_refined.mdf2"
+        },
+        {
+          "name": "main_surface_083",
+          "min_x": -42.9144,
+          "min_z": -305.70352,
+          "max_x": -35.163437,
+          "max_z": -297.00256,
+          "path": "concept_zones/main/main_surface_083",
+          "material_path": "concept_zones/main/main_surface_083_refined.mdf2"
+        },
+        {
+          "name": "main_surface_084",
+          "min_x": -42.9144,
+          "min_z": -305.71686,
+          "max_x": -35.09485,
+          "max_z": -296.9992,
+          "path": "concept_zones/main/main_surface_084",
+          "material_path": "concept_zones/main/main_surface_084_refined.mdf2"
+        },
+        {
+          "name": "main_surface_085",
+          "min_x": -42.944202,
+          "min_z": -305.7093,
+          "max_x": -35.160816,
+          "max_z": -296.97354,
+          "path": "concept_zones/main/main_surface_085",
+          "material_path": "concept_zones/main/main_surface_085_refined.mdf2"
+        },
+        {
+          "name": "main_surface_086",
+          "min_x": -42.972496,
+          "min_z": -305.78723,
+          "max_x": -35.022556,
+          "max_z": -296.951,
+          "path": "concept_zones/main/main_surface_086",
+          "material_path": "concept_zones/main/main_surface_086_refined.mdf2"
+        },
+        {
+          "name": "main_surface_087",
+          "min_x": -42.662876,
+          "min_z": -305.2468,
+          "max_x": -35.41497,
+          "max_z": -297.61438,
+          "path": "concept_zones/main/main_surface_087",
+          "material_path": "concept_zones/main/main_surface_087_refined.mdf2"
+        },
+        {
+          "name": "main_surface_088",
+          "min_x": -76.29936,
+          "min_z": -376.10065,
+          "max_x": -52.52223,
+          "max_z": -354.59677,
+          "path": "concept_zones/main/main_surface_088",
+          "material_path": "concept_zones/main/main_surface_088_refined.mdf2"
+        },
+        {
+          "name": "main_surface_089",
+          "min_x": -96.70093,
+          "min_z": -372.14722,
+          "max_x": -63.100758,
+          "max_z": -335.89398,
+          "path": "concept_zones/main/main_surface_089",
+          "material_path": "concept_zones/main/main_surface_089_refined.mdf2"
+        },
+        {
+          "name": "main_surface_090",
+          "min_x": -115.10154,
+          "min_z": -359.0626,
+          "max_x": -72.05135,
+          "max_z": -319.86063,
+          "path": "concept_zones/main/main_surface_090",
+          "material_path": "concept_zones/main/main_surface_090_refined.mdf2"
+        },
+        {
+          "name": "main_surface_091",
+          "min_x": -76.94946,
+          "min_z": -347.86627,
+          "max_x": -65.533455,
+          "max_z": -335.0739,
+          "path": "concept_zones/main/main_surface_091",
+          "material_path": "concept_zones/main/main_surface_091_refined.mdf2"
+        },
+        {
+          "name": "main_surface_092",
+          "min_x": -102.18979,
+          "min_z": -393.45953,
+          "max_x": -46.95253,
+          "max_z": -324.60175,
+          "path": "concept_zones/main/main_surface_092",
+          "material_path": "concept_zones/main/main_surface_092_refined.mdf2"
+        },
+        {
+          "name": "main_surface_093",
+          "min_x": -104.45743,
+          "min_z": -386.0695,
+          "max_x": -48.448887,
+          "max_z": -337.68704,
+          "path": "concept_zones/main/main_surface_093",
+          "material_path": "concept_zones/main/main_surface_093_refined.mdf2"
+        },
+        {
+          "name": "main_surface_094",
+          "min_x": -116.10717,
+          "min_z": -361.06744,
+          "max_x": -69.35052,
+          "max_z": -317.62442,
+          "path": "concept_zones/main/main_surface_094",
+          "material_path": "concept_zones/main/main_surface_094_refined.mdf2"
+        },
+        {
+          "name": "main_surface_095",
+          "min_x": -118.065956,
+          "min_z": -393.98593,
+          "max_x": -45.522236,
+          "max_z": -323.31964,
+          "path": "concept_zones/main/main_surface_095",
+          "material_path": "concept_zones/main/main_surface_095_refined.mdf2"
+        },
+        {
+          "name": "main_surface_096",
+          "min_x": -22.618744,
+          "min_z": -271.35797,
+          "max_x": -15.254471,
+          "max_z": -264.11432,
+          "path": "concept_zones/main/main_surface_096",
+          "material_path": "concept_zones/main/main_surface_096_refined.mdf2"
+        },
+        {
+          "name": "main_surface_097",
+          "min_x": -23.170954,
+          "min_z": -271.9346,
+          "max_x": -14.709629,
+          "max_z": -263.82166,
+          "path": "concept_zones/main/main_surface_097",
+          "material_path": "concept_zones/main/main_surface_097_refined.mdf2"
+        },
+        {
+          "name": "main_surface_098",
+          "min_x": -23.239777,
+          "min_z": -271.99707,
+          "max_x": -14.7485075,
+          "max_z": -263.52054,
+          "path": "concept_zones/main/main_surface_098",
+          "material_path": "concept_zones/main/main_surface_098_refined.mdf2"
+        },
+        {
+          "name": "main_surface_099",
+          "min_x": -23.271605,
+          "min_z": -272.05295,
+          "max_x": -14.706791,
+          "max_z": -263.43433,
+          "path": "concept_zones/main/main_surface_099"
+        },
+        {
+          "name": "main_surface_100",
+          "min_x": -23.148285,
+          "min_z": -271.9068,
+          "max_x": -14.827105,
+          "max_z": -263.55777,
+          "path": "concept_zones/main/main_surface_100",
+          "material_path": "concept_zones/main/main_surface_100_refined.mdf2"
+        },
+        {
+          "name": "main_surface_101",
+          "min_x": -23.119358,
+          "min_z": -271.82968,
+          "max_x": -14.849763,
+          "max_z": -263.7988,
+          "path": "concept_zones/main/main_surface_101",
+          "material_path": "concept_zones/main/main_surface_101_refined.mdf2"
+        },
+        {
+          "name": "main_surface_102",
+          "min_x": -22.63161,
+          "min_z": -271.44894,
+          "max_x": -15.173479,
+          "max_z": -263.56607,
+          "path": "concept_zones/main/main_surface_102",
+          "material_path": "concept_zones/main/main_surface_102_refined.mdf2"
+        },
+        {
+          "name": "main_surface_103",
+          "min_x": -23.130589,
+          "min_z": -271.8393,
+          "max_x": -14.846279,
+          "max_z": -263.56387,
+          "path": "concept_zones/main/main_surface_103",
+          "material_path": "concept_zones/main/main_surface_103_refined.mdf2"
+        },
+        {
+          "name": "main_surface_104",
+          "min_x": -23.130589,
+          "min_z": -271.8452,
+          "max_x": -14.844603,
+          "max_z": -263.54376,
+          "path": "concept_zones/main/main_surface_104",
+          "material_path": "concept_zones/main/main_surface_104_refined.mdf2"
+        },
+        {
+          "name": "main_surface_105",
+          "min_x": -23.148323,
+          "min_z": -271.8646,
+          "max_x": -14.827832,
+          "max_z": -263.55978,
+          "path": "concept_zones/main/main_surface_105",
+          "material_path": "concept_zones/main/main_surface_105_refined.mdf2"
+        },
+        {
+          "name": "main_surface_106",
+          "min_x": -23.201103,
+          "min_z": -271.9165,
+          "max_x": -14.778013,
+          "max_z": -263.47455,
+          "path": "concept_zones/main/main_surface_106",
+          "material_path": "concept_zones/main/main_surface_106_refined.mdf2"
+        },
+        {
+          "name": "main_surface_107",
+          "min_x": -110.04639,
+          "min_z": -332.7062,
+          "max_x": -14.99218,
+          "max_z": -264.17932,
+          "path": "concept_zones/main/main_surface_107",
+          "material_path": "concept_zones/main/main_surface_107_refined.mdf2"
+        },
+        {
+          "name": "main_surface_108",
+          "min_x": -4.254016,
+          "min_z": -283.98593,
+          "max_x": -1.3635359,
+          "max_z": -281.0936,
+          "path": "concept_zones/main/main_surface_108",
+          "material_path": "concept_zones/main/main_surface_108_refined.mdf2"
+        },
+        {
+          "name": "main_surface_109",
+          "min_x": -121.63485,
+          "min_z": -167.37427,
+          "max_x": -121.40984,
+          "max_z": -163.77426,
+          "path": "concept_zones/main/main_surface_109"
+        },
+        {
+          "name": "main_surface_110",
+          "min_x": -6.1091156,
+          "min_z": -234.6642,
+          "max_x": -4.326304,
+          "max_z": -233.0577,
+          "path": "concept_zones/main/main_surface_110",
+          "material_path": "concept_zones/main/main_surface_110_refined.mdf2"
+        },
+        {
+          "name": "main_surface_111",
+          "min_x": -5.7042313,
+          "min_z": -234.11165,
+          "max_x": -5.6304917,
+          "max_z": -233.9199,
+          "path": "concept_zones/main/main_surface_111",
+          "material_path": "concept_zones/main/main_surface_111_refined.mdf2"
+        },
+        {
+          "name": "main_surface_112",
+          "min_x": -6.3102236,
+          "min_z": -234.92027,
+          "max_x": -4.4515924,
+          "max_z": -233.26941,
+          "path": "concept_zones/main/main_surface_112",
+          "material_path": "concept_zones/main/main_surface_112_refined.mdf2"
+        },
+        {
+          "name": "main_surface_113",
+          "min_x": -5.662097,
+          "min_z": -234.86243,
+          "max_x": -5.0619135,
+          "max_z": -234.3071,
+          "path": "concept_zones/main/main_surface_113",
+          "material_path": "concept_zones/main/main_surface_113_refined.mdf2"
+        },
+        {
+          "name": "main_surface_114",
+          "min_x": -6.6499443,
+          "min_z": -234.93478,
+          "max_x": -4.1002016,
+          "max_z": -230.05504,
+          "path": "concept_zones/main/main_surface_114",
+          "material_path": "concept_zones/main/main_surface_114_refined.mdf2"
+        },
+        {
+          "name": "main_surface_115",
+          "min_x": -5.9505353,
+          "min_z": -230.7626,
+          "max_x": -5.1056657,
+          "max_z": -230.35007,
+          "path": "concept_zones/main/main_surface_115",
+          "material_path": "concept_zones/main/main_surface_115_refined.mdf2"
+        },
+        {
+          "name": "main_surface_116",
+          "min_x": -6.727236,
+          "min_z": -232.0709,
+          "max_x": -3.682263,
+          "max_z": -224.64627,
+          "path": "concept_zones/main/main_surface_116",
+          "material_path": "concept_zones/main/main_surface_116_refined.mdf2"
+        },
+        {
+          "name": "main_surface_117",
+          "min_x": -6.39028,
+          "min_z": -226.18924,
+          "max_x": -4.629624,
+          "max_z": -225.57231,
+          "path": "concept_zones/main/main_surface_117",
+          "material_path": "concept_zones/main/main_surface_117_refined.mdf2"
+        },
+        {
+          "name": "main_surface_118",
+          "min_x": -7.2677712,
+          "min_z": -228.38853,
+          "max_x": -3.4128375,
+          "max_z": -218.9662,
+          "path": "concept_zones/main/main_surface_118",
+          "material_path": "concept_zones/main/main_surface_118_refined.mdf2"
+        },
+        {
+          "name": "main_surface_119",
+          "min_x": -4.678622,
+          "min_z": -221.97984,
+          "max_x": -3.7677884,
+          "max_z": -221.81047,
+          "path": "concept_zones/main/main_surface_119",
+          "material_path": "concept_zones/main/main_surface_119_refined.mdf2"
+        },
+        {
+          "name": "main_surface_120",
+          "min_x": -7.9895086,
+          "min_z": -223.83743,
+          "max_x": -2.579632,
+          "max_z": -218.88544,
+          "path": "concept_zones/main/main_surface_120",
+          "material_path": "concept_zones/main/main_surface_120_refined.mdf2"
+        },
+        {
+          "name": "main_surface_121",
+          "min_x": -6.078176,
+          "min_z": -222.1975,
+          "max_x": -3.31415,
+          "max_z": -219.59927,
+          "path": "concept_zones/main/main_surface_121",
+          "material_path": "concept_zones/main/main_surface_121_refined.mdf2"
+        },
+        {
+          "name": "main_surface_122",
+          "min_x": -7.9522314,
+          "min_z": -223.88899,
+          "max_x": -2.5196798,
+          "max_z": -213.72021,
+          "path": "concept_zones/main/main_surface_122",
+          "material_path": "concept_zones/main/main_surface_122_refined.mdf2"
+        },
+        {
+          "name": "main_surface_123",
+          "min_x": -6.4282026,
+          "min_z": -213.89343,
+          "max_x": -5.342077,
+          "max_z": -213.21692,
+          "path": "concept_zones/main/main_surface_123",
+          "material_path": "concept_zones/main/main_surface_123_refined.mdf2"
+        },
+        {
+          "name": "main_surface_124",
+          "min_x": -9.627255,
+          "min_z": -217.06938,
+          "max_x": -0.81986904,
+          "max_z": -210.08897,
+          "path": "concept_zones/main/main_surface_124",
+          "material_path": "concept_zones/main/main_surface_124_refined.mdf2"
+        },
+        {
+          "name": "main_surface_125",
+          "min_x": -4.9158306,
+          "min_z": -218.0712,
+          "max_x": -4.553269,
+          "max_z": -214.37135,
+          "path": "concept_zones/main/main_surface_125",
+          "material_path": "concept_zones/main/main_surface_125_refined.mdf2"
+        },
+        {
+          "name": "main_surface_126",
+          "min_x": -9.328354,
+          "min_z": -218.17001,
+          "max_x": -0.7010026,
+          "max_z": -209.88882,
+          "path": "concept_zones/main/main_surface_126",
+          "material_path": "concept_zones/main/main_surface_126_refined.mdf2"
+        },
+        {
+          "name": "main_surface_127",
+          "min_x": -9.298607,
+          "min_z": -218.24232,
+          "max_x": -0.6788082,
+          "max_z": -209.85982,
+          "path": "concept_zones/main/main_surface_127",
+          "material_path": "concept_zones/main/main_surface_127_refined.mdf2"
+        },
+        {
+          "name": "main_surface_128",
+          "min_x": -6.2316723,
+          "min_z": -234.74214,
+          "max_x": -4.2169557,
+          "max_z": -233.04448,
+          "path": "concept_zones/main/main_surface_128",
+          "material_path": "concept_zones/main/main_surface_128_refined.mdf2"
+        },
+        {
+          "name": "main_surface_129",
+          "min_x": -6.3639817,
+          "min_z": -234.79738,
+          "max_x": -5.3074064,
+          "max_z": -233.30353,
+          "path": "concept_zones/main/main_surface_129",
+          "material_path": "concept_zones/main/main_surface_129_refined.mdf2"
+        },
+        {
+          "name": "main_surface_130",
+          "min_x": -6.8313227,
+          "min_z": -234.99176,
+          "max_x": -3.9186463,
+          "max_z": -229.82542,
+          "path": "concept_zones/main/main_surface_130",
+          "material_path": "concept_zones/main/main_surface_130_refined.mdf2"
+        },
+        {
+          "name": "main_surface_131",
+          "min_x": -6.763964,
+          "min_z": -230.7156,
+          "max_x": -5.209794,
+          "max_z": -229.38826,
+          "path": "concept_zones/main/main_surface_131",
+          "material_path": "concept_zones/main/main_surface_131_refined.mdf2"
+        },
+        {
+          "name": "main_surface_132",
+          "min_x": -6.71452,
+          "min_z": -231.72935,
+          "max_x": -3.9308012,
+          "max_z": -229.27892,
+          "path": "concept_zones/main/main_surface_132",
+          "material_path": "concept_zones/main/main_surface_132_refined.mdf2"
+        },
+        {
+          "name": "main_surface_133",
+          "min_x": -6.222565,
+          "min_z": -230.7805,
+          "max_x": -4.6733093,
+          "max_z": -230.1665,
+          "path": "concept_zones/main/main_surface_133",
+          "material_path": "concept_zones/main/main_surface_133_refined.mdf2"
+        },
+        {
+          "name": "main_surface_134",
+          "min_x": -6.720247,
+          "min_z": -232.00731,
+          "max_x": -4.1413302,
+          "max_z": -229.95969,
+          "path": "concept_zones/main/main_surface_134",
+          "material_path": "concept_zones/main/main_surface_134_refined.mdf2"
+        },
+        {
+          "name": "main_surface_135",
+          "min_x": -6.5155964,
+          "min_z": -230.2976,
+          "max_x": -5.718755,
+          "max_z": -229.74588,
+          "path": "concept_zones/main/main_surface_135",
+          "material_path": "concept_zones/main/main_surface_135_refined.mdf2"
+        },
+        {
+          "name": "main_surface_136",
+          "min_x": -6.772505,
+          "min_z": -231.5419,
+          "max_x": -3.6884503,
+          "max_z": -224.6186,
+          "path": "concept_zones/main/main_surface_136",
+          "material_path": "concept_zones/main/main_surface_136_refined.mdf2"
+        },
+        {
+          "name": "main_surface_137",
+          "min_x": -6.5119724,
+          "min_z": -226.22166,
+          "max_x": -4.632138,
+          "max_z": -225.46608,
+          "path": "concept_zones/main/main_surface_137",
+          "material_path": "concept_zones/main/main_surface_137_refined.mdf2"
+        },
+        {
+          "name": "main_surface_138",
+          "min_x": -6.4846725,
+          "min_z": -228.3386,
+          "max_x": -3.7121077,
+          "max_z": -224.42937,
+          "path": "concept_zones/main/main_surface_138",
+          "material_path": "concept_zones/main/main_surface_138_refined.mdf2"
+        },
+        {
+          "name": "main_surface_139",
+          "min_x": -5.9259005,
+          "min_z": -228.19733,
+          "max_x": -5.493091,
+          "max_z": -227.4447,
+          "path": "concept_zones/main/main_surface_139",
+          "material_path": "concept_zones/main/main_surface_139_refined.mdf2"
+        },
+        {
+          "name": "main_surface_140",
+          "min_x": -6.710429,
+          "min_z": -228.51572,
+          "max_x": -3.331398,
+          "max_z": -224.55031,
+          "path": "concept_zones/main/main_surface_140",
+          "material_path": "concept_zones/main/main_surface_140_refined.mdf2"
+        },
+        {
+          "name": "main_surface_141",
+          "min_x": -6.8780603,
+          "min_z": -226.23424,
+          "max_x": -3.2930138,
+          "max_z": -218.91821,
+          "path": "concept_zones/main/main_surface_141",
+          "material_path": "concept_zones/main/main_surface_141_refined.mdf2"
+        },
+        {
+          "name": "main_surface_142",
+          "min_x": -7.791635,
+          "min_z": -224.08435,
+          "max_x": -2.4865718,
+          "max_z": -218.60959,
+          "path": "concept_zones/main/main_surface_142",
+          "material_path": "concept_zones/main/main_surface_142_refined.mdf2"
+        },
+        {
+          "name": "main_surface_143",
+          "min_x": -6.6004086,
+          "min_z": -222.19603,
+          "max_x": -3.569542,
+          "max_z": -219.4963,
+          "path": "concept_zones/main/main_surface_143",
+          "material_path": "concept_zones/main/main_surface_143_refined.mdf2"
+        },
+        {
+          "name": "main_surface_144",
+          "min_x": -7.753301,
+          "min_z": -224.05745,
+          "max_x": -3.1676412,
+          "max_z": -218.78465,
+          "path": "concept_zones/main/main_surface_144",
+          "material_path": "concept_zones/main/main_surface_144_refined.mdf2"
+        },
+        {
+          "name": "main_surface_145",
+          "min_x": -5.4681263,
+          "min_z": -223.19373,
+          "max_x": -4.183503,
+          "max_z": -221.39427,
+          "path": "concept_zones/main/main_surface_145",
+          "material_path": "concept_zones/main/main_surface_145_refined.mdf2"
+        },
+        {
+          "name": "main_surface_146",
+          "min_x": -7.9239883,
+          "min_z": -223.86752,
+          "max_x": -2.6033537,
+          "max_z": -218.81888,
+          "path": "concept_zones/main/main_surface_146",
+          "material_path": "concept_zones/main/main_surface_146_refined.mdf2"
+        },
+        {
+          "name": "main_surface_147",
+          "min_x": -6.707511,
+          "min_z": -223.10732,
+          "max_x": -5.9313087,
+          "max_z": -219.24321,
+          "path": "concept_zones/main/main_surface_147",
+          "material_path": "concept_zones/main/main_surface_147_refined.mdf2"
+        },
+        {
+          "name": "main_surface_148",
+          "min_x": -7.09465,
+          "min_z": -223.97313,
+          "max_x": -2.7837737,
+          "max_z": -218.7838,
+          "path": "concept_zones/main/main_surface_148",
+          "material_path": "concept_zones/main/main_surface_148_refined.mdf2"
+        },
+        {
+          "name": "main_surface_149",
+          "min_x": -7.780174,
+          "min_z": -220.50415,
+          "max_x": -6.250168,
+          "max_z": -219.82635,
+          "path": "concept_zones/main/main_surface_149",
+          "material_path": "concept_zones/main/main_surface_149_refined.mdf2"
+        },
+        {
+          "name": "main_surface_150",
+          "min_x": -9.48749,
+          "min_z": -223.67743,
+          "max_x": -1.2057776,
+          "max_z": -209.81668,
+          "path": "concept_zones/main/main_surface_150",
+          "material_path": "concept_zones/main/main_surface_150_refined.mdf2"
+        },
+        {
+          "name": "main_surface_151",
+          "min_x": -4.405558,
+          "min_z": -216.72647,
+          "max_x": -1.4015543,
+          "max_z": -215.09596,
+          "path": "concept_zones/main/main_surface_151",
+          "material_path": "concept_zones/main/main_surface_151_refined.mdf2"
+        },
+        {
+          "name": "main_surface_152",
+          "min_x": -9.415742,
+          "min_z": -217.72586,
+          "max_x": -0.9584093,
+          "max_z": -210.63896,
+          "path": "concept_zones/main/main_surface_152",
+          "material_path": "concept_zones/main/main_surface_152_refined.mdf2"
+        },
+        {
+          "name": "main_surface_153",
+          "min_x": -8.950177,
+          "min_z": -215.12447,
+          "max_x": -1.4601188,
+          "max_z": -212.77849,
+          "path": "concept_zones/main/main_surface_153",
+          "material_path": "concept_zones/main/main_surface_153_refined.mdf2"
+        },
+        {
+          "name": "main_surface_154",
+          "min_x": -9.250861,
+          "min_z": -218.32323,
+          "max_x": -0.50008726,
+          "max_z": -209.76723,
+          "path": "concept_zones/main/main_surface_154",
+          "material_path": "concept_zones/main/main_surface_154_refined.mdf2"
+        },
+        {
+          "name": "main_surface_155",
+          "min_x": -7.019769,
+          "min_z": -213.80623,
+          "max_x": -5.921857,
+          "max_z": -210.34142,
+          "path": "concept_zones/main/main_surface_155",
+          "material_path": "concept_zones/main/main_surface_155_refined.mdf2"
+        },
+        {
+          "name": "main_surface_156",
+          "min_x": -9.405111,
+          "min_z": -216.6332,
+          "max_x": -1.2035279,
+          "max_z": -210.7137,
+          "path": "concept_zones/main/main_surface_156",
+          "material_path": "concept_zones/main/main_surface_156_refined.mdf2"
+        },
+        {
+          "name": "main_surface_157",
+          "min_x": -6.4363527,
+          "min_z": -216.52023,
+          "max_x": -1.946188,
+          "max_z": -214.77888,
+          "path": "concept_zones/main/main_surface_157",
+          "material_path": "concept_zones/main/main_surface_157_refined.mdf2"
+        },
+        {
+          "name": "main_surface_158",
+          "min_x": -8.620969,
+          "min_z": -215.07918,
+          "max_x": -2.0882366,
+          "max_z": -210.25444,
+          "path": "concept_zones/main/main_surface_158",
+          "material_path": "concept_zones/main/main_surface_158_refined.mdf2"
+        },
+        {
+          "name": "main_surface_159",
+          "min_x": -5.067238,
+          "min_z": -213.84045,
+          "max_x": -3.883082,
+          "max_z": -213.32483,
+          "path": "concept_zones/main/main_surface_159",
+          "material_path": "concept_zones/main/main_surface_159_refined.mdf2"
+        },
+        {
+          "name": "main_surface_160",
+          "min_x": -8.665562,
+          "min_z": -218.1208,
+          "max_x": -0.84540033,
+          "max_z": -210.14914,
+          "path": "concept_zones/main/main_surface_160",
+          "material_path": "concept_zones/main/main_surface_160_refined.mdf2"
+        },
+        {
+          "name": "main_surface_161",
+          "min_x": -8.3383665,
+          "min_z": -214.18777,
+          "max_x": -4.391659,
+          "max_z": -211.82553,
+          "path": "concept_zones/main/main_surface_161",
+          "material_path": "concept_zones/main/main_surface_161_refined.mdf2"
+        },
+        {
+          "name": "main_surface_162",
+          "min_x": -9.702168,
+          "min_z": -217.16025,
+          "max_x": -1.7459493,
+          "max_z": -210.08427,
+          "path": "concept_zones/main/main_surface_162",
+          "material_path": "concept_zones/main/main_surface_162_refined.mdf2"
+        },
+        {
+          "name": "main_surface_163",
+          "min_x": -7.8696413,
+          "min_z": -215.70773,
+          "max_x": -3.6354408,
+          "max_z": -213.05148,
+          "path": "concept_zones/main/main_surface_163",
+          "material_path": "concept_zones/main/main_surface_163_refined.mdf2"
+        },
+        {
+          "name": "main_surface_164",
+          "min_x": -9.091955,
+          "min_z": -217.17798,
+          "max_x": -1.3126669,
+          "max_z": -210.20761,
+          "path": "concept_zones/main/main_surface_164",
+          "material_path": "concept_zones/main/main_surface_164_refined.mdf2"
+        },
+        {
+          "name": "main_surface_165",
+          "min_x": -5.871247,
+          "min_z": -216.39719,
+          "max_x": -2.2614818,
+          "max_z": -213.75055,
+          "path": "concept_zones/main/main_surface_165",
+          "material_path": "concept_zones/main/main_surface_165_refined.mdf2"
+        },
+        {
+          "name": "main_surface_166",
+          "min_x": -7.627154,
+          "min_z": -217.50592,
+          "max_x": -3.0151196,
+          "max_z": -210.33626,
+          "path": "concept_zones/main/main_surface_166",
+          "material_path": "concept_zones/main/main_surface_166_refined.mdf2"
+        },
+        {
+          "name": "main_surface_167",
+          "min_x": -7.9276867,
+          "min_z": -215.72969,
+          "max_x": -3.958753,
+          "max_z": -214.28004,
+          "path": "concept_zones/main/main_surface_167",
+          "material_path": "concept_zones/main/main_surface_167_refined.mdf2"
+        },
+        {
+          "name": "main_surface_168",
+          "min_x": -9.0866,
+          "min_z": -217.58284,
+          "max_x": -0.933064,
+          "max_z": -211.69713,
+          "path": "concept_zones/main/main_surface_168",
+          "material_path": "concept_zones/main/main_surface_168_refined.mdf2"
+        },
+        {
+          "name": "main_surface_169",
+          "min_x": -8.117973,
+          "min_z": -218.1251,
+          "max_x": -4.1743026,
+          "max_z": -212.39735,
+          "path": "concept_zones/main/main_surface_169",
+          "material_path": "concept_zones/main/main_surface_169_refined.mdf2"
+        },
+        {
+          "name": "main_surface_170",
+          "min_x": -6.0461516,
+          "min_z": -234.62642,
+          "max_x": -4.314989,
+          "max_z": -233.11118,
+          "path": "concept_zones/main/main_surface_170",
+          "material_path": "concept_zones/main/main_surface_170_refined.mdf2"
+        },
+        {
+          "name": "main_surface_171",
+          "min_x": -6.360669,
+          "min_z": -234.80975,
+          "max_x": -4.312642,
+          "max_z": -226.96242,
+          "path": "concept_zones/main/main_surface_171",
+          "material_path": "concept_zones/main/main_surface_171_refined.mdf2"
+        },
+        {
+          "name": "main_surface_172",
+          "min_x": -7.094555,
+          "min_z": -227.8168,
+          "max_x": -3.593719,
+          "max_z": -219.17998,
+          "path": "concept_zones/main/main_surface_172",
+          "material_path": "concept_zones/main/main_surface_172_refined.mdf2"
+        },
+        {
+          "name": "main_surface_173",
+          "min_x": -7.371333,
+          "min_z": -223.58415,
+          "max_x": -3.2880137,
+          "max_z": -219.11987,
+          "path": "concept_zones/main/main_surface_173",
+          "material_path": "concept_zones/main/main_surface_173_refined.mdf2"
+        },
+        {
+          "name": "main_surface_174",
+          "min_x": -8.934825,
+          "min_z": -223.58415,
+          "max_x": -1.6638508,
+          "max_z": -210.7943,
+          "path": "concept_zones/main/main_surface_174",
+          "material_path": "concept_zones/main/main_surface_174_refined.mdf2"
+        },
+        {
+          "name": "main_surface_175",
+          "min_x": -8.330592,
+          "min_z": -217.10846,
+          "max_x": -1.2300968,
+          "max_z": -139.37709,
+          "path": "concept_zones/main/main_surface_175",
+          "material_path": "concept_zones/main/main_surface_175_refined.mdf2"
+        },
+        {
+          "name": "main_surface_176",
+          "min_x": -8.502578,
+          "min_z": -144.34369,
+          "max_x": -3.6478217,
+          "max_z": -138.83327,
+          "path": "concept_zones/main/main_surface_176"
+        },
+        {
+          "name": "main_surface_177",
+          "min_x": -101.57822,
+          "min_z": -167.90408,
+          "max_x": -77.12668,
+          "max_z": -127.97937,
+          "path": "concept_zones/main/main_surface_177",
+          "material_path": "concept_zones/main/main_surface_177_refined.mdf2"
+        },
+        {
+          "name": "main_surface_178",
+          "min_x": -103.36428,
+          "min_z": -141.15894,
+          "max_x": -87.09746,
+          "max_z": -125.76574,
+          "path": "concept_zones/main/main_surface_178",
+          "material_path": "concept_zones/main/main_surface_178_refined.mdf2"
+        },
+        {
+          "name": "main_surface_179",
+          "min_x": -102.87834,
+          "min_z": -143.10161,
+          "max_x": -4.7573056,
+          "max_z": -126.45078,
+          "path": "concept_zones/main/main_surface_179",
+          "material_path": "concept_zones/main/main_surface_179_refined.mdf2"
+        },
+        {
+          "name": "main_surface_180",
+          "min_x": -10.03796,
+          "min_z": -144.06804,
+          "max_x": -3.6290662,
+          "max_z": -137.74887,
+          "path": "concept_zones/main/main_surface_180",
+          "material_path": "concept_zones/main/main_surface_180_refined.mdf2"
+        },
+        {
+          "name": "main_surface_181",
+          "min_x": -15.704523,
+          "min_z": -133.20642,
+          "max_x": -8.34025,
+          "max_z": -125.962776,
+          "path": "concept_zones/main/main_surface_181",
+          "material_path": "concept_zones/main/main_surface_181_refined.mdf2"
+        },
+        {
+          "name": "main_surface_182",
+          "min_x": -16.256733,
+          "min_z": -133.78305,
+          "max_x": -7.7954087,
+          "max_z": -125.670105,
+          "path": "concept_zones/main/main_surface_182",
+          "material_path": "concept_zones/main/main_surface_182_refined.mdf2"
+        },
+        {
+          "name": "main_surface_183",
+          "min_x": -16.325556,
+          "min_z": -133.84552,
+          "max_x": -7.8342867,
+          "max_z": -125.368996,
+          "path": "concept_zones/main/main_surface_183",
+          "material_path": "concept_zones/main/main_surface_183_refined.mdf2"
+        },
+        {
+          "name": "main_surface_184",
+          "min_x": -16.357384,
+          "min_z": -133.90138,
+          "max_x": -7.7925706,
+          "max_z": -125.28279,
+          "path": "concept_zones/main/main_surface_184",
+          "material_path": "concept_zones/main/main_surface_184_refined.mdf2"
+        },
+        {
+          "name": "main_surface_185",
+          "min_x": -16.234064,
+          "min_z": -133.75526,
+          "max_x": -7.912884,
+          "max_z": -125.40621,
+          "path": "concept_zones/main/main_surface_185",
+          "material_path": "concept_zones/main/main_surface_185_refined.mdf2"
+        },
+        {
+          "name": "main_surface_186",
+          "min_x": -16.205137,
+          "min_z": -133.67813,
+          "max_x": -7.935542,
+          "max_z": -125.647255,
+          "path": "concept_zones/main/main_surface_186",
+          "material_path": "concept_zones/main/main_surface_186_refined.mdf2"
+        },
+        {
+          "name": "main_surface_187",
+          "min_x": -15.717391,
+          "min_z": -133.2974,
+          "max_x": -8.259258,
+          "max_z": -125.41452,
+          "path": "concept_zones/main/main_surface_187",
+          "material_path": "concept_zones/main/main_surface_187_refined.mdf2"
+        },
+        {
+          "name": "main_surface_188",
+          "min_x": -16.216368,
+          "min_z": -133.68774,
+          "max_x": -7.932058,
+          "max_z": -125.41231,
+          "path": "concept_zones/main/main_surface_188",
+          "material_path": "concept_zones/main/main_surface_188_refined.mdf2"
+        },
+        {
+          "name": "main_surface_189",
+          "min_x": -16.216368,
+          "min_z": -133.69368,
+          "max_x": -7.9303823,
+          "max_z": -125.3922,
+          "path": "concept_zones/main/main_surface_189",
+          "material_path": "concept_zones/main/main_surface_189_refined.mdf2"
+        },
+        {
+          "name": "main_surface_190",
+          "min_x": -16.234104,
+          "min_z": -133.71304,
+          "max_x": -7.9136114,
+          "max_z": -125.40824,
+          "path": "concept_zones/main/main_surface_190",
+          "material_path": "concept_zones/main/main_surface_190_refined.mdf2"
+        },
+        {
+          "name": "main_surface_191",
+          "min_x": -16.286882,
+          "min_z": -133.76495,
+          "max_x": -7.8637924,
+          "max_z": -125.32298,
+          "path": "concept_zones/main/main_surface_191",
+          "material_path": "concept_zones/main/main_surface_191_refined.mdf2"
+        },
+        {
+          "name": "main_surface_192",
+          "min_x": -15.484126,
+          "min_z": -132.96162,
+          "max_x": -8.564481,
+          "max_z": -126.027756,
+          "path": "concept_zones/main/main_surface_192",
+          "material_path": "concept_zones/main/main_surface_192_refined.mdf2"
+        },
+        {
+          "name": "main_surface_193",
+          "min_x": -12.224148,
+          "min_z": -131.93033,
+          "max_x": -8.876794,
+          "max_z": -128.84056,
+          "path": "concept_zones/main/main_surface_193"
+        },
+        {
+          "name": "main_surface_194",
+          "min_x": -12.21353,
+          "min_z": -131.9139,
+          "max_x": -8.871697,
+          "max_z": -128.80731,
+          "path": "concept_zones/main/main_surface_194"
+        },
+        {
+          "name": "main_surface_195",
+          "min_x": -12.266853,
+          "min_z": -131.98178,
+          "max_x": -8.851387,
+          "max_z": -128.85414,
+          "path": "concept_zones/main/main_surface_195"
+        },
+        {
+          "name": "main_surface_196",
+          "min_x": -12.26416,
+          "min_z": -131.97208,
+          "max_x": -8.864265,
+          "max_z": -128.79924,
+          "path": "concept_zones/main/main_surface_196"
+        },
+        {
+          "name": "main_surface_197",
+          "min_x": -14.03611,
+          "min_z": -130.9452,
+          "max_x": -11.455477,
+          "max_z": -128.37524,
+          "path": "concept_zones/main/main_surface_197"
+        },
+        {
+          "name": "main_surface_198",
+          "min_x": -13.989512,
+          "min_z": -130.99593,
+          "max_x": -11.46768,
+          "max_z": -128.32776,
+          "path": "concept_zones/main/main_surface_198"
+        },
+        {
+          "name": "main_surface_199",
+          "min_x": -12.788882,
+          "min_z": -131.4,
+          "max_x": -9.784669,
+          "max_z": -129.15005,
+          "path": "concept_zones/main/main_surface_199"
+        },
+        {
+          "name": "main_surface_200",
+          "min_x": -12.839604,
+          "min_z": -141.61745,
+          "max_x": -3.862293,
+          "max_z": -129.14162,
+          "path": "concept_zones/main/main_surface_200"
+        },
+        {
+          "name": "main_surface_201",
+          "min_x": -32.720367,
+          "min_z": -111.773735,
+          "max_x": -1.9334205,
+          "max_z": -9.614037,
+          "path": "concept_zones/main/main_surface_201",
+          "material_path": "concept_zones/main/main_surface_201_refined.mdf2",
+          "water_materials": {
+            "concept": "concept_zones/main/main_surface_201_selected_effects_primary_lower_glow.mdf2",
+            "dd2": "concept_zones/main/main_surface_201_water_dd2_refined.mdf2"
+          },
+          "mesh_path": "concept_zones/main/main_surface_201_watervertex.mesh",
+          "water_fallbacks": {
+            "concept": "concept_zones/main/main_surface_201_selected_effects_reserve_lower_glow.mdf2"
+          },
+          "base_water_materials": {
+            "concept": "concept_zones/main/main_surface_201_concept_water_atlas_pillar_hd_pillar_glow.mdf2"
+          },
+          "water_animations": {
+            "concept_zones/main/main_surface_201_selected_effects_primary_lower_glow.mdf2": {
+              "Concept_0007": "project_water_pillar_compact_atlas",
+              "Concept_PillarLowerFlow": "project_water_pillar_compact_atlas",
+              "Concept_0006": "project_water_pillar_glow_detail_atlas"
+            },
+            "concept_zones/main/main_surface_201_selected_effects_reserve_lower_glow.mdf2": {
+              "Concept_0007": "project_water_pillar_atlas",
+              "Concept_PillarLowerFlow": "project_water_pillar_atlas",
+              "Concept_0006": "project_water_pillar_glow_detail_atlas"
+            },
+            "concept_zones/main/main_surface_201_concept_water_atlas_pillar_hd_pillar_glow.mdf2": {
+              "Concept_0006": "project_water_pillar_glow_atlas",
+              "Concept_0007": "project_water_pillar_hd_atlas"
+            }
+          },
+          "pillar_glow": {
+            "actor": "Disc4",
+            "slot": "Concept_0006",
+            "color": [
+              0.067083,
+              1.0,
+              0.9003204
+            ],
+            "range_m": 7.0,
+            "intensity": 6.0,
+            "lights": [
+              {
+                "x": -24.073017120361328,
+                "y": 0.95,
+                "z": -23.83629035949707
+              },
+              {
+                "x": -13.626678466796875,
+                "y": 0.95,
+                "z": -23.83629035949707
+              },
+              {
+                "x": -18.8498477935791,
+                "y": 0.95,
+                "z": -29.058849334716797
+              },
+              {
+                "x": -18.8498477935791,
+                "y": 0.95,
+                "z": -18.613731384277344
+              }
+            ]
+          },
+          "water_meshes": {
+            "concept": "concept_zones/main/main_surface_201_selected_lower_glow.mesh"
+          },
+          "base_water_meshes": {
+            "concept": "concept_zones/main/main_surface_201_watervertex.mesh"
+          },
+          "base_water_fallbacks": {
+            "concept": "concept_zones/main/main_surface_201_concept_water_atlas_pillar_hd_pillar_glow.mdf2"
+          },
+          "water_material_wait_seconds": {
+            "concept": 15
+          }
+        },
+        {
+          "name": "main_surface_202",
+          "min_x": -2.5254917,
+          "min_z": -104.56069,
+          "max_x": -1.895167,
+          "max_z": -96.95222,
+          "path": "concept_zones/main/main_surface_202",
+          "material_path": "concept_zones/main/main_surface_202_refined.mdf2"
+        },
+        {
+          "name": "main_surface_203",
+          "min_x": -98.75005,
+          "min_z": -98.749985,
+          "max_x": 98.75,
+          "max_z": 98.75001,
+          "path": "concept_zones/main/main_surface_203",
+          "material_path": "concept_zones/main/main_surface_203_refined.mdf2",
+          "water_materials": {
+            "concept": "concept_zones/main/main_surface_203_selected_effects_primary_lower_glow.mdf2",
+            "dd2": "concept_zones/main/main_surface_203_stairs_baked_dd2.mdf2"
+          },
+          "water_fallbacks": {
+            "concept": "concept_zones/main/main_surface_203_selected_effects_reserve_lower_glow.mdf2",
+            "dd2": "concept_zones/main/main_surface_203_stairs_baked_dd2.mdf2"
+          },
+          "base_material_path": "concept_zones/main/main_surface_203_concept_animated_surface.mdf2",
+          "water_meshes": {
+            "concept": "concept_zones/main/main_surface_203_selected_lower_glow.mesh"
+          },
+          "base_water_materials": {
+            "concept": "concept_zones/main/main_surface_203_stairs_baked_pillar_glow.mdf2",
+            "dd2": "concept_zones/main/main_surface_203_stairs_baked_dd2.mdf2"
+          },
+          "water_animations": {
+            "concept_zones/main/main_surface_203_selected_effects_primary_lower_glow.mdf2": {
+              "Concept_0007": "project_water_pillar_compact_atlas",
+              "Concept_PillarLowerFlow": "project_water_pillar_compact_atlas",
+              "Concept_0006": "project_water_pillar_glow_detail_atlas"
+            },
+            "concept_zones/main/main_surface_203_selected_effects_reserve_lower_glow.mdf2": {
+              "Concept_0007": "project_water_pillar_atlas",
+              "Concept_PillarLowerFlow": "project_water_pillar_atlas",
+              "Concept_0006": "project_water_pillar_glow_detail_atlas"
+            },
+            "concept_zones/main/main_surface_203_stairs_baked_pillar_glow.mdf2": {
+              "Concept_0006": "project_water_pillar_glow_atlas",
+              "Concept_0007": "project_water_pillar_atlas"
+            }
+          },
+          "pillar_glow": {
+            "actor": "Disc2",
+            "slot": "Concept_0006",
+            "color": [
+              0.067083,
+              1.0,
+              0.9003204
+            ],
+            "range_m": 7.0,
+            "intensity": 6.0,
+            "lights": [
+              {
+                "x": -24.073017120361328,
+                "y": 0.95,
+                "z": 37.67454147338867
+              },
+              {
+                "x": -13.626678466796875,
+                "y": 0.95,
+                "z": 37.67454147338867
+              },
+              {
+                "x": -18.8498477935791,
+                "y": 0.95,
+                "z": 32.45198440551758
+              },
+              {
+                "x": -18.8498477935791,
+                "y": 0.95,
+                "z": 42.897098541259766
+              }
+            ]
+          },
+          "base_water_meshes": {
+            "concept": "concept_zones/main/main_surface_203.mesh"
+          },
+          "base_water_fallbacks": {
+            "concept": "concept_zones/main/main_surface_203_stairs_baked_pillar_glow.mdf2"
+          },
+          "water_material_wait_seconds": {
+            "concept": 15
+          }
+        },
+        {
+          "name": "main_surface_204",
+          "min_x": -93692904,
+          "min_z": -93692810,
+          "max_x": 93692870,
+          "max_z": 93692940,
+          "path": "concept_zones/main/main_surface_204",
+          "material_path": "concept_zones/main/main_surface_204_refined.mdf2",
+          "water_materials": {
+            "concept": "concept_zones/main/main_surface_204_concept_glass_atlas.mdf2",
+            "dd2": "concept_zones/main/main_surface_204_water_dd2_refined.mdf2"
+          },
+          "mesh_path": "concept_zones/main/main_surface_204_watervertex.mesh",
+          "water_fallbacks": {
+            "concept": "concept_zones/main/main_surface_204_concept_glass_native.mdf2"
+          },
+          "water_meshes": {
+            "concept": "concept_zones/main/main_surface_204.mesh"
+          },
+          "base_water_materials": {
+            "concept": "concept_zones/main/main_surface_204_concept_glass_native.mdf2"
+          },
+          "base_water_fallbacks": {
+            "concept": "concept_zones/main/main_surface_204_concept_glass_native.mdf2"
+          },
+          "water_material_wait_seconds": {
+            "concept": 15
+          },
+          "water_animations": {
+            "concept_zones/main/main_surface_204_concept_glass_atlas.mdf2": {
+              "Concept_0014": "project_large_glass_waves_atlas"
+            }
+          }
+        },
+        {
+          "name": "main_surface_205",
+          "min_x": -184.63483,
+          "min_z": -667.901,
+          "max_x": 227.31805,
+          "max_z": -172.90259,
+          "path": "concept_zones/main/main_surface_205",
+          "material_path": "concept_zones/main/main_surface_205_refined.mdf2"
+        },
+        {
+          "name": "main_surface_206",
+          "min_x": -190.23734,
+          "min_z": -618.58936,
+          "max_x": 202.00516,
+          "max_z": -119.22424,
+          "path": "concept_zones/main/main_surface_206"
+        },
+        {
+          "name": "main_surface_207",
+          "min_x": -155.04736,
+          "min_z": -618.2743,
+          "max_x": 201.69016,
+          "max_z": -125.996765,
+          "path": "concept_zones/main/main_surface_207",
+          "material_path": "concept_zones/main/main_surface_207_refined.mdf2"
+        },
+        {
+          "name": "main_surface_208",
+          "min_x": -192.50983,
+          "min_z": -617.37427,
+          "max_x": 202.09604,
+          "max_z": -115.1743,
+          "path": "concept_zones/main/main_surface_208"
+        },
+        {
+          "name": "main_surface_209",
+          "min_x": -193.52307,
+          "min_z": -606.3941,
+          "max_x": 202.45602,
+          "max_z": -108.14957,
+          "path": "concept_zones/main/main_surface_209"
+        },
+        {
+          "name": "main_surface_210",
+          "min_x": -190.14685,
+          "min_z": -609.361,
+          "max_x": 201.75839,
+          "max_z": -96.98576,
+          "path": "concept_zones/main/main_surface_210",
+          "material_path": "concept_zones/main/main_surface_210_refined.mdf2"
+        },
+        {
+          "name": "main_surface_211",
+          "min_x": 7.9634447,
+          "min_z": -310.34244,
+          "max_x": 49.279068,
+          "max_z": -254.90717,
+          "path": "concept_zones/main/main_surface_211",
+          "material_path": "concept_zones/main/main_surface_211_refined.mdf2",
+          "water_materials": {
+            "concept": "concept_zones/main/main_surface_211_concept_water_atlas_pillar_hd.mdf2",
+            "dd2": "concept_zones/main/main_surface_211_water_dd2_refined.mdf2"
+          },
+          "mesh_path": "concept_zones/main/main_surface_211_watervertex.mesh",
+          "water_fallbacks": {
+            "concept": "concept_zones/main/main_surface_211_concept_water_atlas.mdf2"
+          },
+          "base_water_materials": {
+            "concept": "concept_zones/main/main_surface_211_concept_water_atlas.mdf2"
+          },
+          "water_animations": {
+            "concept_zones/main/main_surface_211_concept_water_atlas_pillar_hd.mdf2": {
+              "Concept_0007": "project_water_pillar_hd_atlas"
+            },
+            "concept_zones/main/main_surface_211_concept_water_atlas.mdf2": {
+              "Concept_0007": "project_water_pillar_atlas"
+            }
+          }
+        },
+        {
+          "name": "main_surface_212",
+          "min_x": 38.156456,
+          "min_z": -310.33398,
+          "max_x": 49.279587,
+          "max_z": -299.96326,
+          "path": "concept_zones/main/main_surface_212",
+          "material_path": "concept_zones/main/main_surface_212_refined.mdf2",
+          "water_materials": {
+            "concept": "concept_zones/main/main_surface_212_concept_water_atlas_pillar_hd.mdf2",
+            "dd2": "concept_zones/main/main_surface_212_water_dd2_refined.mdf2"
+          },
+          "mesh_path": "concept_zones/main/main_surface_212_watervertex.mesh",
+          "water_fallbacks": {
+            "concept": "concept_zones/main/main_surface_212_concept_water_atlas.mdf2"
+          },
+          "base_water_materials": {
+            "concept": "concept_zones/main/main_surface_212_concept_water_atlas.mdf2"
+          },
+          "water_animations": {
+            "concept_zones/main/main_surface_212_concept_water_atlas_pillar_hd.mdf2": {
+              "Concept_0007": "project_water_pillar_hd_atlas"
+            },
+            "concept_zones/main/main_surface_212_concept_water_atlas.mdf2": {
+              "Concept_0007": "project_water_pillar_atlas"
+            }
+          }
+        },
+        {
+          "name": "main_surface_213",
+          "min_x": 1.2642546,
+          "min_z": -285.4363,
+          "max_x": 6.833266,
+          "max_z": -279.90305,
+          "path": "concept_zones/main/main_surface_213",
+          "material_path": "concept_zones/main/main_surface_213_refined.mdf2"
+        },
+        {
+          "name": "main_surface_214",
+          "min_x": 1.9865923,
+          "min_z": -285.46777,
+          "max_x": 6.875642,
+          "max_z": -279.88715,
+          "path": "concept_zones/main/main_surface_214",
+          "material_path": "concept_zones/main/main_surface_214_refined.mdf2"
+        },
+        {
+          "name": "main_surface_215",
+          "min_x": 1.2446613,
+          "min_z": -285.42798,
+          "max_x": 6.814084,
+          "max_z": -279.87354,
+          "path": "concept_zones/main/main_surface_215",
+          "material_path": "concept_zones/main/main_surface_215_refined.mdf2"
+        },
+        {
+          "name": "main_surface_216",
+          "min_x": 2.5985548,
+          "min_z": -285.19785,
+          "max_x": 6.1599846,
+          "max_z": -280.04117,
+          "path": "concept_zones/main/main_surface_216",
+          "material_path": "concept_zones/main/main_surface_216_refined.mdf2"
+        },
+        {
+          "name": "main_surface_217",
+          "min_x": 0.9786617,
+          "min_z": -286.2066,
+          "max_x": 8.243129,
+          "max_z": -280.26373,
+          "path": "concept_zones/main/main_surface_217",
+          "material_path": "concept_zones/main/main_surface_217_refined.mdf2"
+        },
+        {
+          "name": "main_surface_218",
+          "min_x": 0.9568257,
+          "min_z": -287.07965,
+          "max_x": 8.240546,
+          "max_z": -280.2457,
+          "path": "concept_zones/main/main_surface_218",
+          "material_path": "concept_zones/main/main_surface_218_refined.mdf2"
+        },
+        {
+          "name": "main_surface_219",
+          "min_x": 1.5758679,
+          "min_z": -287.09207,
+          "max_x": 8.23242,
+          "max_z": -280.43585,
+          "path": "concept_zones/main/main_surface_219",
+          "material_path": "concept_zones/main/main_surface_219_refined.mdf2"
+        },
+        {
+          "name": "main_surface_220",
+          "min_x": 17.266378,
+          "min_z": -307.22586,
+          "max_x": 57.53321,
+          "max_z": -276.59985,
+          "path": "concept_zones/main/main_surface_220",
+          "material_path": "concept_zones/main/main_surface_220_refined.mdf2"
+        },
+        {
+          "name": "main_surface_221",
+          "min_x": -2.6098557,
+          "min_z": -346.44736,
+          "max_x": 46.175957,
+          "max_z": -75.934204,
+          "path": "concept_zones/main/main_surface_221"
+        },
+        {
+          "name": "main_surface_222",
+          "min_x": 8.766288,
+          "min_z": -144.42809,
+          "max_x": 12.10812,
+          "max_z": -141.3215,
+          "path": "concept_zones/main/main_surface_222"
+        },
+        {
+          "name": "main_surface_223",
+          "min_x": 8.712965,
+          "min_z": -144.49597,
+          "max_x": 12.12843,
+          "max_z": -141.36833,
+          "path": "concept_zones/main/main_surface_223"
+        },
+        {
+          "name": "main_surface_224",
+          "min_x": 8.715657,
+          "min_z": -144.48627,
+          "max_x": 12.115552,
+          "max_z": -141.31343,
+          "path": "concept_zones/main/main_surface_224"
+        },
+        {
+          "name": "main_surface_225",
+          "min_x": 6.9437075,
+          "min_z": -143.4594,
+          "max_x": 9.524341,
+          "max_z": -140.88943,
+          "path": "concept_zones/main/main_surface_225"
+        },
+        {
+          "name": "main_surface_226",
+          "min_x": 6.990305,
+          "min_z": -143.51012,
+          "max_x": 9.512136,
+          "max_z": -140.84195,
+          "path": "concept_zones/main/main_surface_226"
+        },
+        {
+          "name": "main_surface_227",
+          "min_x": 8.190935,
+          "min_z": -143.80952,
+          "max_x": 10.06451,
+          "max_z": -141.66425,
+          "path": "concept_zones/main/main_surface_227"
+        },
+        {
+          "name": "main_surface_228",
+          "min_x": 8.140213,
+          "min_z": -143.04213,
+          "max_x": 9.893464,
+          "max_z": -141.6558,
+          "path": "concept_zones/main/main_surface_228"
+        },
+        {
+          "name": "main_surface_229",
+          "min_x": 6.8294606,
+          "min_z": -234.66417,
+          "max_x": 8.612272,
+          "max_z": -233.05768,
+          "path": "concept_zones/main/main_surface_229",
+          "material_path": "concept_zones/main/main_surface_229_refined.mdf2"
+        },
+        {
+          "name": "main_surface_230",
+          "min_x": 7.2343445,
+          "min_z": -234.11163,
+          "max_x": 7.3080845,
+          "max_z": -233.91989,
+          "path": "concept_zones/main/main_surface_230",
+          "material_path": "concept_zones/main/main_surface_230_refined.mdf2"
+        },
+        {
+          "name": "main_surface_231",
+          "min_x": 6.628352,
+          "min_z": -234.92026,
+          "max_x": 8.486983,
+          "max_z": -233.2694,
+          "path": "concept_zones/main/main_surface_231",
+          "material_path": "concept_zones/main/main_surface_231_refined.mdf2"
+        },
+        {
+          "name": "main_surface_232",
+          "min_x": 7.276479,
+          "min_z": -234.8624,
+          "max_x": 7.8766623,
+          "max_z": -234.30708,
+          "path": "concept_zones/main/main_surface_232",
+          "material_path": "concept_zones/main/main_surface_232_refined.mdf2"
+        },
+        {
+          "name": "main_surface_233",
+          "min_x": 6.2886314,
+          "min_z": -234.93475,
+          "max_x": 8.838374,
+          "max_z": -230.05502,
+          "path": "concept_zones/main/main_surface_233",
+          "material_path": "concept_zones/main/main_surface_233_refined.mdf2"
+        },
+        {
+          "name": "main_surface_234",
+          "min_x": 6.9880404,
+          "min_z": -230.76259,
+          "max_x": 7.83291,
+          "max_z": -230.35005,
+          "path": "concept_zones/main/main_surface_234",
+          "material_path": "concept_zones/main/main_surface_234_refined.mdf2"
+        },
+        {
+          "name": "main_surface_235",
+          "min_x": 6.2113404,
+          "min_z": -232.07089,
+          "max_x": 9.256313,
+          "max_z": -224.64629,
+          "path": "concept_zones/main/main_surface_235",
+          "material_path": "concept_zones/main/main_surface_235_refined.mdf2"
+        },
+        {
+          "name": "main_surface_236",
+          "min_x": 6.548296,
+          "min_z": -226.18924,
+          "max_x": 8.308951,
+          "max_z": -225.57231,
+          "path": "concept_zones/main/main_surface_236",
+          "material_path": "concept_zones/main/main_surface_236_refined.mdf2"
+        },
+        {
+          "name": "main_surface_237",
+          "min_x": 5.6708045,
+          "min_z": -228.38852,
+          "max_x": 9.525738,
+          "max_z": -218.96622,
+          "path": "concept_zones/main/main_surface_237",
+          "material_path": "concept_zones/main/main_surface_237_refined.mdf2"
+        },
+        {
+          "name": "main_surface_238",
+          "min_x": 8.2599535,
+          "min_z": -221.97986,
+          "max_x": 9.170788,
+          "max_z": -221.81049,
+          "path": "concept_zones/main/main_surface_238",
+          "material_path": "concept_zones/main/main_surface_238_refined.mdf2"
+        },
+        {
+          "name": "main_surface_239",
+          "min_x": 4.949067,
+          "min_z": -223.83743,
+          "max_x": 10.358944,
+          "max_z": -218.88545,
+          "path": "concept_zones/main/main_surface_239",
+          "material_path": "concept_zones/main/main_surface_239_refined.mdf2"
+        },
+        {
+          "name": "main_surface_240",
+          "min_x": 6.8603992,
+          "min_z": -222.19751,
+          "max_x": 9.624426,
+          "max_z": -219.59929,
+          "path": "concept_zones/main/main_surface_240",
+          "material_path": "concept_zones/main/main_surface_240_refined.mdf2"
+        },
+        {
+          "name": "main_surface_241",
+          "min_x": 4.986344,
+          "min_z": -223.889,
+          "max_x": 10.418896,
+          "max_z": -213.72025,
+          "path": "concept_zones/main/main_surface_241",
+          "material_path": "concept_zones/main/main_surface_241_refined.mdf2"
+        },
+        {
+          "name": "main_surface_242",
+          "min_x": 6.510373,
+          "min_z": -213.89348,
+          "max_x": 7.596499,
+          "max_z": -213.21695,
+          "path": "concept_zones/main/main_surface_242",
+          "material_path": "concept_zones/main/main_surface_242_refined.mdf2"
+        },
+        {
+          "name": "main_surface_243",
+          "min_x": 3.3113198,
+          "min_z": -217.06941,
+          "max_x": 12.118706,
+          "max_z": -210.08902,
+          "path": "concept_zones/main/main_surface_243",
+          "material_path": "concept_zones/main/main_surface_243_refined.mdf2"
+        },
+        {
+          "name": "main_surface_244",
+          "min_x": 8.022745,
+          "min_z": -218.07121,
+          "max_x": 8.385307,
+          "max_z": -214.37138,
+          "path": "concept_zones/main/main_surface_244",
+          "material_path": "concept_zones/main/main_surface_244_refined.mdf2"
+        },
+        {
+          "name": "main_surface_245",
+          "min_x": 3.6102223,
+          "min_z": -218.17004,
+          "max_x": 12.237573,
+          "max_z": -209.88887,
+          "path": "concept_zones/main/main_surface_245",
+          "material_path": "concept_zones/main/main_surface_245_refined.mdf2"
+        },
+        {
+          "name": "main_surface_246",
+          "min_x": 3.6399689,
+          "min_z": -218.24234,
+          "max_x": 12.259768,
+          "max_z": -209.85986,
+          "path": "concept_zones/main/main_surface_246",
+          "material_path": "concept_zones/main/main_surface_246_refined.mdf2"
+        },
+        {
+          "name": "main_surface_247",
+          "min_x": 6.7069035,
+          "min_z": -234.74213,
+          "max_x": 8.721621,
+          "max_z": -233.04446,
+          "path": "concept_zones/main/main_surface_247",
+          "material_path": "concept_zones/main/main_surface_247_refined.mdf2"
+        },
+        {
+          "name": "main_surface_248",
+          "min_x": 6.574594,
+          "min_z": -234.79735,
+          "max_x": 7.6311693,
+          "max_z": -233.30351,
+          "path": "concept_zones/main/main_surface_248",
+          "material_path": "concept_zones/main/main_surface_248_refined.mdf2"
+        },
+        {
+          "name": "main_surface_249",
+          "min_x": 6.107253,
+          "min_z": -234.99174,
+          "max_x": 9.01993,
+          "max_z": -229.82542,
+          "path": "concept_zones/main/main_surface_249",
+          "material_path": "concept_zones/main/main_surface_249_refined.mdf2"
+        },
+        {
+          "name": "main_surface_250",
+          "min_x": 6.1746116,
+          "min_z": -230.71559,
+          "max_x": 7.7287817,
+          "max_z": -229.38824,
+          "path": "concept_zones/main/main_surface_250",
+          "material_path": "concept_zones/main/main_surface_250_refined.mdf2"
+        },
+        {
+          "name": "main_surface_251",
+          "min_x": 6.224056,
+          "min_z": -231.72934,
+          "max_x": 9.007774,
+          "max_z": -229.2789,
+          "path": "concept_zones/main/main_surface_251",
+          "material_path": "concept_zones/main/main_surface_251_refined.mdf2"
+        },
+        {
+          "name": "main_surface_252",
+          "min_x": 6.7160106,
+          "min_z": -230.7805,
+          "max_x": 8.265266,
+          "max_z": -230.1665,
+          "path": "concept_zones/main/main_surface_252",
+          "material_path": "concept_zones/main/main_surface_252_refined.mdf2"
+        },
+        {
+          "name": "main_surface_253",
+          "min_x": 6.218329,
+          "min_z": -232.0073,
+          "max_x": 8.797245,
+          "max_z": -229.95967,
+          "path": "concept_zones/main/main_surface_253",
+          "material_path": "concept_zones/main/main_surface_253_refined.mdf2"
+        },
+        {
+          "name": "main_surface_254",
+          "min_x": 6.4229794,
+          "min_z": -230.2976,
+          "max_x": 7.219821,
+          "max_z": -229.74588,
+          "path": "concept_zones/main/main_surface_254",
+          "material_path": "concept_zones/main/main_surface_254_refined.mdf2"
+        },
+        {
+          "name": "main_surface_255",
+          "min_x": 6.166071,
+          "min_z": -231.54189,
+          "max_x": 9.250125,
+          "max_z": -224.6186,
+          "path": "concept_zones/main/main_surface_255",
+          "material_path": "concept_zones/main/main_surface_255_refined.mdf2"
+        },
+        {
+          "name": "main_surface_256",
+          "min_x": 6.4266033,
+          "min_z": -226.22166,
+          "max_x": 8.306438,
+          "max_z": -225.46608,
+          "path": "concept_zones/main/main_surface_256",
+          "material_path": "concept_zones/main/main_surface_256_refined.mdf2"
+        },
+        {
+          "name": "main_surface_257",
+          "min_x": 6.453903,
+          "min_z": -228.33858,
+          "max_x": 9.226468,
+          "max_z": -224.42938,
+          "path": "concept_zones/main/main_surface_257",
+          "material_path": "concept_zones/main/main_surface_257_refined.mdf2"
+        },
+        {
+          "name": "main_surface_258",
+          "min_x": 7.0126753,
+          "min_z": -228.19733,
+          "max_x": 7.4454846,
+          "max_z": -227.4447,
+          "path": "concept_zones/main/main_surface_258",
+          "material_path": "concept_zones/main/main_surface_258_refined.mdf2"
+        },
+        {
+          "name": "main_surface_259",
+          "min_x": 6.2281466,
+          "min_z": -228.51572,
+          "max_x": 9.607178,
+          "max_z": -224.55031,
+          "path": "concept_zones/main/main_surface_259",
+          "material_path": "concept_zones/main/main_surface_259_refined.mdf2"
+        },
+        {
+          "name": "main_surface_260",
+          "min_x": 6.0605154,
+          "min_z": -226.23424,
+          "max_x": 9.645562,
+          "max_z": -218.91824,
+          "path": "concept_zones/main/main_surface_260",
+          "material_path": "concept_zones/main/main_surface_260_refined.mdf2"
+        },
+        {
+          "name": "main_surface_261",
+          "min_x": 5.14694,
+          "min_z": -224.08437,
+          "max_x": 10.4520035,
+          "max_z": -218.60962,
+          "path": "concept_zones/main/main_surface_261",
+          "material_path": "concept_zones/main/main_surface_261_refined.mdf2"
+        },
+        {
+          "name": "main_surface_262",
+          "min_x": 6.338167,
+          "min_z": -222.19604,
+          "max_x": 9.369034,
+          "max_z": -219.49632,
+          "path": "concept_zones/main/main_surface_262",
+          "material_path": "concept_zones/main/main_surface_262_refined.mdf2"
+        },
+        {
+          "name": "main_surface_263",
+          "min_x": 5.185274,
+          "min_z": -224.05746,
+          "max_x": 9.770934,
+          "max_z": -218.78468,
+          "path": "concept_zones/main/main_surface_263",
+          "material_path": "concept_zones/main/main_surface_263_refined.mdf2"
+        },
+        {
+          "name": "main_surface_264",
+          "min_x": 7.4704494,
+          "min_z": -223.19373,
+          "max_x": 8.755073,
+          "max_z": -221.39429,
+          "path": "concept_zones/main/main_surface_264",
+          "material_path": "concept_zones/main/main_surface_264_refined.mdf2"
+        },
+        {
+          "name": "main_surface_265",
+          "min_x": 5.0145874,
+          "min_z": -223.86754,
+          "max_x": 10.335222,
+          "max_z": -218.8189,
+          "path": "concept_zones/main/main_surface_265",
+          "material_path": "concept_zones/main/main_surface_265_refined.mdf2"
+        },
+        {
+          "name": "main_surface_266",
+          "min_x": 6.231065,
+          "min_z": -223.10733,
+          "max_x": 7.007267,
+          "max_z": -219.24323,
+          "path": "concept_zones/main/main_surface_266",
+          "material_path": "concept_zones/main/main_surface_266_refined.mdf2"
+        },
+        {
+          "name": "main_surface_267",
+          "min_x": 5.843926,
+          "min_z": -223.97314,
+          "max_x": 10.154802,
+          "max_z": -218.78381,
+          "path": "concept_zones/main/main_surface_267",
+          "material_path": "concept_zones/main/main_surface_267_refined.mdf2"
+        },
+        {
+          "name": "main_surface_268",
+          "min_x": 5.1584015,
+          "min_z": -220.50417,
+          "max_x": 6.688408,
+          "max_z": -219.82637,
+          "path": "concept_zones/main/main_surface_268",
+          "material_path": "concept_zones/main/main_surface_268_refined.mdf2"
+        },
+        {
+          "name": "main_surface_269",
+          "min_x": 3.451085,
+          "min_z": -223.67743,
+          "max_x": 11.732798,
+          "max_z": -209.81673,
+          "path": "concept_zones/main/main_surface_269",
+          "material_path": "concept_zones/main/main_surface_269_refined.mdf2"
+        },
+        {
+          "name": "main_surface_270",
+          "min_x": 8.533017,
+          "min_z": -216.7265,
+          "max_x": 11.537022,
+          "max_z": -215.09601,
+          "path": "concept_zones/main/main_surface_270",
+          "material_path": "concept_zones/main/main_surface_270_refined.mdf2"
+        },
+        {
+          "name": "main_surface_271",
+          "min_x": 3.5228333,
+          "min_z": -217.72589,
+          "max_x": 11.9801655,
+          "max_z": -210.639,
+          "path": "concept_zones/main/main_surface_271",
+          "material_path": "concept_zones/main/main_surface_271_refined.mdf2"
+        },
+        {
+          "name": "main_surface_272",
+          "min_x": 3.9883988,
+          "min_z": -215.1245,
+          "max_x": 11.4784565,
+          "max_z": -212.77853,
+          "path": "concept_zones/main/main_surface_272",
+          "material_path": "concept_zones/main/main_surface_272_refined.mdf2"
+        },
+        {
+          "name": "main_surface_273",
+          "min_x": 3.6877143,
+          "min_z": -218.32324,
+          "max_x": 12.438488,
+          "max_z": -209.76727,
+          "path": "concept_zones/main/main_surface_273",
+          "material_path": "concept_zones/main/main_surface_273_refined.mdf2"
+        },
+        {
+          "name": "main_surface_274",
+          "min_x": 5.9188066,
+          "min_z": -213.80626,
+          "max_x": 7.016719,
+          "max_z": -210.34146,
+          "path": "concept_zones/main/main_surface_274",
+          "material_path": "concept_zones/main/main_surface_274_refined.mdf2"
+        },
+        {
+          "name": "main_surface_275",
+          "min_x": 3.533464,
+          "min_z": -216.63322,
+          "max_x": 11.735047,
+          "max_z": -210.71375,
+          "path": "concept_zones/main/main_surface_275",
+          "material_path": "concept_zones/main/main_surface_275_refined.mdf2"
+        },
+        {
+          "name": "main_surface_276",
+          "min_x": 6.502223,
+          "min_z": -216.52026,
+          "max_x": 10.992388,
+          "max_z": -214.77892,
+          "path": "concept_zones/main/main_surface_276",
+          "material_path": "concept_zones/main/main_surface_276_refined.mdf2"
+        },
+        {
+          "name": "main_surface_277",
+          "min_x": 4.317607,
+          "min_z": -215.07921,
+          "max_x": 10.850339,
+          "max_z": -210.25449,
+          "path": "concept_zones/main/main_surface_277",
+          "material_path": "concept_zones/main/main_surface_277_refined.mdf2"
+        },
+        {
+          "name": "main_surface_278",
+          "min_x": 7.871338,
+          "min_z": -213.8405,
+          "max_x": 9.055493,
+          "max_z": -213.32487,
+          "path": "concept_zones/main/main_surface_278",
+          "material_path": "concept_zones/main/main_surface_278_refined.mdf2"
+        },
+        {
+          "name": "main_surface_279",
+          "min_x": 4.2730136,
+          "min_z": -218.12082,
+          "max_x": 12.093175,
+          "max_z": -210.14917,
+          "path": "concept_zones/main/main_surface_279",
+          "material_path": "concept_zones/main/main_surface_279_refined.mdf2"
+        },
+        {
+          "name": "main_surface_280",
+          "min_x": 4.600209,
+          "min_z": -214.1878,
+          "max_x": 8.546917,
+          "max_z": -211.82558,
+          "path": "concept_zones/main/main_surface_280",
+          "material_path": "concept_zones/main/main_surface_280_refined.mdf2"
+        },
+        {
+          "name": "main_surface_281",
+          "min_x": 3.2364068,
+          "min_z": -217.16026,
+          "max_x": 11.192627,
+          "max_z": -210.08432,
+          "path": "concept_zones/main/main_surface_281",
+          "material_path": "concept_zones/main/main_surface_281_refined.mdf2"
+        },
+        {
+          "name": "main_surface_282",
+          "min_x": 5.0689344,
+          "min_z": -215.70776,
+          "max_x": 9.303135,
+          "max_z": -213.05153,
+          "path": "concept_zones/main/main_surface_282",
+          "material_path": "concept_zones/main/main_surface_282_refined.mdf2"
+        },
+        {
+          "name": "main_surface_283",
+          "min_x": 3.8466206,
+          "min_z": -217.178,
+          "max_x": 11.625908,
+          "max_z": -210.20766,
+          "path": "concept_zones/main/main_surface_283",
+          "material_path": "concept_zones/main/main_surface_283_refined.mdf2"
+        },
+        {
+          "name": "main_surface_284",
+          "min_x": 7.067329,
+          "min_z": -216.39722,
+          "max_x": 10.6770935,
+          "max_z": -213.75058,
+          "path": "concept_zones/main/main_surface_284",
+          "material_path": "concept_zones/main/main_surface_284_refined.mdf2"
+        },
+        {
+          "name": "main_surface_285",
+          "min_x": 5.311422,
+          "min_z": -217.50595,
+          "max_x": 9.923456,
+          "max_z": -210.3363,
+          "path": "concept_zones/main/main_surface_285",
+          "material_path": "concept_zones/main/main_surface_285_refined.mdf2"
+        },
+        {
+          "name": "main_surface_286",
+          "min_x": 5.010889,
+          "min_z": -215.72972,
+          "max_x": 8.979822,
+          "max_z": -214.28009,
+          "path": "concept_zones/main/main_surface_286",
+          "material_path": "concept_zones/main/main_surface_286_refined.mdf2"
+        },
+        {
+          "name": "main_surface_287",
+          "min_x": 3.8519754,
+          "min_z": -217.58287,
+          "max_x": 12.005511,
+          "max_z": -211.69717,
+          "path": "concept_zones/main/main_surface_287",
+          "material_path": "concept_zones/main/main_surface_287_refined.mdf2"
+        },
+        {
+          "name": "main_surface_288",
+          "min_x": 4.8206024,
+          "min_z": -218.12514,
+          "max_x": 8.764273,
+          "max_z": -212.3974,
+          "path": "concept_zones/main/main_surface_288",
+          "material_path": "concept_zones/main/main_surface_288_refined.mdf2"
+        },
+        {
+          "name": "main_surface_289",
+          "min_x": 6.8924246,
+          "min_z": -234.6264,
+          "max_x": 8.623587,
+          "max_z": -233.11116,
+          "path": "concept_zones/main/main_surface_289",
+          "material_path": "concept_zones/main/main_surface_289_refined.mdf2"
+        },
+        {
+          "name": "main_surface_290",
+          "min_x": 6.5779066,
+          "min_z": -234.80974,
+          "max_x": 8.625934,
+          "max_z": -226.96242,
+          "path": "concept_zones/main/main_surface_290",
+          "material_path": "concept_zones/main/main_surface_290_refined.mdf2"
+        },
+        {
+          "name": "main_surface_291",
+          "min_x": 5.844021,
+          "min_z": -227.8168,
+          "max_x": 9.344857,
+          "max_z": -219.18001,
+          "path": "concept_zones/main/main_surface_291",
+          "material_path": "concept_zones/main/main_surface_291_refined.mdf2"
+        },
+        {
+          "name": "main_surface_292",
+          "min_x": 5.5672426,
+          "min_z": -223.58417,
+          "max_x": 9.650562,
+          "max_z": -219.11989,
+          "path": "concept_zones/main/main_surface_292",
+          "material_path": "concept_zones/main/main_surface_292_refined.mdf2"
+        },
+        {
+          "name": "main_surface_293",
+          "min_x": 4.003751,
+          "min_z": -223.58417,
+          "max_x": 11.274725,
+          "max_z": -210.79434,
+          "path": "concept_zones/main/main_surface_293",
+          "material_path": "concept_zones/main/main_surface_293_refined.mdf2"
+        },
+        {
+          "name": "main_surface_294",
+          "min_x": 4.6079836,
+          "min_z": -217.10849,
+          "max_x": 11.708479,
+          "max_z": -210.48048,
+          "path": "concept_zones/main/main_surface_294",
+          "material_path": "concept_zones/main/main_surface_294_refined.mdf2"
+        },
+        {
+          "name": "main_surface_295",
+          "min_x": 8.457351,
+          "min_z": -143.9142,
+          "max_x": 11.195148,
+          "max_z": -142.53929,
+          "path": "concept_zones/main/main_surface_295"
+        },
+        {
+          "name": "main_surface_296",
+          "min_x": -13.621912,
+          "min_z": -83.10849,
+          "max_x": 23.913088,
+          "max_z": 46.89151,
+          "path": "concept_zones/main/main_surface_296",
+          "material_path": "concept_zones/main/main_surface_296_terminus_wood.mdf2"
+        },
+        {
+          "name": "main_surface_297",
+          "min_x": -13.6398115,
+          "min_z": -111.773735,
+          "max_x": 42.96016,
+          "max_z": 68.10731,
+          "path": "concept_zones/main/main_surface_297",
+          "material_path": "concept_zones/main/main_surface_297_refined.mdf2",
+          "water_materials": {
+            "concept": "concept_zones/main/main_surface_297_concept_selected_effects_primary.mdf2",
+            "dd2": "concept_zones/main/main_surface_297_dd2_selected_effects_primary.mdf2"
+          },
+          "mesh_path": "concept_zones/main/main_surface_297_watervertex.mesh",
+          "base_material_path": "concept_zones/main/main_surface_297_concept_waves_panners.mdf2",
+          "water_meshes": {
+            "concept": "concept_zones/main/main_surface_297_ring_uv1_wave4.mesh",
+            "dd2": "concept_zones/main/main_surface_297_watervertex_ring_uv1_wave4.mesh"
+          },
+          "water_fallbacks": {
+            "concept": "concept_zones/main/main_surface_297_concept_selected_effects_reserve.mdf2",
+            "dd2": "concept_zones/main/main_surface_297_dd2_selected_effects_wave_native.mdf2"
+          },
+          "base_water_materials": {
+            "concept": "concept_zones/main/main_surface_297_concept_portal_native_shockwave.mdf2",
+            "dd2": "concept_zones/main/main_surface_297_dd2_selected_effects_reserve.mdf2"
+          },
+          "base_water_meshes": {
+            "concept": "concept_zones/main/main_surface_297_ring_uv1_wave4.mesh",
+            "dd2": "concept_zones/main/main_surface_297_ring_uv1_wave4.mesh"
+          },
+          "water_animations": {
+            "concept_zones/main/main_surface_297_concept_selected_effects_primary.mdf2": {
+              "Concept_0015": "project_portal_tendrils_atlas",
+              "Concept_0017": "project_portal_wave4_detail_atlas"
+            },
+            "concept_zones/main/main_surface_297_concept_selected_effects_wave_native.mdf2": {
+              "Concept_0015": "project_portal_tendrils_atlas"
+            },
+            "concept_zones/main/main_surface_297_dd2_selected_effects_primary.mdf2": {
+              "Concept_0015": "project_portal_tendrils_atlas",
+              "Concept_0017": "project_portal_wave4_detail_atlas"
+            },
+            "concept_zones/main/main_surface_297_dd2_selected_effects_wave_native.mdf2": {
+              "Concept_0015": "project_portal_tendrils_atlas"
+            }
+          },
+          "water_material_wait_seconds": {
+            "concept": 15,
+            "dd2": 15
+          },
+          "base_water_fallbacks": {
+            "concept": "concept_zones/main/main_surface_297_concept_portal_native_shockwave.mdf2"
+          }
+        },
+        {
+          "name": "main_surface_298",
+          "min_x": 3.865727,
+          "min_z": -104.56069,
+          "max_x": 42.199413,
+          "max_z": -13.973163,
+          "path": "concept_zones/main/main_surface_298",
+          "material_path": "concept_zones/main/main_surface_298_refined.mdf2",
+          "water_materials": {
+            "concept": "concept_zones/main/main_surface_298_selected_effects_primary_lower_glow.mdf2",
+            "dd2": "concept_zones/main/main_surface_298_water_dd2_refined.mdf2"
+          },
+          "mesh_path": "concept_zones/main/main_surface_298_watervertex.mesh",
+          "water_fallbacks": {
+            "concept": "concept_zones/main/main_surface_298_selected_effects_reserve_lower_glow.mdf2"
+          },
+          "base_water_materials": {
+            "concept": "concept_zones/main/main_surface_298_concept_water_atlas_pillar_glow.mdf2"
+          },
+          "water_animations": {
+            "concept_zones/main/main_surface_298_selected_effects_primary_lower_glow.mdf2": {
+              "Concept_0007": "project_water_pillar_compact_atlas",
+              "Concept_PillarLowerFlow": "project_water_pillar_compact_atlas",
+              "Concept_0006": "project_water_pillar_glow_detail_atlas"
+            },
+            "concept_zones/main/main_surface_298_selected_effects_reserve_lower_glow.mdf2": {
+              "Concept_0007": "project_water_pillar_atlas",
+              "Concept_PillarLowerFlow": "project_water_pillar_atlas",
+              "Concept_0006": "project_water_pillar_glow_detail_atlas"
+            },
+            "concept_zones/main/main_surface_298_concept_water_atlas_pillar_glow.mdf2": {
+              "Concept_0006": "project_water_pillar_glow_atlas",
+              "Concept_0007": "project_water_pillar_atlas"
+            }
+          },
+          "pillar_glow": {
+            "actor": "Disc5",
+            "slot": "Concept_0006",
+            "color": [
+              0.067083,
+              1.0,
+              0.9003204
+            ],
+            "range_m": 7.0,
+            "intensity": 6.0,
+            "lights": [
+              {
+                "x": 24.357345581054688,
+                "y": 0.95,
+                "z": -23.83629035949707
+              },
+              {
+                "x": 34.80368423461914,
+                "y": 0.95,
+                "z": -23.83629035949707
+              },
+              {
+                "x": 29.580514907836914,
+                "y": 0.95,
+                "z": -29.058849334716797
+              },
+              {
+                "x": 29.580514907836914,
+                "y": 0.95,
+                "z": -18.613731384277344
+              }
+            ]
+          },
+          "water_meshes": {
+            "concept": "concept_zones/main/main_surface_298_selected_lower_glow.mesh"
+          },
+          "base_water_meshes": {
+            "concept": "concept_zones/main/main_surface_298.mesh"
+          },
+          "base_water_fallbacks": {
+            "concept": "concept_zones/main/main_surface_298_concept_water_atlas_pillar_glow.mdf2"
+          },
+          "water_material_wait_seconds": {
+            "concept": 15
+          }
+        },
+        {
+          "name": "main_surface_299",
+          "min_x": -48.117306,
+          "min_z": -19.472155,
+          "max_x": 58.718678,
+          "max_z": 81.824974,
+          "path": "concept_zones/main/main_surface_299",
+          "material_path": "concept_zones/main/main_surface_299_refined.mdf2",
+          "water_materials": {
+            "concept": "concept_zones/main/main_surface_299_gate_baked.mdf2",
+            "dd2": "concept_zones/main/main_surface_299_gate_baked_dd2.mdf2"
+          },
+          "water_fallbacks": {
+            "concept": "concept_zones/main/main_surface_299_gate_baked.mdf2",
+            "dd2": "concept_zones/main/main_surface_299_gate_baked_dd2.mdf2"
+          },
+          "base_material_path": "concept_zones/main/main_surface_299_concept_animated_surface.mdf2",
+          "water_meshes": {
+            "concept": "concept_zones/main/main_surface_299_gate_baked.mesh",
+            "dd2": "concept_zones/main/main_surface_299_gate_baked.mesh"
+          },
+          "base_water_materials": {
+            "concept": "concept_zones/main/main_surface_299_gate_baked.mdf2",
+            "dd2": "concept_zones/main/main_surface_299_gate_baked_dd2.mdf2"
+          },
+          "base_water_meshes": {
+            "concept": "concept_zones/main/main_surface_299_gate_baked.mesh",
+            "dd2": "concept_zones/main/main_surface_299_gate_baked.mesh"
+          },
+          "water_animations": {
+            "concept_zones/main/main_surface_299_gate_baked.mdf2": {
+              "Concept_0003": "project_water_basin_atlas"
+            }
+          }
+        },
+        {
+          "name": "main_surface_300",
+          "min_x": -39.29131,
+          "min_z": -9.849351,
+          "max_x": 49.89268,
+          "max_z": 81.50167,
+          "path": "concept_zones/main/main_surface_300",
+          "material_path": "concept_zones/main/main_surface_300_archglass_base.mdf2",
+          "water_materials": {
+            "concept": "concept_zones/main/main_surface_300_selected_effects_primary_lower_glow.mdf2",
+            "dd2": "concept_zones/main/main_surface_300_archglass_stairs_baked_dd2.mdf2"
+          },
+          "mesh_path": "concept_zones/main/main_surface_300_archglass.mesh",
+          "water_fallbacks": {
+            "concept": "concept_zones/main/main_surface_300_selected_effects_glass_native_lower_glow.mdf2",
+            "dd2": "concept_zones/main/main_surface_300_archglass_stairs_baked_dd2.mdf2"
+          },
+          "base_material_path": "concept_zones/main/main_surface_300_concept_animated_surface.mdf2",
+          "base_water_materials": {
+            "concept": "concept_zones/main/main_surface_300_pillar_hd_glass_atlas.mdf2",
+            "dd2": "concept_zones/main/main_surface_300_stairs_baked_dd2.mdf2"
+          },
+          "water_animations": {
+            "concept_zones/main/main_surface_300_selected_effects_primary_lower_glow.mdf2": {
+              "Concept_0007": "project_water_pillar_compact_atlas",
+              "Concept_PillarLowerFlow": "project_water_pillar_compact_atlas",
+              "Concept_0006": "project_water_pillar_glow_detail_atlas",
+              "Concept_0014": "project_large_glass_waves_atlas"
+            },
+            "concept_zones/main/main_surface_300_selected_effects_reserve_lower_glow.mdf2": {
+              "Concept_0007": "project_water_pillar_atlas",
+              "Concept_PillarLowerFlow": "project_water_pillar_atlas",
+              "Concept_0006": "project_water_pillar_glow_detail_atlas"
+            },
+            "concept_zones/main/main_surface_300_selected_effects_glass_native_lower_glow.mdf2": {
+              "Concept_0007": "project_water_pillar_compact_atlas",
+              "Concept_PillarLowerFlow": "project_water_pillar_compact_atlas",
+              "Concept_0006": "project_water_pillar_glow_detail_atlas"
+            },
+            "concept_zones/main/main_surface_300_pillar_hd_glass_atlas.mdf2": {
+              "Concept_0006": "project_water_pillar_glow_atlas",
+              "Concept_0007": "project_water_pillar_hd_atlas",
+              "Concept_0014": "project_large_glass_waves_atlas"
+            }
+          },
+          "base_water_fallbacks": {
+            "concept": "concept_zones/main/main_surface_300_pillar_hd_glass_atlas.mdf2"
+          },
+          "pillar_glow": {
+            "actor": "Disc3",
+            "slot": "Concept_0006",
+            "color": [
+              0.067083,
+              1.0,
+              0.9003204
+            ],
+            "range_m": 7.0,
+            "intensity": 6.0,
+            "lights": [
+              {
+                "x": 24.357345581054688,
+                "y": 0.95,
+                "z": 37.67454147338867
+              },
+              {
+                "x": 34.80368423461914,
+                "y": 0.95,
+                "z": 37.67454147338867
+              },
+              {
+                "x": 29.580514907836914,
+                "y": 0.95,
+                "z": 32.45198440551758
+              },
+              {
+                "x": 29.580514907836914,
+                "y": 0.95,
+                "z": 42.897098541259766
+              }
+            ]
+          },
+          "water_meshes": {
+            "concept": "concept_zones/main/main_surface_300_selected_lower_glow.mesh"
+          },
+          "water_material_wait_seconds": {
+            "concept": 15
+          },
+          "base_water_meshes": {
+            "concept": "concept_zones/main/main_surface_300.mesh"
+          }
+        },
+        {
+          "name": "main_surface_301",
+          "min_x": 690.0199,
+          "min_z": -76.89189,
+          "max_x": 954.52344,
+          "max_z": -7.0153656,
+          "path": "concept_zones/main/main_surface_301"
+        },
+        {
+          "name": "main_surface_302",
+          "min_x": 646.26697,
+          "min_z": -62.729294,
+          "max_x": 1029.8538,
+          "max_z": 255.00354,
+          "path": "concept_zones/main/main_surface_302"
+        },
+        {
+          "name": "main_surface_303",
+          "min_x": 569.9583,
+          "min_z": -163.89354,
+          "max_x": 1101.6958,
+          "max_z": 498.57697,
+          "path": "concept_zones/main/main_surface_303",
+          "water_materials": {
+            "concept": "concept_zones/main/main_surface_303_water_concept_refined.mdf2",
+            "dd2": "concept_zones/main/main_surface_303_water_dd2_refined.mdf2"
+          },
+          "mesh_path": "concept_zones/main/main_surface_303_watervertex.mesh"
+        },
+        {
+          "name": "main_surface_304",
+          "min_x": 899.7374,
+          "min_z": -56.278458,
+          "max_x": 911.8338,
+          "max_z": -7.9063873,
+          "path": "concept_zones/main/main_surface_304"
+        },
+        {
+          "name": "main_surface_305",
+          "min_x": 926.24023,
+          "min_z": -6.517853,
+          "max_x": 1054.1489,
+          "max_z": 131.18109,
+          "path": "concept_zones/main/main_surface_305",
+          "material_path": "concept_zones/main/main_surface_305_refined.mdf2",
+          "water_materials": {
+            "concept": "concept_zones/main/main_surface_305_water_concept_refined.mdf2",
+            "dd2": "concept_zones/main/main_surface_305_water_dd2_refined.mdf2"
+          },
+          "mesh_path": "concept_zones/main/main_surface_305_watervertex.mesh"
+        },
+        {
+          "name": "main_surface_306",
+          "min_x": 804.9248,
+          "min_z": 9.415741,
+          "max_x": 1088.0525,
+          "max_z": 248.66238,
+          "path": "concept_zones/main/main_surface_306",
+          "material_path": "concept_zones/main/main_surface_306_refined.mdf2"
+        },
+        {
+          "name": "main_surface_307",
+          "min_x": 983.96497,
+          "min_z": 8.424561,
+          "max_x": 1065.8967,
+          "max_z": 73.6967,
+          "path": "concept_zones/main/main_surface_307"
+        },
+        {
+          "name": "main_surface_308",
+          "min_x": 1296.0833,
+          "min_z": -192.2975,
+          "max_x": 1345.7626,
+          "max_z": -138.40002,
+          "path": "concept_zones/main/main_surface_308",
+          "material_path": "concept_zones/main/main_surface_308_refined.mdf2"
+        },
+        {
+          "name": "main_detail_000",
+          "min_x": -189.5737,
+          "min_z": -551.01215,
+          "max_x": -136.22302,
+          "max_z": -488.64105,
+          "path": "concept_zones/main/main_detail_000"
+        },
+        {
+          "name": "main_detail_001",
+          "min_x": -189.90921,
+          "min_z": -558.50507,
+          "max_x": -136.69821,
+          "max_z": -509.6105,
+          "path": "concept_zones/main/main_detail_001"
+        },
+        {
+          "name": "main_detail_002",
+          "min_x": -190.246,
+          "min_z": -574.1624,
+          "max_x": -136.98926,
+          "max_z": -517.13684,
+          "path": "concept_zones/main/main_detail_002"
+        },
+        {
+          "name": "main_detail_003",
+          "min_x": -192.96936,
+          "min_z": -593.9002,
+          "max_x": -137.33403,
+          "max_z": -531.62213,
+          "path": "concept_zones/main/main_detail_003"
+        },
+        {
+          "name": "main_detail_004",
+          "min_x": -182.45915,
+          "min_z": -619.4797,
+          "max_x": -117.29343,
+          "max_z": -560.3112,
+          "path": "concept_zones/main/main_detail_004"
+        },
+        {
+          "name": "main_detail_005",
+          "min_x": -167.51892,
+          "min_z": -622.5786,
+          "max_x": -112.59781,
+          "max_z": -567.40784,
+          "path": "concept_zones/main/main_detail_005"
+        },
+        {
+          "name": "main_detail_006",
+          "min_x": -159.82349,
+          "min_z": -610.9597,
+          "max_x": -106.092255,
+          "max_z": -558.5131,
+          "path": "concept_zones/main/main_detail_006"
+        },
+        {
+          "name": "main_detail_007",
+          "min_x": -158.08138,
+          "min_z": -607.0908,
+          "max_x": -108.22052,
+          "max_z": -550.87634,
+          "path": "concept_zones/main/main_detail_007"
+        },
+        {
+          "name": "main_detail_008",
+          "min_x": -157.4503,
+          "min_z": -598.4747,
+          "max_x": -102.77793,
+          "max_z": -548.58374,
+          "path": "concept_zones/main/main_detail_008"
+        },
+        {
+          "name": "main_detail_009",
+          "min_x": -204.00124,
+          "min_z": -427.3913,
+          "max_x": -145.49484,
+          "max_z": -364.61456,
+          "path": "concept_zones/main/main_detail_009"
+        },
+        {
+          "name": "main_detail_010",
+          "min_x": -233.39053,
+          "min_z": -498.85074,
+          "max_x": -129.32358,
+          "max_z": -377.8957,
+          "path": "concept_zones/main/main_detail_010"
+        },
+        {
+          "name": "main_detail_011",
+          "min_x": -181.19693,
+          "min_z": -507.72806,
+          "max_x": -128.05722,
+          "max_z": -453.64645,
+          "path": "concept_zones/main/main_detail_011"
+        },
+        {
+          "name": "main_detail_012",
+          "min_x": -184.50702,
+          "min_z": -534.9624,
+          "max_x": -132.97723,
+          "max_z": -427.64285,
+          "path": "concept_zones/main/main_detail_012"
+        },
+        {
+          "name": "main_detail_013",
+          "min_x": -188.25568,
+          "min_z": -469.2801,
+          "max_x": -137.51047,
+          "max_z": -407.21063,
+          "path": "concept_zones/main/main_detail_013"
+        },
+        {
+          "name": "main_detail_014",
+          "min_x": -188.25053,
+          "min_z": -479.73605,
+          "max_x": -137.8539,
+          "max_z": -425.57513,
+          "path": "concept_zones/main/main_detail_014"
+        },
+        {
+          "name": "main_detail_015",
+          "min_x": -182.75174,
+          "min_z": -485.91177,
+          "max_x": -132.65845,
+          "max_z": -437.94977,
+          "path": "concept_zones/main/main_detail_015"
+        },
+        {
+          "name": "main_detail_016",
+          "min_x": -196.8907,
+          "min_z": -366.07687,
+          "max_x": -156.86644,
+          "max_z": -359.13895,
+          "path": "concept_zones/main/main_detail_016"
+        },
+        {
+          "name": "main_detail_017",
+          "min_x": -198.30405,
+          "min_z": -364.26102,
+          "max_x": -158.76181,
+          "max_z": -359.355,
+          "path": "concept_zones/main/main_detail_017"
+        },
+        {
+          "name": "main_detail_018",
+          "min_x": -198.46126,
+          "min_z": -363.9399,
+          "max_x": -159.70453,
+          "max_z": -359.60538,
+          "path": "concept_zones/main/main_detail_018"
+        },
+        {
+          "name": "main_detail_019",
+          "min_x": -198.77466,
+          "min_z": -364.4858,
+          "max_x": -159.09645,
+          "max_z": -359.50348,
+          "path": "concept_zones/main/main_detail_019"
+        },
+        {
+          "name": "main_detail_020",
+          "min_x": -198.9301,
+          "min_z": -366.9341,
+          "max_x": -158.92421,
+          "max_z": -359.53775,
+          "path": "concept_zones/main/main_detail_020"
+        },
+        {
+          "name": "main_detail_021",
+          "min_x": -200.80278,
+          "min_z": -371.48825,
+          "max_x": -158.50688,
+          "max_z": -359.8106,
+          "path": "concept_zones/main/main_detail_021"
+        },
+        {
+          "name": "main_detail_022",
+          "min_x": -169.75792,
+          "min_z": -363.75214,
+          "max_x": -157.78677,
+          "max_z": -360.03284,
+          "path": "concept_zones/main/main_detail_022"
+        },
+        {
+          "name": "main_detail_023",
+          "min_x": -199.51921,
+          "min_z": -367.13272,
+          "max_x": -158.18475,
+          "max_z": -360.03033,
+          "path": "concept_zones/main/main_detail_023"
+        },
+        {
+          "name": "main_detail_024",
+          "min_x": -163.12549,
+          "min_z": -363.06396,
+          "max_x": -161.89467,
+          "max_z": -361.7715,
+          "path": "concept_zones/main/main_detail_024"
+        },
+        {
+          "name": "main_detail_025",
+          "min_x": -195.47943,
+          "min_z": -361.46515,
+          "max_x": -194.26584,
+          "max_z": -360.05344,
+          "path": "concept_zones/main/main_detail_025"
+        },
+        {
+          "name": "main_detail_026",
+          "min_x": -159.6071,
+          "min_z": -366.67792,
+          "max_x": -158.0928,
+          "max_z": -365.42593,
+          "path": "concept_zones/main/main_detail_026"
+        },
+        {
+          "name": "main_detail_027",
+          "min_x": -160.42476,
+          "min_z": -363.70435,
+          "max_x": -159.2114,
+          "max_z": -362.2733,
+          "path": "concept_zones/main/main_detail_027"
+        },
+        {
+          "name": "main_detail_028",
+          "min_x": -191.7116,
+          "min_z": -362.07626,
+          "max_x": -190.5302,
+          "max_z": -360.67365,
+          "path": "concept_zones/main/main_detail_028"
+        },
+        {
+          "name": "main_detail_029",
+          "min_x": -199.14513,
+          "min_z": -362.90158,
+          "max_x": -197.87267,
+          "max_z": -361.38635,
+          "path": "concept_zones/main/main_detail_029"
+        },
+        {
+          "name": "main_detail_030",
+          "min_x": -198.59389,
+          "min_z": -363.47406,
+          "max_x": -197.49341,
+          "max_z": -362.17065,
+          "path": "concept_zones/main/main_detail_030"
+        },
+        {
+          "name": "main_detail_031",
+          "min_x": -194.42563,
+          "min_z": -360.79623,
+          "max_x": -192.89629,
+          "max_z": -359.53238,
+          "path": "concept_zones/main/main_detail_031"
+        },
+        {
+          "name": "main_detail_032",
+          "min_x": -194.72783,
+          "min_z": -361.81708,
+          "max_x": -193.36157,
+          "max_z": -360.57474,
+          "path": "concept_zones/main/main_detail_032"
+        },
+        {
+          "name": "main_detail_033",
+          "min_x": -199.00397,
+          "min_z": -361.91995,
+          "max_x": -197.65993,
+          "max_z": -360.66666,
+          "path": "concept_zones/main/main_detail_033"
+        },
+        {
+          "name": "main_detail_034",
+          "min_x": -165.68457,
+          "min_z": -361.71695,
+          "max_x": -164.1536,
+          "max_z": -360.44827,
+          "path": "concept_zones/main/main_detail_034"
+        },
+        {
+          "name": "main_detail_035",
+          "min_x": -168.64563,
+          "min_z": -362.32236,
+          "max_x": -167.41365,
+          "max_z": -360.85223,
+          "path": "concept_zones/main/main_detail_035"
+        },
+        {
+          "name": "main_detail_036",
+          "min_x": -159.05292,
+          "min_z": -363.4451,
+          "max_x": -157.92581,
+          "max_z": -362.11172,
+          "path": "concept_zones/main/main_detail_036"
+        },
+        {
+          "name": "main_detail_037",
+          "min_x": -167.9364,
+          "min_z": -361.41595,
+          "max_x": -166.44344,
+          "max_z": -360.15775,
+          "path": "concept_zones/main/main_detail_037"
+        },
+        {
+          "name": "main_detail_038",
+          "min_x": -160.88673,
+          "min_z": -364.635,
+          "max_x": -160.08621,
+          "max_z": -363.74548,
+          "path": "concept_zones/main/main_detail_038"
+        },
+        {
+          "name": "main_detail_039",
+          "min_x": -196.41585,
+          "min_z": -360.40698,
+          "max_x": -195.50473,
+          "max_z": -359.68265,
+          "path": "concept_zones/main/main_detail_039"
+        },
+        {
+          "name": "main_detail_040",
+          "min_x": -159.85802,
+          "min_z": -366.57394,
+          "max_x": -158.88869,
+          "max_z": -365.69714,
+          "path": "concept_zones/main/main_detail_040"
+        },
+        {
+          "name": "main_detail_041",
+          "min_x": -189.38928,
+          "min_z": -361.17874,
+          "max_x": -188.45566,
+          "max_z": -360.20633,
+          "path": "concept_zones/main/main_detail_041"
+        },
+        {
+          "name": "main_detail_042",
+          "min_x": -196.25626,
+          "min_z": -361.0457,
+          "max_x": -195.32336,
+          "max_z": -360.07147,
+          "path": "concept_zones/main/main_detail_042"
+        },
+        {
+          "name": "main_detail_043",
+          "min_x": -194.78902,
+          "min_z": -360.6984,
+          "max_x": -193.92567,
+          "max_z": -359.7851,
+          "path": "concept_zones/main/main_detail_043"
+        },
+        {
+          "name": "main_detail_044",
+          "min_x": -196.7553,
+          "min_z": -361.87244,
+          "max_x": -195.86313,
+          "max_z": -361.1247,
+          "path": "concept_zones/main/main_detail_044"
+        },
+        {
+          "name": "main_detail_045",
+          "min_x": -198.96127,
+          "min_z": -361.89218,
+          "max_x": -198.07812,
+          "max_z": -361.106,
+          "path": "concept_zones/main/main_detail_045"
+        },
+        {
+          "name": "main_detail_046",
+          "min_x": -192.79807,
+          "min_z": -361.46866,
+          "max_x": -191.8299,
+          "max_z": -360.53387,
+          "path": "concept_zones/main/main_detail_046"
+        },
+        {
+          "name": "main_detail_047",
+          "min_x": -191.10005,
+          "min_z": -360.49985,
+          "max_x": -190.15875,
+          "max_z": -359.70737,
+          "path": "concept_zones/main/main_detail_047"
+        },
+        {
+          "name": "main_detail_048",
+          "min_x": -165.5897,
+          "min_z": -360.51978,
+          "max_x": -164.60397,
+          "max_z": -359.61005,
+          "path": "concept_zones/main/main_detail_048"
+        },
+        {
+          "name": "main_detail_049",
+          "min_x": -159.36522,
+          "min_z": -360.42032,
+          "max_x": -158.44608,
+          "max_z": -359.5351,
+          "path": "concept_zones/main/main_detail_049"
+        },
+        {
+          "name": "main_detail_050",
+          "min_x": -163.8516,
+          "min_z": -360.6733,
+          "max_x": -163.10388,
+          "max_z": -359.78113,
+          "path": "concept_zones/main/main_detail_050"
+        },
+        {
+          "name": "main_detail_051",
+          "min_x": -196.97166,
+          "min_z": -360.7747,
+          "max_x": -196.15256,
+          "max_z": -359.8249,
+          "path": "concept_zones/main/main_detail_051"
+        },
+        {
+          "name": "main_detail_052",
+          "min_x": -199.21677,
+          "min_z": -366.5067,
+          "max_x": -198.251,
+          "max_z": -365.63562,
+          "path": "concept_zones/main/main_detail_052"
+        },
+        {
+          "name": "main_detail_053",
+          "min_x": -199.11954,
+          "min_z": -363.90625,
+          "max_x": -198.19254,
+          "max_z": -362.9222,
+          "path": "concept_zones/main/main_detail_053"
+        },
+        {
+          "name": "main_detail_054",
+          "min_x": -198.64763,
+          "min_z": -364.2379,
+          "max_x": -197.78328,
+          "max_z": -363.276,
+          "path": "concept_zones/main/main_detail_054"
+        },
+        {
+          "name": "main_detail_055",
+          "min_x": -165.55385,
+          "min_z": -361.14322,
+          "max_x": -164.84785,
+          "max_z": -360.22858,
+          "path": "concept_zones/main/main_detail_055"
+        },
+        {
+          "name": "main_detail_056",
+          "min_x": -168.78983,
+          "min_z": -360.68262,
+          "max_x": -167.87796,
+          "max_z": -359.82388,
+          "path": "concept_zones/main/main_detail_056"
+        },
+        {
+          "name": "main_detail_057",
+          "min_x": -168.74405,
+          "min_z": -361.97653,
+          "max_x": -168.01878,
+          "max_z": -361.0646,
+          "path": "concept_zones/main/main_detail_057"
+        },
+        {
+          "name": "main_detail_058",
+          "min_x": -168.87633,
+          "min_z": -361.33038,
+          "max_x": -168.0126,
+          "max_z": -360.36868,
+          "path": "concept_zones/main/main_detail_058"
+        },
+        {
+          "name": "main_detail_059",
+          "min_x": -196.57646,
+          "min_z": -364.04538,
+          "max_x": -158.43034,
+          "max_z": -359.5321,
+          "path": "concept_zones/main/main_detail_059"
+        },
+        {
+          "name": "main_detail_060",
+          "min_x": -195.52193,
+          "min_z": -362.63013,
+          "max_x": -159.68852,
+          "max_z": -359.7502,
+          "path": "concept_zones/main/main_detail_060"
+        },
+        {
+          "name": "main_detail_061",
+          "min_x": -194.32419,
+          "min_z": -361.22333,
+          "max_x": -167.4954,
+          "max_z": -360.08234,
+          "path": "concept_zones/main/main_detail_061"
+        },
+        {
+          "name": "main_detail_062",
+          "min_x": -194.5278,
+          "min_z": -361.91266,
+          "max_x": -193.39009,
+          "max_z": -360.22488,
+          "path": "concept_zones/main/main_detail_062"
+        },
+        {
+          "name": "main_detail_063",
+          "min_x": -196.43721,
+          "min_z": -360.89786,
+          "max_x": -195.29156,
+          "max_z": -359.31686,
+          "path": "concept_zones/main/main_detail_063"
+        },
+        {
+          "name": "main_detail_064",
+          "min_x": -159.1644,
+          "min_z": -365.9198,
+          "max_x": -157.60837,
+          "max_z": -364.6476,
+          "path": "concept_zones/main/main_detail_064"
+        },
+        {
+          "name": "main_detail_065",
+          "min_x": -194.46594,
+          "min_z": -360.58475,
+          "max_x": -192.90338,
+          "max_z": -359.36194,
+          "path": "concept_zones/main/main_detail_065"
+        },
+        {
+          "name": "main_detail_066",
+          "min_x": -162.71408,
+          "min_z": -361.6996,
+          "max_x": -161.18652,
+          "max_z": -360.32083,
+          "path": "concept_zones/main/main_detail_066"
+        },
+        {
+          "name": "main_detail_067",
+          "min_x": -159.71107,
+          "min_z": -362.60867,
+          "max_x": -158.58351,
+          "max_z": -360.90378,
+          "path": "concept_zones/main/main_detail_067"
+        },
+        {
+          "name": "main_detail_068",
+          "min_x": -238.97993,
+          "min_z": -406.16766,
+          "max_x": -162.38658,
+          "max_z": -359.75937,
+          "path": "concept_zones/main/main_detail_068"
+        },
+        {
+          "name": "main_detail_069",
+          "min_x": -199.38869,
+          "min_z": -365.96732,
+          "max_x": -158.55171,
+          "max_z": -359.99512,
+          "path": "concept_zones/main/main_detail_069"
+        },
+        {
+          "name": "main_detail_070",
+          "min_x": -199.06549,
+          "min_z": -365.59717,
+          "max_x": -159.29846,
+          "max_z": -359.95328,
+          "path": "concept_zones/main/main_detail_070"
+        },
+        {
+          "name": "main_detail_071",
+          "min_x": -199.31145,
+          "min_z": -366.62323,
+          "max_x": -157.43115,
+          "max_z": -359.96964,
+          "path": "concept_zones/main/main_detail_071"
+        },
+        {
+          "name": "main_detail_072",
+          "min_x": -198.53822,
+          "min_z": -366.26956,
+          "max_x": -158.66814,
+          "max_z": -360.10425,
+          "path": "concept_zones/main/main_detail_072"
+        },
+        {
+          "name": "main_detail_073",
+          "min_x": -44.279205,
+          "min_z": -624.22363,
+          "max_x": 9.726032,
+          "max_z": -570.985,
+          "path": "concept_zones/main/main_detail_073"
+        },
+        {
+          "name": "main_detail_074",
+          "min_x": -151.77171,
+          "min_z": -625.0997,
+          "max_x": 10.634305,
+          "max_z": -545.8718,
+          "path": "concept_zones/main/main_detail_074"
+        },
+        {
+          "name": "main_detail_075",
+          "min_x": -140.58878,
+          "min_z": -615.24084,
+          "max_x": -85.568085,
+          "max_z": -551.1516,
+          "path": "concept_zones/main/main_detail_075"
+        },
+        {
+          "name": "main_detail_076",
+          "min_x": -136.30655,
+          "min_z": -630.2708,
+          "max_x": -79.19498,
+          "max_z": -563.18823,
+          "path": "concept_zones/main/main_detail_076"
+        },
+        {
+          "name": "main_detail_077",
+          "min_x": -111.10174,
+          "min_z": -630.26276,
+          "max_x": -44.293495,
+          "max_z": -577.33594,
+          "path": "concept_zones/main/main_detail_077"
+        },
+        {
+          "name": "main_detail_078",
+          "min_x": -84.41352,
+          "min_z": -631.8179,
+          "max_x": -25.776434,
+          "max_z": -577.1766,
+          "path": "concept_zones/main/main_detail_078"
+        },
+        {
+          "name": "main_detail_079",
+          "min_x": -75.50145,
+          "min_z": -642.38007,
+          "max_x": -25.223988,
+          "max_z": -598.6562,
+          "path": "concept_zones/main/main_detail_079"
+        },
+        {
+          "name": "main_detail_080",
+          "min_x": -89.08847,
+          "min_z": -413.75607,
+          "max_x": 14.140714,
+          "max_z": -361.14627,
+          "path": "concept_zones/main/main_detail_080"
+        },
+        {
+          "name": "main_detail_081",
+          "min_x": -117.132805,
+          "min_z": -421.52182,
+          "max_x": -59.31254,
+          "max_z": -369.99973,
+          "path": "concept_zones/main/main_detail_081"
+        },
+        {
+          "name": "main_detail_082",
+          "min_x": -126.6013,
+          "min_z": -424.23984,
+          "max_x": -74.22508,
+          "max_z": -375.23843,
+          "path": "concept_zones/main/main_detail_082"
+        },
+        {
+          "name": "main_detail_083",
+          "min_x": -98.34234,
+          "min_z": -385.2326,
+          "max_x": -22.101406,
+          "max_z": -316.6823,
+          "path": "concept_zones/main/main_detail_083"
+        },
+        {
+          "name": "main_detail_084",
+          "min_x": -102.7747,
+          "min_z": -405.51202,
+          "max_x": -8.878193,
+          "max_z": -278.54364,
+          "path": "concept_zones/main/main_detail_084"
+        },
+        {
+          "name": "main_detail_085",
+          "min_x": -103.87596,
+          "min_z": -396.51617,
+          "max_x": -42.21559,
+          "max_z": -260.44037,
+          "path": "concept_zones/main/main_detail_085"
+        },
+        {
+          "name": "main_detail_086",
+          "min_x": -111.425186,
+          "min_z": -395.86853,
+          "max_x": -51.42478,
+          "max_z": -342.66287,
+          "path": "concept_zones/main/main_detail_086"
+        },
+        {
+          "name": "main_detail_087",
+          "min_x": -94.98782,
+          "min_z": -274.65186,
+          "max_x": -1.1286024,
+          "max_z": -204.47168,
+          "path": "concept_zones/main/main_detail_087"
+        },
+        {
+          "name": "main_detail_088",
+          "min_x": -80.34166,
+          "min_z": -256.88852,
+          "max_x": -18.595842,
+          "max_z": -172.36053,
+          "path": "concept_zones/main/main_detail_088"
+        },
+        {
+          "name": "main_detail_089",
+          "min_x": -53.441032,
+          "min_z": -215.49501,
+          "max_x": -5.1594753,
+          "max_z": -164.44907,
+          "path": "concept_zones/main/main_detail_089"
+        },
+        {
+          "name": "main_detail_090",
+          "min_x": -23.87185,
+          "min_z": -628.2346,
+          "max_x": 34.413822,
+          "max_z": -575.21045,
+          "path": "concept_zones/main/main_detail_090"
+        },
+        {
+          "name": "main_detail_091",
+          "min_x": 7.776369,
+          "min_z": -635.24677,
+          "max_x": 61.14706,
+          "max_z": -581.5048,
+          "path": "concept_zones/main/main_detail_091"
+        },
+        {
+          "name": "main_detail_092",
+          "min_x": 9.871799,
+          "min_z": -632.7011,
+          "max_x": 91.82747,
+          "max_z": -581.6248,
+          "path": "concept_zones/main/main_detail_092"
+        },
+        {
+          "name": "main_detail_093",
+          "min_x": 57.432274,
+          "min_z": -628.4781,
+          "max_x": 122.27573,
+          "max_z": -575.41754,
+          "path": "concept_zones/main/main_detail_093"
+        },
+        {
+          "name": "main_detail_094",
+          "min_x": 77.550064,
+          "min_z": -628.6244,
+          "max_x": 126.078804,
+          "max_z": -575.1486,
+          "path": "concept_zones/main/main_detail_094"
+        },
+        {
+          "name": "main_detail_095",
+          "min_x": 86.29859,
+          "min_z": -629.311,
+          "max_x": 134.74518,
+          "max_z": -575.4269,
+          "path": "concept_zones/main/main_detail_095"
+        },
+        {
+          "name": "main_detail_096",
+          "min_x": 17.642395,
+          "min_z": -308.585,
+          "max_x": 45.41259,
+          "max_z": -274.89432,
+          "path": "concept_zones/main/main_detail_096"
+        },
+        {
+          "name": "main_detail_097",
+          "min_x": 17.76986,
+          "min_z": -276.2328,
+          "max_x": 19.143063,
+          "max_z": -275.07242,
+          "path": "concept_zones/main/main_detail_097"
+        },
+        {
+          "name": "main_detail_098",
+          "min_x": 41.364994,
+          "min_z": -302.06845,
+          "max_x": 43.288803,
+          "max_z": -300.10342,
+          "path": "concept_zones/main/main_detail_098"
+        },
+        {
+          "name": "main_detail_099",
+          "min_x": 40.31708,
+          "min_z": -309.0464,
+          "max_x": 48.526867,
+          "max_z": -300.03293,
+          "path": "concept_zones/main/main_detail_099"
+        },
+        {
+          "name": "main_detail_100",
+          "min_x": 38.361977,
+          "min_z": -310.14398,
+          "max_x": 47.18106,
+          "max_z": -300.45264,
+          "path": "concept_zones/main/main_detail_100"
+        },
+        {
+          "name": "main_detail_101",
+          "min_x": 38.48998,
+          "min_z": -309.96396,
+          "max_x": 48.959736,
+          "max_z": -300.3718,
+          "path": "concept_zones/main/main_detail_101"
+        },
+        {
+          "name": "main_detail_102",
+          "min_x": 41.842487,
+          "min_z": -302.2144,
+          "max_x": 42.997623,
+          "max_z": -300.9139,
+          "path": "concept_zones/main/main_detail_102"
+        },
+        {
+          "name": "main_detail_103",
+          "min_x": 41.55629,
+          "min_z": -309.59885,
+          "max_x": 42.814137,
+          "max_z": -308.06808,
+          "path": "concept_zones/main/main_detail_103"
+        },
+        {
+          "name": "main_detail_104",
+          "min_x": 45.720516,
+          "min_z": -302.23398,
+          "max_x": 46.63331,
+          "max_z": -301.50458,
+          "path": "concept_zones/main/main_detail_104"
+        },
+        {
+          "name": "main_detail_105",
+          "min_x": 41.33447,
+          "min_z": -301.68558,
+          "max_x": 42.301926,
+          "max_z": -300.75,
+          "path": "concept_zones/main/main_detail_105"
+        },
+        {
+          "name": "main_detail_106",
+          "min_x": 41.056152,
+          "min_z": -301.80914,
+          "max_x": 41.890648,
+          "max_z": -300.8558,
+          "path": "concept_zones/main/main_detail_106"
+        },
+        {
+          "name": "main_detail_107",
+          "min_x": 39.355698,
+          "min_z": -308.96198,
+          "max_x": 48.558018,
+          "max_z": -300.74194,
+          "path": "concept_zones/main/main_detail_107"
+        },
+        {
+          "name": "main_detail_108",
+          "min_x": 42.6659,
+          "min_z": -308.10635,
+          "max_x": 45.770874,
+          "max_z": -299.96445,
+          "path": "concept_zones/main/main_detail_108"
+        },
+        {
+          "name": "main_detail_109",
+          "min_x": 39.65487,
+          "min_z": -302.34805,
+          "max_x": 41.19972,
+          "max_z": -300.89767,
+          "path": "concept_zones/main/main_detail_109"
+        },
+        {
+          "name": "main_detail_110",
+          "min_x": 38.2802,
+          "min_z": -305.93506,
+          "max_x": 39.4812,
+          "max_z": -304.37146,
+          "path": "concept_zones/main/main_detail_110"
+        },
+        {
+          "name": "main_detail_111",
+          "min_x": 38.873444,
+          "min_z": -306.19016,
+          "max_x": 40.11293,
+          "max_z": -304.62943,
+          "path": "concept_zones/main/main_detail_111"
+        },
+        {
+          "name": "main_detail_112",
+          "min_x": 43.16345,
+          "min_z": -310.46756,
+          "max_x": 44.668243,
+          "max_z": -308.989,
+          "path": "concept_zones/main/main_detail_112"
+        },
+        {
+          "name": "main_detail_113",
+          "min_x": -21.951443,
+          "min_z": -395.81644,
+          "max_x": 44.15944,
+          "max_z": -306.77188,
+          "path": "concept_zones/main/main_detail_113"
+        },
+        {
+          "name": "main_detail_114",
+          "min_x": -4.2749443,
+          "min_z": -406.2104,
+          "max_x": 72.94169,
+          "max_z": -334.85928,
+          "path": "concept_zones/main/main_detail_114"
+        },
+        {
+          "name": "main_detail_115",
+          "min_x": 43.77109,
+          "min_z": -371.61884,
+          "max_x": 105.26126,
+          "max_z": -299.74203,
+          "path": "concept_zones/main/main_detail_115"
+        },
+        {
+          "name": "main_detail_116",
+          "min_x": 49.78946,
+          "min_z": -334.7801,
+          "max_x": 110.51286,
+          "max_z": -234.63464,
+          "path": "concept_zones/main/main_detail_116"
+        },
+        {
+          "name": "main_detail_117",
+          "min_x": 39.948956,
+          "min_z": -310.06393,
+          "max_x": 119.5507,
+          "max_z": -256.43854,
+          "path": "concept_zones/main/main_detail_117"
+        },
+        {
+          "name": "main_detail_118",
+          "min_x": 38.526978,
+          "min_z": -310.08063,
+          "max_x": 48.241375,
+          "max_z": -301.0713,
+          "path": "concept_zones/main/main_detail_118"
+        },
+        {
+          "name": "main_detail_119",
+          "min_x": 11.869247,
+          "min_z": -227.86153,
+          "max_x": 69.261986,
+          "max_z": -151.51932,
+          "path": "concept_zones/main/main_detail_119"
+        },
+        {
+          "name": "main_detail_120",
+          "min_x": 32.680855,
+          "min_z": -246.83986,
+          "max_x": 113.02039,
+          "max_z": -188.983,
+          "path": "concept_zones/main/main_detail_120"
+        },
+        {
+          "name": "main_detail_121",
+          "min_x": 36.19802,
+          "min_z": -261.9968,
+          "max_x": 109.75501,
+          "max_z": -211.57227,
+          "path": "concept_zones/main/main_detail_121"
+        },
+        {
+          "name": "main_repair_stairs6",
+          "min_x": -20.765936,
+          "min_z": -305.53058,
+          "max_x": -13.405935,
+          "max_z": -295.6106,
+          "path": "concept_zones/main/main_repair_stairs6"
+        },
+        {
+          "name": "main_waves_panner_secondary",
+          "min_x": -13.6398115,
+          "min_z": -81.89269,
+          "max_x": 23.660187,
+          "max_z": 68.10731,
+          "path": "concept_zones/main/main_waves_panner_secondary",
+          "material_path": "concept_zones/main/main_waves_panner_secondary.mdf2",
+          "water_style": "concept"
+        }
+      ],
+      "collision": "concept_zones/main/main.mcol.29030",
+      "floor_prefab": "concept_zones/main/main-floor.pfb",
+      "assigned_albedo_count": 74,
+      "water_styles": [
+        "concept",
+        "dd2"
+      ],
+      "foliage": {
+        "prefab": "concept_zones/main/foliage/main-painted.pfb",
+        "placements": 6976,
+        "source_total": 7378,
+        "mesh_variants": 313,
+        "stream_layout": "concept_zones/foliage_main_layout.json",
+        "zero_scale": 0,
+        "render_chunks": 3435
+      },
+      "source_mesh_placements": 7569
+    }
+  },
+  "entries": [
+    {
+      "name": "Main",
+      "map": "Main",
+      "x": 4.0,
+      "y": 2.32715913,
+      "z": -38.0
+    },
+    {
+      "name": "Bastok study",
+      "map": "Main",
+      "x": 713.57572875,
+      "y": 100.8824569,
+      "z": 144.82572875
+    },
+    {
+      "name": "Jeuno study",
+      "map": "Main",
+      "x": -2308.76,
+      "y": 262.77596549,
+      "z": 1847.98
+    },
+    {
+      "name": "San d'Oria study",
+      "map": "Main",
+      "x": -469.1,
+      "y": 100.42987317,
+      "z": -138.23
+    }
+  ]
+}

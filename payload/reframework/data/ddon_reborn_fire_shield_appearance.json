@@ -1,0 +1,16 @@
+{
+  "b": 0.08,
+  "blink_orb_size": 200,
+  "dash_distance": 8.0,
+  "g": 0.36,
+  "hollow_depth": 0,
+  "orb_count": 16,
+  "orb_size": 100,
+  "r": 1,
+  "shield_size": 100,
+  "sphere_b": 0.12,
+  "sphere_depth": 2,
+  "sphere_g": 0.43,
+  "sphere_r": 1,
+  "transparency": 33
+}
