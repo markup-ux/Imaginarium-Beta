@@ -1,0 +1,317 @@
+{
+    "debug": false,
+    "enabled": true,
+    "language": "en",
+    "schemaVersion": 12,
+    "selectedPreset": "user:1",
+    "selectedPresetModified": false,
+    "settings": {
+        "_meta": {
+            "presetSchemaVersion": 11
+        },
+        "damageDealtModifier": {
+            "hiredPawn": 1.0,
+            "mainPawn": 1.0,
+            "other": 1.0,
+            "strayPawn": 1.0
+        },
+        "damageFromEnemies": {
+            "other": {
+                "enemyBoss": 1.0,
+                "enemySmall": 1.0
+            }
+        },
+        "debilitationModifier": {
+            "byType": {
+                "1": 1.0,
+                "10": 1.0,
+                "11": 1.0,
+                "12": 1.0,
+                "2": 1.0,
+                "3": 1.0,
+                "4": 1.0,
+                "5": 1.0,
+                "8": 1.0
+            },
+            "enemyBoss": 1.0,
+            "enemySmall": 1.0,
+            "other": 1.0,
+            "partyPawn": 1.0,
+            "player": 1.0
+        },
+        "difficulty": {
+            "families": null,
+            "modVariantRegionalStats": {
+                "apex": false,
+                "bestiary": false
+            },
+            "night": {
+                "cells": {
+                    "boss": {
+                        "damageToArisen": 1.0,
+                        "hp": 1.0,
+                        "stagger": 1.0
+                    },
+                    "normal": {
+                        "damageToArisen": 1.0,
+                        "hp": 1.0,
+                        "stagger": 1.0
+                    }
+                },
+                "enabled": false
+            },
+            "overall": {
+                "base": 1.0,
+                "cells": {
+                    "boss": {
+                        "damageToArisen": 1.0,
+                        "hp": 1.0,
+                        "stagger": 1.0
+                    },
+                    "normal": {
+                        "damageToArisen": 1.0,
+                        "hp": 1.0,
+                        "stagger": 1.0
+                    }
+                },
+                "pawnDamage": {
+                    "boss": 1.0,
+                    "normal": 1.0
+                }
+            },
+            "partyHp": {
+                "boss": {
+                    "1": 1.0,
+                    "2": 1.0,
+                    "3": 1.0
+                },
+                "normal": {
+                    "1": 1.0,
+                    "2": 1.0,
+                    "3": 1.0
+                }
+            },
+            "regions": {
+                "battahl": {
+                    "base": 1,
+                    "cells": {
+                        "boss": {
+                            "damageToArisen": 1,
+                            "hp": 1,
+                            "stagger": 1
+                        },
+                        "normal": {
+                            "damageToArisen": 1,
+                            "hp": 1,
+                            "stagger": 1
+                        }
+                    }
+                },
+                "centralVermund": {
+                    "base": 1,
+                    "cells": {
+                        "boss": {
+                            "damageToArisen": 1,
+                            "hp": 1,
+                            "stagger": 1
+                        },
+                        "normal": {
+                            "damageToArisen": 1,
+                            "hp": 1,
+                            "stagger": 1
+                        }
+                    }
+                },
+                "guercoMountainRange": {
+                    "base": 1,
+                    "cells": {
+                        "boss": {
+                            "damageToArisen": 1,
+                            "hp": 1,
+                            "stagger": 1
+                        },
+                        "normal": {
+                            "damageToArisen": 1,
+                            "hp": 1,
+                            "stagger": 1
+                        }
+                    }
+                },
+                "lostRites": {
+                    "base": 1.0,
+                    "cells": {
+                        "boss": {
+                            "damageToArisen": 1.0,
+                            "hp": 1.0,
+                            "stagger": 1.0
+                        },
+                        "normal": {
+                            "damageToArisen": 1.0,
+                            "hp": 1.0,
+                            "stagger": 1.0
+                        }
+                    }
+                },
+                "malachiteForest": {
+                    "base": 1,
+                    "cells": {
+                        "boss": {
+                            "damageToArisen": 1,
+                            "hp": 1,
+                            "stagger": 1
+                        },
+                        "normal": {
+                            "damageToArisen": 1,
+                            "hp": 1,
+                            "stagger": 1
+                        }
+                    }
+                },
+                "norgan": {
+                    "base": 1.0,
+                    "cells": {
+                        "boss": {
+                            "damageToArisen": 1.0,
+                            "hp": 1.0,
+                            "stagger": 1.0
+                        },
+                        "normal": {
+                            "damageToArisen": 1.0,
+                            "hp": 1.0,
+                            "stagger": 1.0
+                        }
+                    }
+                },
+                "northernVermund": {
+                    "base": 1,
+                    "cells": {
+                        "boss": {
+                            "damageToArisen": 1,
+                            "hp": 1,
+                            "stagger": 1
+                        },
+                        "normal": {
+                            "damageToArisen": 1,
+                            "hp": 1,
+                            "stagger": 1
+                        }
+                    }
+                },
+                "unmoored": {
+                    "base": 1,
+                    "cells": {
+                        "boss": {
+                            "damageToArisen": 1,
+                            "hp": 1,
+                            "stagger": 1
+                        },
+                        "normal": {
+                            "damageToArisen": 1,
+                            "hp": 1,
+                            "stagger": 1
+                        }
+                    }
+                },
+                "volcanicIsland": {
+                    "base": 1,
+                    "cells": {
+                        "boss": {
+                            "damageToArisen": 1,
+                            "hp": 1,
+                            "stagger": 1
+                        },
+                        "normal": {
+                            "damageToArisen": 1,
+                            "hp": 1,
+                            "stagger": 1
+                        }
+                    }
+                },
+                "westernVermund": {
+                    "base": 1,
+                    "cells": {
+                        "boss": {
+                            "damageToArisen": 1,
+                            "hp": 1,
+                            "stagger": 1
+                        },
+                        "normal": {
+                            "damageToArisen": 1,
+                            "hp": 1,
+                            "stagger": 1
+                        }
+                    }
+                }
+            },
+            "scaling": "fixed",
+            "usesEnemyBalance": false,
+            "variants": null
+        },
+        "downedBonusModifier": {
+            "other": 1.0,
+            "partyPawn": 1.0,
+            "player": 1.0
+        },
+        "economy": {
+            "campKitBreakOnUse": false,
+            "campKitBuyPriceModifier": 0.0,
+            "campKitWeightModifier": 0.0,
+            "curativesBuyPriceModifier": 0.0,
+            "curativesSellPriceModifier": 0.0,
+            "curativesWeightModifier": 0.0,
+            "gearBuyPriceModifier": 0.0,
+            "gearEnhanceGoldModifier": 0.0,
+            "gearEnhanceMaterialModifier": 0.0,
+            "gearSellPriceModifier": 0.0,
+            "gearWeightModifier": 0.0,
+            "goldDropModifier": 0.0,
+            "materialsBuyPriceModifier": 0.0,
+            "materialsSellPriceModifier": 0.0,
+            "materialsWeightModifier": 0.0,
+            "otherImplementsBuyPriceModifier": 0.0,
+            "otherImplementsSellPriceModifier": 0.0,
+            "otherImplementsWeightModifier": 0.0
+        },
+        "expModifier": {
+            "battleDcp": 1.0,
+            "battleExp": 1.0,
+            "forceOneExp": false,
+            "mainPawnBattleDcp": 1.0,
+            "mainPawnLevelCap": 0,
+            "questExp": 1.0,
+            "removeHardModeBonus": false
+        },
+        "finisherModifier": {
+            "partyPawn": 1.0,
+            "player": 1.0
+        },
+        "healing": {
+            "anodyneHealRateModifier": 1.0,
+            "curativeHoT": false,
+            "curativeHoTDuration": 6.0,
+            "healthCurativeModifier": 1.0,
+            "preventDeathCheeseHealing": false,
+            "preventIncapacitatedHealing": false,
+            "preventInventoryHealing": false,
+            "staminaCurativeModifier": 1.0
+        },
+        "leanModifier": {
+            "other": 1.0,
+            "partyPawn": 1.0,
+            "player": 1.0
+        },
+        "lossGaugeModifier": {
+            "fromSmallEnemies": 1.0,
+            "partyPawn": 1.0,
+            "player": 1.0
+        },
+        "monsterAI": {
+            "aggression": 1.0
+        },
+        "pawnAI": {
+            "defenceTier": "vanilla",
+            "offenceTier": "vanilla"
+        }
+    },
+    "showExpansionNames": false
+}

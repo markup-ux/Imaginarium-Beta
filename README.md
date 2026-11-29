@@ -1,6 +1,13 @@
 # Imaginarium Beta
 
-Imaginarium Beta is a Dragon’s Dogma 2 mod project. This source snapshot contains the Main map runtime, custom gameplay scripts, and the settings that accompany them.
+Imaginarium Beta is a Dragon’s Dogma 2 mod project for the Steam PC edition. The source release includes the Main map runtime, Scholar and current Skill Maker loadouts, original gameplay scripts, and portable settings. The dependency inventory records the remaining scripts, native plugins, and asset packs used in the reference installation.
+
+## Find your way around
+
+- **Scholar spells and controls.** Press **Insert** and open **Script Generated UI → Skill Maker → Skillsets**. Choose **Scholar** for the saved spellbook or **Imaginarium Current** for the reference loadout. Enable the adjacent controls **Load** checkbox before loading the skillset. See the [Scholar guide](SCHOLAR.md) for spell bindings and dependencies.
+- **Main map.** Open **Script Generated UI → Concept Zones → Main** from stable outdoor ground. Use **Return to ground** when leaving.
+- **Other mods.** The [REFramework guide](REFRAMEWORK.md) lists the installed scripts, menu labels, plugin roles, and creator credits. The [reference profile](reframework-profile.json) records the installed files and checksums.
+- **Twinned Keys.** Reset Scripts grants zero keys by default. The **Twinned Keys** panel has a button for explicitly granting two to the current test character.
 
 ## Test setup
 
@@ -12,10 +19,12 @@ Keep `payload/` in this checkout until you have installed compatible versions of
 python verify_assets.py "X:/Games/Dragons Dogma 2"
 ```
 
-Once the required dependencies are in place, the directories under `payload/` mirror the DD2 game directory. Enable the Main map and gameplay scripts only in the isolated test setup. With the map payload and patched runtime installed, select **REFramework → Script Generated UI → Concept Zones → Main** from stable ground.
+Add `--profile` to compare the remaining installed Lua libraries and native plugins against the reference fingerprints.
+
+Once the required dependencies are in place, the directories under `payload/` mirror the DD2 game directory. Apply that overlay only to the isolated test setup. Load the custom skillset from Skill Maker in game. VSB is a separate menu for the Gravity Magic and Rimefist packs.
 
 ## Assets and scope
 
-The binary map, floor, motion, and effect dependencies are listed separately. Use copies you have permission to use. The Main map uses a dedicated floor archive that contains only Main collision resources. The public source snapshot excludes GB Map, save files, session logs, and recovery coordinates.
+Install third-party mods and plugins from their original distributions. The binary map, floor, motion, and effect dependencies are listed separately. The Main map uses a dedicated floor archive that contains only Main collision resources. The public source snapshot excludes GB Map, save files, VSB per-save state, character exports, session logs, and recovery coordinates.
 
-The verifier checks the expected file names and sizes for this snapshot. Gameplay, conversion fidelity, and autosave behavior on a fresh test account require in-game validation.
+The verifier checks the expected file names and sizes for this snapshot. Gameplay, conversion fidelity, and autosave behavior on a fresh test account require in-game validation. The reference install uses Skill Maker 1.27. Match that runtime through an authorized release or patch before expecting the same casts and hotkeys.

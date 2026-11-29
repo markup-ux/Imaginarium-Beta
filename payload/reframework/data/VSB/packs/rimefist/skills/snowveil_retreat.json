@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "uuid": "3fce5521-3dc9-40d6-97ab-1f9d715ad938",
+  "id": "snowveil_retreat",
+  "kind": "custom",
+  "presentation": {
+    "name": {
+      "en": "Snowveil Retreat"
+    },
+    "desc": {
+      "en": "Backstep through a brief window of invulnerability and leave a patch of biting cold where you stood."
+    },
+    "icon": 79,
+    "sort_hint": 30
+  },
+  "availability": {
+    "mode": "vocations",
+    "vocations": [
+      "Job04"
+    ],
+    "unlock_by": "custom"
+  },
+  "levels": {
+    "1": {
+      "unlock_rank": 1,
+      "dcp_cost": 0
+    }
+  },
+  "conditions": {
+    "grounded": true,
+    "not_carrying": true,
+    "not_restricted": true,
+    "min_stamina": 65
+  },
+  "costs": {
+    "stamina": {
+      "amount": 65
+    },
+    "cooldown_s": 5.0,
+    "game_stamina": 0
+  },
+  "end": {
+    "at_frame": 40
+  },
+  "timeline": [
+    {
+      "type": "shell",
+      "id": "snowveil",
+      "frame": 0,
+      "shell": "AppSystem/Shell/UserData/HumanShellParamData_JobMagic.user",
+      "shell_id": 42,
+      "cast": {
+        "mode": "owner",
+        "offset": [
+          0,
+          0,
+          0.0
+        ]
+      },
+      "ground": "ground",
+      "scale": 0.55,
+      "lifetime": 2.25,
+      "element": "Ice",
+      "attack_rate": 0.35
+    },
+    {
+      "type": "action",
+      "id": "dodge",
+      "frame": 0,
+      "action": "Job04_Dodge"
+    },
+    {
+      "type": "hit",
+      "id": "evade",
+      "frame": 0,
+      "until": 12,
+      "iframes": true
+    },
+    {
+      "type": "move",
+      "id": "backstep",
+      "frame": 0,
+      "until": 14,
+      "mode": "constant",
+      "direction": "facing",
+      "velocity": [
+        0,
+        0,
+        -5.5
+      ]
+    }
+  ]
+}

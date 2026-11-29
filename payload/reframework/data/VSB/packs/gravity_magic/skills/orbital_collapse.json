@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "uuid": "b40acbfe-3be0-45cd-af7b-276fcb6a514a",
+  "id": "orbital_collapse",
+  "kind": "custom",
+  "presentation": {
+    "name": {
+      "en": "Orbital Collapse"
+    },
+    "desc": {
+      "en": "Call a falling meteor onto your aim point for a heavy area impact."
+    },
+    "icon": 66,
+    "sort_hint": 60
+  },
+  "availability": {
+    "mode": "vocations",
+    "vocations": [
+      "Job06"
+    ],
+    "list_under": "Job06"
+  },
+  "levels": {
+    "1": {
+      "unlock_rank": 1,
+      "dcp_cost": 0
+    }
+  },
+  "conditions": {
+    "not_carrying": true,
+    "not_restricted": true,
+    "min_stamina": 155,
+    "grounded": true
+  },
+  "costs": {
+    "stamina": {
+      "amount": 155
+    },
+    "cooldown_s": 18,
+    "game_stamina": 0
+  },
+  "end": {
+    "at_frame": 110
+  },
+  "timeline": [
+    {
+      "type": "action",
+      "id": "release",
+      "frame": 0,
+      "action": "Job06_CastMeteorFall",
+      "no_effects": true,
+      "no_shells": true
+    },
+    {
+      "type": "gravity_magic.fx",
+      "id": "meteor",
+      "frame": 48,
+      "style": "orbit",
+      "attack_rate": 1.6,
+      "shell_lifetime": 4.0
+    }
+  ]
+}

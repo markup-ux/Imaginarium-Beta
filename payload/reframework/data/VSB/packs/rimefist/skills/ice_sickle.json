@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "uuid": "f4e5128e-17f6-5b34-8dcc-6de42c7f127d",
+  "id": "ice_sickle",
+  "kind": "custom",
+  "presentation": {
+    "name": {
+      "en": "Ice Sickle"
+    },
+    "desc": {
+      "en": "Drop low and fling a crescent of ice. Snow lingers along its path."
+    },
+    "icon": 81,
+    "sort_hint": 50
+  },
+  "availability": {
+    "mode": "vocations",
+    "vocations": [
+      "Job04"
+    ],
+    "unlock_by": "custom"
+  },
+  "levels": {
+    "1": {
+      "unlock_rank": 1,
+      "dcp_cost": 0
+    }
+  },
+  "conditions": {
+    "grounded": true,
+    "not_carrying": true,
+    "not_restricted": true,
+    "min_stamina": 75
+  },
+  "costs": {
+    "stamina": {
+      "amount": 75
+    },
+    "cooldown_s": 4.5,
+    "game_stamina": 0
+  },
+  "end": {
+    "at_frame": 235
+  },
+  "timeline": [
+    {
+      "type": "rimefist.ice_sickle",
+      "id": "sickle_and_snow",
+      "frame": 0,
+      "until": 235
+    }
+  ]
+}

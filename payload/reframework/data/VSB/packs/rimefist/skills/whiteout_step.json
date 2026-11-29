@@ -1,0 +1,105 @@
+{
+    "availability": {
+        "mode": "vocations",
+        "unlock_by": "custom",
+        "vocations": [
+            "Job04"
+        ]
+    },
+    "conditions": {
+        "grounded": true,
+        "min_stamina": 55,
+        "not_carrying": true,
+        "not_restricted": true
+    },
+    "costs": {
+        "charges": 1,
+        "cooldown_s": 2.5,
+        "game_stamina": 0,
+        "stamina": {
+            "amount": 55,
+            "at_frame": 0,
+            "lvl1_mult": 1.5
+        }
+    },
+    "end": {
+        "at_frame": 56
+    },
+    "id": "whiteout_step",
+    "kind": "custom",
+    "levels": {
+        "1": {
+            "dcp_cost": 0,
+            "unlock_rank": 1
+        }
+    },
+    "presentation": {
+        "desc": {
+            "en": "Slip forward and follow with an ice-charged heavy strike."
+        },
+        "icon": 78,
+        "name": {
+            "en": "Whiteout Step"
+        },
+        "sort_hint": 20
+    },
+    "schema_version": 1,
+    "timeline": [
+        {
+            "apply_status": {
+                "buildup": 45,
+                "chance_pct": 100,
+                "mode": "buildup",
+                "status": "Freeze"
+            },
+            "attack_rate": 1.35,
+            "element": "Ice",
+            "element2": "None",
+            "element2_share": 50,
+            "enabled": true,
+            "frame": 0,
+            "id": "hard_frost",
+            "iframes": false,
+            "super_armor": false,
+            "type": "hit",
+            "until": 55
+        },
+        {
+            "action": "BareHandHeavyShort",
+            "air_layer": 0,
+            "alt_layer": 0,
+            "enabled": true,
+            "frame": 0,
+            "id": "lunging_strike",
+            "layer": 0,
+            "mirror": false,
+            "no_effects": false,
+            "no_shells": false,
+            "speed": 1.1,
+            "type": "action"
+        },
+        {
+            "direction": "facing",
+            "enabled": true,
+            "enemy_range": 10,
+            "frame": 0,
+            "id": "close_distance",
+            "keep_turning": false,
+            "mode": "constant",
+            "search_from": "character",
+            "teleport": "none",
+            "teleport_collide": false,
+            "teleport_gap": 1.5,
+            "turn": "none",
+            "turn_speed": 1.0,
+            "type": "move",
+            "until": 10,
+            "velocity": [
+                0,
+                0,
+                5.5
+            ]
+        }
+    ],
+    "uuid": "cc15e886-8d6c-428c-985d-5cbc1ebb174d"
+}

@@ -1,0 +1,9 @@
+{
+    "area_index": 1,
+    "auto_hostile": true,
+    "clear_monsters": false,
+    "guard_count": 0,
+    "human_count": 5,
+    "spawn_radius": 4.0,
+    "zombie_count": 12
+}

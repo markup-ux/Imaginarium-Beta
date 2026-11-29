@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "uuid": "d2bb4d26-b7ea-4d0b-8617-6fab98554b42",
+  "id": "singularity",
+  "kind": "custom",
+  "presentation": {
+    "name": {
+      "en": "Singularity"
+    },
+    "desc": {
+      "en": "Open a lingering vortex at the point you aim at. The vortex batters enemies caught in its area."
+    },
+    "icon": 71,
+    "sort_hint": 50
+  },
+  "availability": {
+    "mode": "vocations",
+    "vocations": [
+      "Job06"
+    ],
+    "list_under": "Job06"
+  },
+  "levels": {
+    "1": {
+      "unlock_rank": 1,
+      "dcp_cost": 0
+    }
+  },
+  "conditions": {
+    "not_carrying": true,
+    "not_restricted": true,
+    "min_stamina": 115,
+    "grounded": true
+  },
+  "costs": {
+    "stamina": {
+      "amount": 115
+    },
+    "cooldown_s": 12,
+    "game_stamina": 0
+  },
+  "end": {
+    "at_frame": 80
+  },
+  "timeline": [
+    {
+      "type": "action",
+      "id": "release",
+      "frame": 0,
+      "action": "Job06_CastVortexRage",
+      "no_effects": true,
+      "no_shells": true
+    },
+    {
+      "type": "gravity_magic.fx",
+      "id": "vortex",
+      "frame": 34,
+      "style": "singularity",
+      "attack_rate": 0.7,
+      "scale": 0.78,
+      "shell_lifetime": 4.0
+    }
+  ]
+}

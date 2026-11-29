@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "uuid": "b44b4c0d-c4a3-4541-9dc5-c9c6ed2e67b7",
+  "id": "rime_jabs",
+  "kind": "custom",
+  "presentation": {
+    "name": {
+      "en": "Rime Jabs"
+    },
+    "desc": {
+      "en": "Throw two quick barehanded strikes. Each hit builds toward freezing the target."
+    },
+    "icon": 77,
+    "sort_hint": 10
+  },
+  "availability": {
+    "mode": "vocations",
+    "vocations": [
+      "Job04"
+    ],
+    "unlock_by": "custom"
+  },
+  "levels": {
+    "1": {
+      "unlock_rank": 1,
+      "dcp_cost": 0
+    }
+  },
+  "conditions": {
+    "grounded": true,
+    "not_carrying": true,
+    "not_restricted": true,
+    "min_stamina": 30
+  },
+  "costs": {
+    "stamina": {
+      "amount": 30
+    },
+    "cooldown_s": 0.8,
+    "game_stamina": 0
+  },
+  "end": {
+    "at_frame": 52
+  },
+  "timeline": [
+    {
+      "type": "hit",
+      "id": "frost_fists",
+      "frame": 0,
+      "until": 51,
+      "attack_rate": 0.95,
+      "element": "Ice",
+      "apply_status": {
+        "status": "Freeze",
+        "mode": "buildup",
+        "buildup": 30
+      }
+    },
+    {
+      "type": "action",
+      "id": "first_jab",
+      "frame": 0,
+      "action": "BareHandShort",
+      "speed": 1.15
+    },
+    {
+      "type": "action",
+      "id": "second_jab",
+      "frame": 24,
+      "action": "BareHandShort",
+      "speed": 1.15,
+      "mirror": true
+    }
+  ]
+}

@@ -1,0 +1,3839 @@
+{
+  "versions": {
+    "dd2": "4.2.0.0",
+    "reframework": "1.5.9.1+524, 49c21b26d50b23a333e9025743c8d45c46bb460e",
+    "skill_maker": "1.27 (reference install)",
+    "vsb": "1.10.0",
+    "dragoncore": "1.2.12",
+    "reshade": "6.8.0.2155",
+    "transmogify": "5.5.1",
+    "immersive_lanterns": "1.05",
+    "character_manager": "1.3.2",
+    "character_customizer": "1.1.45",
+    "custom_difficulty": "2.2.3"
+  },
+  "autorun": [
+    {
+      "path": "reframework/autorun/_DragonCore.lua",
+      "bytes": 3758,
+      "sha256": "9714820627317b93b022146b9df785c91a7f60def1e369da55261752b4f7e148",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/EnemySpawner.lua",
+      "bytes": 19358,
+      "sha256": "292ef7151e7de651e1cf29f6a7bd0712f60c1ba7f0aaa71dd2dab0ca946eaabf",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/Files.lua",
+      "bytes": 9,
+      "sha256": "7df8f0cd9e1cd0b204a760783671c0ccca4a3258dc7c51f59e9e2295c6c25315",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/Functions.lua",
+      "bytes": 1068,
+      "sha256": "a9dc52e680c079ffc6690a9cd909a326dc6d854662e7e3f08aad16bda10ff134",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/GimmickSpawner.lua",
+      "bytes": 87941,
+      "sha256": "7e4fecfedf0239abc80c36f4eb18f693278d2347a73e2395ec677aabced0088d",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/Hooks.lua",
+      "bytes": 17507,
+      "sha256": "82f6b75b7331bdd13ef36394a0e5d0614796096758f5683d6af8c3507bda3d4c",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/Installed.lua",
+      "bytes": 344,
+      "sha256": "a4ad6cc66d35b0e54c253c5d1a18fd3d4e08df88a9dc4cdbc0ed0b7775bfd47b",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/Properties.lua",
+      "bytes": 54,
+      "sha256": "43eb286af3219a14d3e34f6370e9942e251b8f6202f5cdcc31789e323ed18675",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/SaveSystem.lua",
+      "bytes": 2521,
+      "sha256": "cc7c52b8d8fa3c3735152371f6d77f5901b9369dd4ca9267c50ffda418406e42",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/ShellSpawner/ShellHooks.lua",
+      "bytes": 9166,
+      "sha256": "149e28827dfbcf2729234f5ca312343150d7cb9d260f9accae614d8a3759b02a",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/ShellSpawner/ShellParams.lua",
+      "bytes": 2808,
+      "sha256": "31df625935021f51af7311108669683b59fd5fcc12ea7dda8a79b8a1f74f5c02",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/ShellSpawner/ShellUdatas.lua",
+      "bytes": 19613,
+      "sha256": "2d088f676b3768eb14f20cdf93f97998357f0dd35e38d98bc99f4542806aad0e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/ShellSpawner.lua",
+      "bytes": 2219,
+      "sha256": "67b1f8fc2d87030f005293d2507da31bcf3185b0ed9893e8fc5d96217f5214b0",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/Startup.lua",
+      "bytes": 1702,
+      "sha256": "c58a5a6d367f77c23dab74b54b2981dc7bd006b666d077b08bfc9df6a6a7f432",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/Timers.lua",
+      "bytes": 807,
+      "sha256": "aafdcac8822ae67caca01b1e7e0d91f9c36ebed304cd7ba9ebe6a925f0174393",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/Utils/FX.lua",
+      "bytes": 6753,
+      "sha256": "f22591246ca2689037f01692fd61d3ba8ad19f005679ec1b115a867c4918abe2",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/Utils/Input.lua",
+      "bytes": 2770,
+      "sha256": "b0b1fbe55ae7f6acdd06b9784726f42cae7fbae4a66db933c2c144dd29dbd55e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/Utils/Motion.lua",
+      "bytes": 2058,
+      "sha256": "7fa9120d67a7db968736aeead7c37cc8d81f8da293166e13754fd45afa273ede",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/Utils/Object.lua",
+      "bytes": 6698,
+      "sha256": "1ce8c064d4ea00c58fdae9ebb1d5caaa1eefc77cd0788adfdfcf878f9519a0f0",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/Utils/Player.lua",
+      "bytes": 5506,
+      "sha256": "f19d8123aa769cc8b8b78414b583f0a972c4916e42f7bdecd0b651ce1d0db2a0",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/Utils/Position.lua",
+      "bytes": 15515,
+      "sha256": "0e42c06952ed1f0a6c48907919ff49c4a9735f1dd7b444ee8c956d13a0cce15d",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/Utils/Screen.lua",
+      "bytes": 2231,
+      "sha256": "f2963542d302f03115fde55f845c40e6ce55a7c737f6bc2c76795f334ad845d7",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/Utils/Status.lua",
+      "bytes": 3101,
+      "sha256": "c548cc7ff016384df55169a0bdb9eeffec37e1d3a1072c7f818622bac3563044",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NickCore/Utils/UI.lua",
+      "bytes": 5809,
+      "sha256": "4542ee59942e58def8e6e3312cca7c74bc8d0cc4f5016a1a21e10ecd6c784684",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_NicksDevtools.lua",
+      "bytes": 1387,
+      "sha256": "507e96a09ebe97cf0cc3a608c4a8f9b3e05de530991069695ec20e2df18c3efc",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_SharedCore/Functions.lua",
+      "bytes": 55593,
+      "sha256": "1a005aad8d91ac866e15b4b75108f7db14597b94432f95de3b4989167daf1e4d",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_SharedCore/Imgui.lua",
+      "bytes": 100838,
+      "sha256": "e99cc5b145dff9b445ac22b9e78e91e4aba27e26e88d49feeeeed2ae74e76978",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_TransmogifyUtils/armor_colors.lua",
+      "bytes": 8758,
+      "sha256": "c8e89f3cccacafe8eb812f78a217e445ca9bffe972374e74798575fbbbe9df55",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/_TransmogifyUtils/utils.lua",
+      "bytes": 35351,
+      "sha256": "67c95964e7b84ab27b3219e1f74aefa64a27548c9e6d3bd01f1caabc8c86fd9b",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/aaaNickCore.lua",
+      "bytes": 7793,
+      "sha256": "7da4cd53e1d059ea9e648d91b186ad97cdd909c4ff38b3694c5af3a099ffa283",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/aetherlink_icon.lua",
+      "bytes": 41575,
+      "sha256": "a80e9dd1cd8ba197b9b830e7295867e91c5c77fe8c6bc0989f30c83cc517f286",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/animal_npc_scanner.lua",
+      "bytes": 12528,
+      "sha256": "8ebae3c22594f2867099fcb420da796ecccd7f6f24f8599c7fd640ef0593212b",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CharacterCustomizer.lua",
+      "bytes": 140598,
+      "sha256": "62daced948962727cdfb29bc683fb97cc0cc270fdb25c9ee4988c2f496d48db2",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CharacterManager.lua",
+      "bytes": 62316,
+      "sha256": "b3f9d8bd6477b81b6758b420aed5b595ec7d27ae479df9f6ee0b4fd4d31c8746",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/cliff_slide_unstuck.lua",
+      "bytes": 6329,
+      "sha256": "c600d2ddb638758de46d27879d40990e45eca701f407c21896453c983af4279e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/coh_direct_fx.lua",
+      "bytes": 18290,
+      "sha256": "bbbb6d1b015221abfb80a66fbab8d71f8bc32cd2dcaa6028314cb9eadb0f901a",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/coh_direct_ice_root.lua",
+      "bytes": 876,
+      "sha256": "17eb94c7d98d5320853d3da9de1e0249c4c2ade2fb2a74e74bdbcbcc0df0cf3e",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/coh_direct_particles.lua",
+      "bytes": 8497,
+      "sha256": "c28c5549be2474b0450b0f69d6f43b5931bc0cbc46fce47a25b620cb4862aa5e",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/coh_direct_resources.lua",
+      "bytes": 5614,
+      "sha256": "f6758fa51216cb9fcf59e4c820df7b993a126780c6c1830a28d8782ff451c45c",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/coh_ice_blast.lua",
+      "bytes": 1392,
+      "sha256": "467c310e5fae9624d95e276283235f3c72aea36f6c72957f7742cfbbaf2a1f11",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/coh_power_actions.lua",
+      "bytes": 596,
+      "sha256": "3f53d81ed560e5c8dadcf98e96741fdd59a03807252bec1fb43b9ae724b16fc1",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/CombatTraining.lua",
+      "bytes": 15239,
+      "sha256": "932b0e076371f954ca4192b3b28d29830e5dd1bbcda076ca9b3fc15f6eaa51e6",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/concept_zones.lua",
+      "bytes": 62898,
+      "sha256": "30615d8ad9c4693c57b72d4f72baa3981df93500111d203f44dc056ecad32a17",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/ConceptZones/collision.lua",
+      "bytes": 5012,
+      "sha256": "44d7effdfdccd884b8b3dcdedfbfdc9d70b5f95c6473caf954eb009c7268b357",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/cursor_live.lua",
+      "bytes": 3300,
+      "sha256": "9b63d833c25ec6b428d7df0826942e8c11b667e9b86d60f54b090de7827628cd",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/debug/inspector.lua",
+      "bytes": 42646,
+      "sha256": "aaf52c130726167a97f181a3ca322b6283d7dbea470ddc25a37a6715a23b46d6",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/debug/trace-view.lua",
+      "bytes": 3296,
+      "sha256": "8e5b919303701666cf04ac799f1aee69610c1ee9a124d8c3894f1dc457c27648",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/debug/tracer.lua",
+      "bytes": 23754,
+      "sha256": "11ab97846d3aed84273170d7ad22f986c91274693d40a0cf1159864fcc05cccc",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/game/ai-hooks.lua",
+      "bytes": 4926,
+      "sha256": "44289815f1b5512ce3bde5698e1e46b33bcfdd26a94c3b2b25a9327198990cc4",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/game/bestiary.lua",
+      "bytes": 11075,
+      "sha256": "b6a3edde1307d416f5ab7d41310fc97b9914a4f59578116bce8dd3ccaeec6a02",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/game/data-patch.lua",
+      "bytes": 8735,
+      "sha256": "745ce0dce0d6a1d237e10a4176661bdf6a5cd99f6ea115204f53754b5f9ec831",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/game/enemy-names.lua",
+      "bytes": 5217,
+      "sha256": "af24d2df03793ed2f6d2b00f5676539e4cda102bd05d35dcb7760e2685c78d5f",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/game/engine-arrays.lua",
+      "bytes": 2546,
+      "sha256": "e66a5ef7b8516ce741fa52d937555fbf75fdef642020478bd16e2e0e635d233b",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/game/game-param-modifier.lua",
+      "bytes": 16503,
+      "sha256": "9d0153db9d6a5e6256508e74c2d255d5a42291f34b61703f5d366fb4274bffad",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/game/game-params.lua",
+      "bytes": 12340,
+      "sha256": "9cb31d0bb858fd0253cde03f6da003c85770917806f0ed1444ff96e7c90dfb44",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/game/game-state.lua",
+      "bytes": 20692,
+      "sha256": "0acfee4f7c53792e0d28cdf640e52b217c1089e68eeb1ec26aa3aa7f34506c6a",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/game/hooks.lua",
+      "bytes": 51474,
+      "sha256": "43383f3e5b7a30ee5df8e48b2c8b3124969273f61653662d9e801ea07bd31b01",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/game/monster-ai.lua",
+      "bytes": 14624,
+      "sha256": "f652ff4100fb49422aa27f5ce6a6a95b1dff790fd14cfb968e8e0bd8d93342a1",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/game/pawn-ai.lua",
+      "bytes": 18038,
+      "sha256": "35193446e6fc811b41838392a1447f7c5997ce13db67f7261b1163fc4c9b49f0",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/generated/bestiary-spawns.lua",
+      "bytes": 15644,
+      "sha256": "d789b9ad66eda132b8b35dd155d25b545571014df5aeaa75e719535752f4b898",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/generated/enemy-profile.lua",
+      "bytes": 122598,
+      "sha256": "64eaeca30c5a8e78086875e5335f80b26a222a5053ee01b68ccba2aa073f1340",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/generated/enemy-roster.lua",
+      "bytes": 56150,
+      "sha256": "e12fa3994aa7df538264455571bf55c05b5552ba1caab4cde85687d99d988396",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/migration/config-migrations.lua",
+      "bytes": 10345,
+      "sha256": "b0283721521d216517d132b0268901e81c44f1e92e2bffa612ac75c8f59cc7bd",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/migration/legacy-difficulty.lua",
+      "bytes": 14489,
+      "sha256": "d203dca4c5ab18cd373a3c2faec0cf23ebf1b4a72970a585f2a60708e7e23030",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/migration/legacy-presets.lua",
+      "bytes": 12528,
+      "sha256": "da7a9a6216392a7fa8b5dbd49cc25251c88a1a9ee8189f75f0e147fbd0046e4b",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/model/difficulty-editor.lua",
+      "bytes": 34807,
+      "sha256": "7d3155df7c1e265dbdf04d946a6bdfa95897989d28371f5e0466f1b90a9d8f8b",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/model/difficulty-model.lua",
+      "bytes": 21972,
+      "sha256": "599a7daf50d48f44b128ddd166e8bb21ab5d850e711d40e8d21f3d32bfd2a905",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/model/enemy-catalog.lua",
+      "bytes": 19978,
+      "sha256": "f86fb06c400b9113123eeae90a51bb54d5a32226263c829f20c4e667ca3ea443",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/model/think-scale.lua",
+      "bytes": 6482,
+      "sha256": "e2087d042acb42cc68dc54b77c7176fd65bcc674bd9c88e3d8153e5fd9f8221f",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/settings/builtin-presets.lua",
+      "bytes": 8694,
+      "sha256": "90acf1633a8de6b32ed56e8fa9e48fd631fe48d356ea91244545dc9dff23e3d9",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/settings/config.lua",
+      "bytes": 8531,
+      "sha256": "33199c270fd3013296ae1a1aacfb3b8c523dfcd2773a0b3e0bb59b37d74abad2",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/settings/localization.lua",
+      "bytes": 4873,
+      "sha256": "70872a3f50e728e7633f0ea195ff4250f23f8e71da5f1e6cb203421fd944610a",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/settings/preset-library.lua",
+      "bytes": 16970,
+      "sha256": "5e1719da4ec99383a065deabecb5fda4980ac3583057fc6808059c39259d074f",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/settings/presets.lua",
+      "bytes": 5118,
+      "sha256": "3ed4f09c0a8b893a2424b85a57a68ce14d7963f64e38f6eb07ced917b466ebd4",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/settings/share-code.lua",
+      "bytes": 38456,
+      "sha256": "f73a6cf7fce3469a95de634b5cd2254469471332bc6e10eed4e3a3f7615d5c10",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/support/constants.lua",
+      "bytes": 3525,
+      "sha256": "8856b7074442f3bddfdc90641d7a5af76d1109fbcec55596a65fa986ca1ef071",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/support/logger.lua",
+      "bytes": 1313,
+      "sha256": "3b90d522738e68ada9276ee6ccac501eaf6c268eed8ae2a19ff624d8de4ae2db",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/support/tasks.lua",
+      "bytes": 2173,
+      "sha256": "5bf42973c6147a17383e1ea65eb60c218153860959f67820a9814f15e6a3a4e3",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/support/utils.lua",
+      "bytes": 4891,
+      "sha256": "201476050f6f37cb9a304f57cdaa721f1e692b5e31fa4b71f9c8673becb988d2",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/ui/difficulty-widgets.lua",
+      "bytes": 25930,
+      "sha256": "6fcc2fa9dec13e63f823014d8bc09b6afbbfc2f101c0060f3b607bc49cd4088e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/ui/pages/ai.lua",
+      "bytes": 4703,
+      "sha256": "69fbdc5be67ec84ea8d405009f10ba75c3a668c14e6ab3221f30fa9b67feea22",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/ui/pages/damage.lua",
+      "bytes": 14846,
+      "sha256": "1834ac8f7941a16c4e3259b17751199ccc9c4f45d9a911a356cb00bba635a28c",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/ui/pages/dynamic.lua",
+      "bytes": 2611,
+      "sha256": "4eb99087b2e7cec38058f744327dc53952636f3dbfd331475a9024d4c80d8c65",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/ui/pages/economy.lua",
+      "bytes": 4361,
+      "sha256": "ae50f5d5dd7f586338bb2165f478b61a663b311b03626ed8f2f8900e5cd4bb10",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/ui/pages/enemies.lua",
+      "bytes": 13636,
+      "sha256": "b6b6df5619a8a514d7575c712b0dbbcd8ea0d48b526a5855e2a2ac418e030efa",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/ui/pages/presets.lua",
+      "bytes": 25836,
+      "sha256": "a8372a9640031aae4dce07938566351053da04e52180c4043aa13a61eb7243f7",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/ui/pages/regions.lua",
+      "bytes": 5286,
+      "sha256": "a4b535c649735ec38685380348f3f7c076aedd9a360332c817093b7a27319519",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/ui/pages/stagger.lua",
+      "bytes": 3137,
+      "sha256": "d17d96ad1a7cad6546d3cb13eca0b7fc197d247116f8260966ccec76eb1d2a60",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/ui/settings-ui.lua",
+      "bytes": 16965,
+      "sha256": "956e943bdb6c214aab71c8f6fe4414e97955fd63d68aefdbfe84f5960be770fa",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/ui/widgets.lua",
+      "bytes": 17329,
+      "sha256": "2e439e549e047fa11940a8784043e272b8374166dfc445fcb0f1410bcbf6a050",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty/ui/window.lua",
+      "bytes": 9661,
+      "sha256": "3fbe63f1bd7001aabc5882cf753ef12d8ef6e56d993f3c87714d31eb83855da8",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/CustomDifficulty.lua",
+      "bytes": 3256,
+      "sha256": "573e8546214a169c3ebc7b48109be156c5d9bb4599ce0ed824ce9f9ba2c63712",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/ddon_coh_direct_mesh_test.lua",
+      "bytes": 2176,
+      "sha256": "144ac85bac3fcfaa973800d32046eeb687bd5dc4506f84effafb857a15fc3dac",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/ddon_reborn_coh_flight_probe.lua",
+      "bytes": 22774,
+      "sha256": "b1f4a3547c87c103721258ee403a29f64718ff81392ff5ffacce23c285f5d410",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/ddon_reborn_coh_ice_control.lua",
+      "bytes": 51958,
+      "sha256": "6705eca036e33113f1c8483e455f218a657a6267ac9148c9937a58b8caa01ccf",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/ddon_reborn_coh_power_catalog.lua",
+      "bytes": 6031,
+      "sha256": "2a1ce7e225e7f0d482694c5bdd36f78fbb409476720a49f9dd99789650d03a3a",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/ddon_reborn_ffxi_bard_probe.lua",
+      "bytes": 942641,
+      "sha256": "426adfd9d66a5c4ca3cb89788ea66ace5b755c4de7c58450c1bae37fafa57767",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/ddon_reborn_fire_shield.lua",
+      "bytes": 55706,
+      "sha256": "d80bd2575deed7dca2ac7a0efd04f0bf90f5b2aa415f89d15cf6a4c9e57a4043",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/ddon_reborn_fire_shield_orbit.lua",
+      "bytes": 69716,
+      "sha256": "1f9dba1838a0574de429784a570c49ec5e0b30becc2427b6981dde25bb456733",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/ddon_reborn_geomancer_probe.lua",
+      "bytes": 31991,
+      "sha256": "742ed79a224eba901c65f6df4d8cb07443abe3a58e425fc93fcd8a46e749e6b9",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/ddon_reborn_probe.lua",
+      "bytes": 5094,
+      "sha256": "4135ccba2c6f4904863d3528224443318d2c9b55e8e7ad18551c420b35c8b88a",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/ddon_reborn_rex_probe.lua",
+      "bytes": 33570,
+      "sha256": "584596dba413ddd5ef9aab916f8d20bba620b392803ae92e6ae46044468bea92",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/core/aim.lua",
+      "bytes": 768,
+      "sha256": "ee2c68a2decc3fbc45aebcbad8ddebf398d6da68d6e9c1694f154ef129b9d12b",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/core/buildup.lua",
+      "bytes": 1671,
+      "sha256": "2eebf2bf46269d69a9b8760fb40a4b60d99524c658571c44c341e622966a7ab2",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/core/floatmix.lua",
+      "bytes": 1344,
+      "sha256": "3c0ed94e476caf3b790a4cf18271205adcaa8815c189da6149d2b617a133a08d",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/core/gamefacts.lua",
+      "bytes": 2036,
+      "sha256": "f4743b09e04582882911a853b2c1804a34d8b8c651f663a1c8225a82034f8339",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/core/shellopts.lua",
+      "bytes": 4611,
+      "sha256": "a028183b14d4b7310c1418f91078f36065e8a87af8200b729e0e1bfd817f0dc9",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/core/summonmath.lua",
+      "bytes": 1376,
+      "sha256": "d3ffae9b2542c43767b42619c0f16746b1d3c5dacd073fcbd47a7c9742bce0df",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/core/util.lua",
+      "bytes": 7508,
+      "sha256": "2cd81e812f84e9300e69f8a0d6ce264b631af43acd6100ada016ef5e5089e525",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/actor.lua",
+      "bytes": 27000,
+      "sha256": "0e40e94407fc304a2fad018208a8b432ee0685c7aefe97b893f430b17797e97e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/actor_fx.lua",
+      "bytes": 26577,
+      "sha256": "9cde9d84758a4332e687db8a76d40f4c5c2a272b9c82ea7e497d9fdad859fbd9",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/aim.lua",
+      "bytes": 4864,
+      "sha256": "b9e0b178c64f26aab8de66c1922fda950cd84ed6bed3165e5b49843d2715e2ed",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/banner.lua",
+      "bytes": 12761,
+      "sha256": "1865fdddd8c47ca5e3f91cca4857a6eb24db4dca6c765b9087d7b308661a4acb",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/crashguard.lua",
+      "bytes": 7778,
+      "sha256": "66a9cc4c01c125e6e87aa0ae5931348805882cc8b99ca30246d50517f4d4e8f2",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/effectplayer.lua",
+      "bytes": 4801,
+      "sha256": "9b8a95d2b2ea0c3e21c0315f0f3c7291f11335729896e7b992af3205da8edf68",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/enums.lua",
+      "bytes": 1387,
+      "sha256": "e04037560d4e8fe119d464fe8302ad566df8e3a5a603e5129b493868dff6ab5f",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/equip.lua",
+      "bytes": 5353,
+      "sha256": "06d61555dfb2d010c82fc3a95bfd8afa89d9a087f8259ccffa2c32f88a52b5a9",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/frame.lua",
+      "bytes": 5954,
+      "sha256": "aac9d8d1d9246a6164c8b239553d3c9b958a3fe11961a6f94607fe38b4d3efc6",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/guicopy.lua",
+      "bytes": 16942,
+      "sha256": "cb10145f91bc1b7d4fe2e54fc164842826cd1fe227bd15462afb6617dd37c72b",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/guid.lua",
+      "bytes": 1015,
+      "sha256": "696fb88dd1f9a40c81bead4c4137072c4351305ceec17c4a2567e1491b009af4",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/guiprobe.lua",
+      "bytes": 9665,
+      "sha256": "d18939c8f03e1958c80de68ac9be8ec3dd354614f3bac7f285e9c9de705bb17c",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/hits.lua",
+      "bytes": 22108,
+      "sha256": "1f9be4b93cfa153edabfa15e5bec7b7a1cb2bebf0e0f07e52bad5a210f50d241",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/hooks.lua",
+      "bytes": 5125,
+      "sha256": "a1f806f79558c6bc25a37c8b0dadd3106059c4934a348e194a4524c4faf565b8",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/jobrank.lua",
+      "bytes": 3837,
+      "sha256": "7c828c20d20231efc1b3752afce70c7fa18f571c6bfd2299b84862c300222ac5",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/mathx.lua",
+      "bytes": 1519,
+      "sha256": "18e25dc0e71e679f251592f992a50fa993c8089f72fe94bff4cbdbac02ae5893",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/movement.lua",
+      "bytes": 11169,
+      "sha256": "516f41ffa8b2f5279fc96250bf1dc9366451406685fad6ea33c176097793ca45",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/noticeprobe.lua",
+      "bytes": 4515,
+      "sha256": "fa8fce393fe464b95cffcd8885e0055f7f57bd243708ef57ece676376243a776",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/party.lua",
+      "bytes": 6573,
+      "sha256": "e03e53385e079b9254e2abbc868cae65d026c585c4f96aa0620c782a28d75e85",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/runtime.lua",
+      "bytes": 7185,
+      "sha256": "e7de8fcd15b69adcdf72fcd2ff0b51c8abf93e4548a666c8ec372a8a7a253ebf",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/shells.lua",
+      "bytes": 20206,
+      "sha256": "d41c9156543125e79bd0529019e3a7c30f4bec8cca8f658ede5c28596fe900c1",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/staging.lua",
+      "bytes": 5277,
+      "sha256": "bbd2a005ea4d509aec9290e4c9f165247895d33f077555be25bfd2615e99fb7e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/statuses.lua",
+      "bytes": 4211,
+      "sha256": "c975e54175b9acc62d3249edf41eec1290e7f887564fec2bba3accab51b2e5fc",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/summon_ai.lua",
+      "bytes": 32489,
+      "sha256": "dd19a083a9fcb035623009eee215793be1aa5fde63f7b916b801614ca6e39174",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/summons.lua",
+      "bytes": 25592,
+      "sha256": "82ed869ac5e3294b16cab8034a18b8a0eda8e06d3778da8c50af5738ab308f21",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/test_clock.lua",
+      "bytes": 2454,
+      "sha256": "77c1f92f6a8bdb560824174c8a31ee94cfe204a928c8afbf720a81880432ad0e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/turning.lua",
+      "bytes": 6483,
+      "sha256": "8ab6345f597500e140e23b762ef7051ebb3e9b99a591072fda1aaf5bff06a3a4",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/game/unlocks.lua",
+      "bytes": 1936,
+      "sha256": "716e06f2471bd4e1176276d02de501c43344a7f38a72b9c67a5b2d84ad6cc9b4",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/DragonCore/version.lua",
+      "bytes": 1352,
+      "sha256": "fe234ed85f6e43c52419bd624d86c5fccaa6de7846fbc77022751b34a7fa3a21",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/echo_anchors.lua",
+      "bytes": 16844,
+      "sha256": "7b3b48a003c7a4857482d260c1aa03dadd8db3a878201032c4e45f49ca0461e7",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/expansion_warp.lua",
+      "bytes": 30234,
+      "sha256": "51e82b992c4d12c7bd060fb2283593bc0b1eed7b3d6a02c883d88fcc2b6008cf",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/free_shop_items.lua",
+      "bytes": 17129,
+      "sha256": "c63c9741d3268eb4b2b701e75447e2f31b9f9a7f1c0c673b5477f46a4782bda8",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/full_vitals_on_respawn.lua",
+      "bytes": 15048,
+      "sha256": "4cddd2c370f4a1efc39e05a2495e0b6af57d5a278a2aa596f2051145c3771425",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/give_twinned_keys.lua",
+      "bytes": 3113,
+      "sha256": "4b1fa42870446264f6bb7a438d579fe2a46c1541f4845189c06202ae7191d07c",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/GravityMagic/vfx.lua",
+      "bytes": 6619,
+      "sha256": "4ad85c570d04323c15b2c9fa98f963665ef78f27fa5e6df4799a1dbe6af02a2d",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/griffin_mount_debug.lua",
+      "bytes": 41995,
+      "sha256": "73fca81d65a8c80dfb173cf7bf74fcb0c9ad964b16939ddac0fcba698b602a36",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/highwind_court.lua",
+      "bytes": 22598,
+      "sha256": "f7411b3b06f18eb27cc6a3cb5167df8217768c82912ce165b4dad8087c64f4e1",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/Hotkeys/Hotkeys.lua",
+      "bytes": 23874,
+      "sha256": "af492598f017d74829948e0186a7ae00765983631feeadc1dd567811ef99186a",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/ImmersiveLanterns.lua",
+      "bytes": 85237,
+      "sha256": "b94a0f49aaa2edddf9928af775e3739cb1fd84817aecfb3ada42a0a502a5f6dc",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/infinite_lantern.lua",
+      "bytes": 8202,
+      "sha256": "a58d5c7bf58b5499e602ad650905daada22964b727e9cecbbf514647aa256dde",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/lantern_in_rain.lua",
+      "bytes": 5139,
+      "sha256": "3e5508c535e9cab304f34d3baf40249f6c47918f44dc06b1468772f9af623222",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/magick_barrier_toggle.lua",
+      "bytes": 10957,
+      "sha256": "96bae2eb3e814001971790145ed4b98e50abdec1a6f50816e50029fc06481812",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/NicksDevtools/AITracer.lua",
+      "bytes": 2309,
+      "sha256": "b4dcfdd2f53881964a5f516fd7e257803b1440df5c849d47da21f69182212047",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/NicksDevtools/AnimationTracer.lua",
+      "bytes": 5834,
+      "sha256": "97730ba6672796e80216c84dd2d2557e013a6bbe0a59b8e55ae51be351743768",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/NicksDevtools/CombatTools.lua",
+      "bytes": 7950,
+      "sha256": "eed6058e161d4d51e57722ef5ae5f338818f43f1685c843d56dad0626a62543e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/NicksDevtools/Config.lua",
+      "bytes": 2643,
+      "sha256": "30bbaa8791f9fb164584ab52c47faf5975973cce62cc5f7ce1e351ffbf7cfddd",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/NicksDevtools/DamageTracer.lua",
+      "bytes": 11494,
+      "sha256": "8c63a737b16fd0b6c3a1231fbface857ecd73ba01e7f267d88dd7b776e5a4694",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/NicksDevtools/EfxPlayer.lua",
+      "bytes": 7107,
+      "sha256": "214caec84a9242dc752f9a2d0370921e6db636563e317432da52374aea244543",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/NicksDevtools/EnemySpawner.lua",
+      "bytes": 3389,
+      "sha256": "f75b0d31ebb061ba3a708a764dd8c955815b567c61e90300858b6f00df477fe3",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/NicksDevtools/FXTracer.lua",
+      "bytes": 1937,
+      "sha256": "8f21385a8179059382ed307c0c22dfcf08efc3d2a7b9b7ca186edcb8ec204fe2",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/NicksDevtools/GimmickSpawner.lua",
+      "bytes": 88376,
+      "sha256": "ee466ec9ca811559264ec0f31d694beaed82d82691fc1e9ea6b21eba3ed10a62",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/NicksDevtools/Helpers.lua",
+      "bytes": 7155,
+      "sha256": "a92b127d4e7e6e81b3e08c84ed54ae0cfdb12fe121f0c12cf72d13ce631f7eb6",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/NicksDevtools/InputTracer.lua",
+      "bytes": 1984,
+      "sha256": "3197b74eb664133e36b83d86903a0fe61c3eeda87c341f2c4e642aeb4dbd9dc9",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/NicksDevtools/ItemGiver.lua",
+      "bytes": 2990,
+      "sha256": "7c4d191e74f3161258ebfff0a8c3cb84a5cfd14bf265d501a8e8dca2b7ad5091",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/NicksDevtools/JointVisualizer.lua",
+      "bytes": 2690,
+      "sha256": "b0783950f11df1b775250c7cc7fe80c47a4c4ffb187bbfe75a41ff4b6a4fc89e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/NicksDevtools/MiscTools.lua",
+      "bytes": 6572,
+      "sha256": "e4f675a32940e248d0dc95186814a8dbf1ff267bcdb0fe1842d39ccd14ba8d98",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/NicksDevtools/PositionTools.lua",
+      "bytes": 11629,
+      "sha256": "534e16b613c603b4929c1cb4aa70f681eeeb3ec6ba5d0bdb04a46d6bd47b6ebf",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/NicksDevtools/ShellTools.lua",
+      "bytes": 6327,
+      "sha256": "16a9834487d1303c922a48aa37436d990c619307d306c44c9f29e423b3291344",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/NicksDevtools/SoundPlayer.lua",
+      "bytes": 5390,
+      "sha256": "f685ff19f7d426d26142d047d22bb783815f3037f87752a8dbb40ad2550e2eff",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/NicksDevtools/TimeWeatherTools.lua",
+      "bytes": 1800,
+      "sha256": "337dc9433005b6b98e30b759f5e99437907224bb3f8d500e70de27da4e020708",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/NicksDevtools/UIFunctions.lua",
+      "bytes": 34,
+      "sha256": "ed93f33ce13efaaa0ee666382785966bf68b32de29cedf4a82c33a8247852f3c",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/NicksDevtools/VocationStorageTools.lua",
+      "bytes": 2974,
+      "sha256": "b51ce15135061dd1cebc78ed6f4cdeca1e9bddb1937b8ee460e2ce2b5c338040",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/no_fall_damage.lua",
+      "bytes": 2846,
+      "sha256": "8d7416134138c227f02418904f212a479217cf86ef508f1751ab422182100ab3",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/open_sealed.lua",
+      "bytes": 7715,
+      "sha256": "6e1e951bd303df1a34e5af859f6719518e1a50c5351b6c06e675f84f253391a1",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/plx_summon_decoy_jobspoof.lua",
+      "bytes": 321,
+      "sha256": "a039cf6e32f2d9899a01b8a932e4b253780b469e1aa4cd0a6e247fba1e47f5c4",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/rideable_griffon_controller.lua",
+      "bytes": 139685,
+      "sha256": "abc87efef8a3d7ee1426c2186870ab90a9b99f15d08650b0337e3d4cee91afe9",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/rimefist_ice_sickle.lua",
+      "bytes": 9397,
+      "sha256": "33d7a637fe19db3dea0a99727ea980b232d3cec4438ec49ecd652b24932e9c19",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/SkillCreator/Config.lua",
+      "bytes": 1172,
+      "sha256": "5347a028f44d6e3d452a927b4d3240c7cf16d53cfeed9b291e422ae12bc3e0d8",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/SkillCreator/SkillHandler/Executor.lua",
+      "bytes": 3015,
+      "sha256": "322c382b6177d0521ef59c685fdd23431a6a37654fcb52c98f13252529db6f37",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/SkillCreator/SkillHandler/NodeAborts.lua",
+      "bytes": 1307,
+      "sha256": "5dc95a2f4c1cde2c7815c5f2e6e6104484f6c612fe9a45f0dfb27fdc8f2c9fd5",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/SkillCreator/SkillHandler/NodeCore.lua",
+      "bytes": 12243,
+      "sha256": "070e9147915a818bb391baa63878c915db131fa83d964d8d509e84b816a078a4",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/SkillCreator/SkillHandler/NodeFX.lua",
+      "bytes": 3311,
+      "sha256": "e8dd9a8754ffa3b4143808837dcf45cadcdaf4640bab70e3cc3a1fe8e7f473f9",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/SkillCreator/SkillHandler/NodeHooks.lua",
+      "bytes": 3278,
+      "sha256": "d9374b1ae3d7ab2629d3c8752951d90180c2772325870fc6b57e5e4046668051",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/SkillCreator/SkillHandler/NodeShells.lua",
+      "bytes": 13871,
+      "sha256": "f729b107899be9858565fe81cad9da2f8c38eb6e87d95b9fc49e18bb5840b9fc",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/SkillCreator/SkillHandler/Setup.lua",
+      "bytes": 16429,
+      "sha256": "f841312e938acd0830cb0274e2b3b78cea297392a4714ffc14e7040d0bb35439",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/SkillCreator/SkillHandler/SkillInfo.lua",
+      "bytes": 9,
+      "sha256": "7df8f0cd9e1cd0b204a760783671c0ccca4a3258dc7c51f59e9e2295c6c25315",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/SkillCreator/SkillHandler/Skills.lua",
+      "bytes": 9,
+      "sha256": "7df8f0cd9e1cd0b204a760783671c0ccca4a3258dc7c51f59e9e2295c6c25315",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/SkillCreator/SkillHandler.lua",
+      "bytes": 5058,
+      "sha256": "785d3f414cc75528783866fc4c4f472efa85136347010219264fde60c61235ff",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/SkillCreator/Translations/English.lua",
+      "bytes": 1056,
+      "sha256": "981e76d17f32aed2e25f48532bd795f27bb88d7d290c2eccf6ad548fb8a86011",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/SkillCreator/Translations/Japanese.lua",
+      "bytes": 1272,
+      "sha256": "32c78b1ec3c29925e2074d77e6338c3dc70db5e409bf792d575ab840551bb2d4",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/SkillCreator/UIHandler/MiscHooks.lua",
+      "bytes": 5229,
+      "sha256": "fe1a87a3f520a2c0968ab814ef5c8db36cdcf3133c68489976bf4c014eddccbe",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/SkillCreator/UIHandler/Registry.lua",
+      "bytes": 7281,
+      "sha256": "c508cdc19928a169a72848e8161e0ca54b671088a346e717e7d726b0ca6489dc",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/SkillCreator/UIHandler/SkillDictionary.lua",
+      "bytes": 5069,
+      "sha256": "30f9ddd5b3ace9d23f4a2b9b86be26290b351028dacab8c9e6f742a7bf90625d",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/SkillCreator/UIHandler/TextHooks.lua",
+      "bytes": 17168,
+      "sha256": "f06073e4ef06cf2dd7a44cdbd9de78641d48d3280f23d340929c6d93b3c348e1",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/SkillCreator/UIHandler/VocationHandler.lua",
+      "bytes": 16177,
+      "sha256": "ec217b310a8e7082b8566d58719b112a9d3cbf1aea0680aa07d9596ca6c17db5",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/SkillCreator/UIHandler/VocationState.lua",
+      "bytes": 6284,
+      "sha256": "7e846a531a5a7d4b0c7430f171b5a2d5d06f0ea9ead1a65c78b26ad8afca8550",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/SkillCreator/UIHandler.lua",
+      "bytes": 650,
+      "sha256": "08359a63ccf1884e2715311cf73f36cf298a21b6545472d4f71498d747ec2fbe",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/SkillCreator/Utils.lua",
+      "bytes": 4671,
+      "sha256": "73cb16c5c6405354ee90ce2b0103ae015f44629c236accc60d4012270f57390e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/SkillCreator.lua",
+      "bytes": 6356,
+      "sha256": "dfdb7816dfe0f8f10c2f4e6acb9bb440042ca817b7e899b0e1cad38e6b2809d0",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/SkillMaker.lua",
+      "bytes": 528417,
+      "sha256": "848aa6952c406ccb594e620090fbdaae3952f94dee75e697da96935c419770e4",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/teleportation.lua",
+      "bytes": 50034,
+      "sha256": "86793bb2f97094b747cb4070c2dcfa3c6d1a3ec0ad0f7118fc8675067bda66c3",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/timtam/characterEditHelper.lua",
+      "bytes": 351595,
+      "sha256": "9da98b77b5a8360167dc62b3677a9ccd18381063d1d84348cddde9f6d0aa9b0b",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/timtam/characterHelper.lua",
+      "bytes": 109168,
+      "sha256": "7989bb88b6188ba7128ca8675168375784f22c104511bad14c591c10c54be686",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/timtam/common.lua",
+      "bytes": 142173,
+      "sha256": "9d87fae5186a007ce19eb2861169c8a8dd0785793bc4a650f18ce8b6fc6d4ce3",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/Transmogify.lua",
+      "bytes": 429897,
+      "sha256": "cbe2c1245445b6644ac9daaf558838caf17900cc0a75a50224268d8590086961",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/UndeadCave.lua",
+      "bytes": 22722,
+      "sha256": "4eabf68988bd012533cc8cf600272eba196f4c59c23b7228647f899a21d6a61d",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/unlock_doors.lua",
+      "bytes": 11765,
+      "sha256": "6cf586132141373b4913a82b3a31dd2180fcec20b9962ae2be4c904e356a1a5c",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/unlock_vocations_skills.lua",
+      "bytes": 18029,
+      "sha256": "e8d92c5b0e6d4676fe3616c31dba86260faf3b38eb24593f7d566393595fa98d",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/vernworth_undead_swap.lua",
+      "bytes": 170049,
+      "sha256": "6eae07cf4e3f50bc04c0fa9dfe7cccdf38049519c75b52085ecc428815ab80b8",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/violet_gate_recover.lua",
+      "bytes": 1790,
+      "sha256": "e045b8e3790ee90a823c4032e2b3395390d96b0026dd6fbb56d85a8c742de739",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/violet_gate_travel.lua",
+      "bytes": 52626,
+      "sha256": "f96ef32f494317a571e9f3f0b439bbc7d814fea50a38c96254fb6b6b2283c737",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/violet_gate_watch.lua",
+      "bytes": 15837,
+      "sha256": "9cda5d3bfa72a42828b8b22c7772ab33ec7f054ed419b17ded30bbe62935828f",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/VSB/api.lua",
+      "bytes": 14540,
+      "sha256": "ce238acd85355567914506692885b3199033ef1d2c582c3c85b284073b6e36f1",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/api_tier2.lua",
+      "bytes": 11914,
+      "sha256": "d65fdda928f93189ea21e008154220673b4a0f11b7462710896d91b6ce04af5a",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/app.lua",
+      "bytes": 11713,
+      "sha256": "4b495b57b389e46eb569f8a4a66d43f3025a773b93808942d32b382a26eb6dc8",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/animseen.lua",
+      "bytes": 3454,
+      "sha256": "48cdb908fc1b0da10c3a72b156cc28b04d0b0997882aab027e0772ae3946f1c5",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/apiext.lua",
+      "bytes": 12117,
+      "sha256": "6ad8a1c9215354bebc6699556deab2de161ddf6e96760ce2787cddc6a8c2ff94",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/autolearn.lua",
+      "bytes": 2368,
+      "sha256": "b3eddc6f66f9083e158ff9c593afb4180712579fd7f5220ff2e79e998474c4d9",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/barehand.lua",
+      "bytes": 2428,
+      "sha256": "43a4e1182d4fc9fdc7b691cb68769e215e8738d2c34969a63fa7ba21ee84cf16",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/catalog.lua",
+      "bytes": 9731,
+      "sha256": "11129af567a23f137262c0872edbb52a6ccd43e613fdf1f9d7747bd33f8f90cc",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/depgraph.lua",
+      "bytes": 5858,
+      "sha256": "c3a0fa4627514b4b3417387ffc62dc97edb8ccc8d7a6e9a5774247fcb0ff4425",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/editor.lua",
+      "bytes": 7738,
+      "sha256": "7cb7650f106dfdbbaf01a0c45385c5a07191c6c820a8dff5006aeaaa00d06bf0",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/efxseen.lua",
+      "bytes": 5202,
+      "sha256": "82ac7383202e6b7d006a2e2a717461a4628f471dd970b8aadec004950d2ffb85",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/events.lua",
+      "bytes": 1232,
+      "sha256": "649facfc2a91fb4455cf4361a42782e25d7126ee8ba699e4e7446b04577c8053",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/favorites.lua",
+      "bytes": 5151,
+      "sha256": "a225facd579497a0cadd74f8cb9b3465e90298253b075141e3a62965639ba595",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/formlayout.lua",
+      "bytes": 21099,
+      "sha256": "53966349f17f9662cae8c1465a67d13f84d37d95ba65c023a5da58ad23956767",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/formspec.lua",
+      "bytes": 41155,
+      "sha256": "7cb82cc7a68f4dc8f2ca40fb2a497a36c2b23445562d11ca5355d6eb50a75a2c",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/handover.lua",
+      "bytes": 2545,
+      "sha256": "6ec24322915c44c5e402afcaeed28d1121ff655fafc6aec70c54cc71bd6aa972",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/idalloc.lua",
+      "bytes": 8577,
+      "sha256": "37c9ea040206438c0440a06c2d8e5f5f2f7e3135fdfeca5820c88858865aedbe",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/idrename.lua",
+      "bytes": 2578,
+      "sha256": "2ac475085e3886566e5e3ff993d2bad845399dce775c7c80194953cf67e1c039",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/labels.lua",
+      "bytes": 946,
+      "sha256": "26ae0a19781f575f7d08056491cafa20391e480e205038e8853ae8e8a4174d0e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/levelchanges.lua",
+      "bytes": 7472,
+      "sha256": "757746251204de8d056e6fe8f31cedfbf869cd8dcf0808765568fb746aca06f8",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/levelview.lua",
+      "bytes": 7390,
+      "sha256": "85f3854fa5127e23a805ffbe34f946ae2ae408e71de95f5129db59217e8c0853",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/migrate.lua",
+      "bytes": 6732,
+      "sha256": "5c9fba29c00b175ee90dad3cb50e4defec711bded77282090fd67712beaa0d0e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/modifiers.lua",
+      "bytes": 8172,
+      "sha256": "6314875ebd279f8d0481e729a70a53854ec59db88c4bd2034962ed9e99a9e6e3",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/nodesets.lua",
+      "bytes": 14884,
+      "sha256": "323fb663821a9a9b24874cafc8104e1ed89838370d71e542c84a70060bb34566",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/palettes.lua",
+      "bytes": 3324,
+      "sha256": "89936ad7d4e97b22a348675716784d7994492786b0710b786474020308eeed67",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/progression.lua",
+      "bytes": 7012,
+      "sha256": "60050e980f7124136c6a637e5038c1a821167cb31fd15992081dba4a2dd90a06",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/recorder.lua",
+      "bytes": 5525,
+      "sha256": "7d107b6e394dd5efcb46712e3b53199b9598cfad37e1ac55dfe0408635582cfa",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/registry.lua",
+      "bytes": 6223,
+      "sha256": "580eabaf7d3972d3ee9dc9f57fde8ae554170817310f893fa87fba8e8ef7c9d1",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/rulekit.lua",
+      "bytes": 8780,
+      "sha256": "a957a0cac52aa45db02422b7392a8e92d558bc5fbfa73611eeba38eda309222e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/sandbox.lua",
+      "bytes": 9169,
+      "sha256": "0ab0235defd0865a1ce15ebf14ab77a22ba1d0520f5c61fcb3e40bb17261945a",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/schema.lua",
+      "bytes": 9367,
+      "sha256": "53b400d1d7e421a42b550ba3bac8cc58fa31c48c2a9922e152386cfbd779f34f",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/schema_defs.lua",
+      "bytes": 38638,
+      "sha256": "9b17813af8e6ea3514f617e54db5b0df79cb8891c392bd2693ec3e019497e1f1",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/shellseen.lua",
+      "bytes": 2930,
+      "sha256": "d6334bb0c4535932ba54290ce67c10cc1887ac4f29e5a9493d802975b6b1b504",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/sidecar.lua",
+      "bytes": 5249,
+      "sha256": "aa2a12d103039597628a2f0699c6af5a4dab7b1f91e6c80001ae9c2f8dac0a6b",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/skillcheck.lua",
+      "bytes": 7606,
+      "sha256": "124b588b660b1a9a9f85fdc655d4e202fba68f3c8d57a8b6f89a5ffa8e53707d",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/skillcreator.lua",
+      "bytes": 1650,
+      "sha256": "102001bc431211ed9f4d7dcc4f6a9c82957673fef3d72afb96ed3f3e5cf88dc4",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/skillplan.lua",
+      "bytes": 6838,
+      "sha256": "f9364f261918597fef2bb4dc1ffcea9b7715b53c3238e671d98039ee58862ff4",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/core/vocations.lua",
+      "bytes": 8248,
+      "sha256": "c84f486074702a1ae9ad8f1f2676c418cdd25c76a18bd189d2e861f38d6bd54d",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/edition.lua",
+      "bytes": 233,
+      "sha256": "db273e1754d0efc35ba309075351ebdbfecd8b65b9d5750cd821e110658ceef3",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/exec/blocks.lua",
+      "bytes": 1002,
+      "sha256": "2b61194c8bebc658667311ae1c74b0727a495bece407568399f722c0422ed44e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/exec/cast_ctx.lua",
+      "bytes": 5568,
+      "sha256": "b059731481768f6c0a930be37218d33a50bb4ed8bcb13b4e8ed7fd74ad80dbdf",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/exec/charge.lua",
+      "bytes": 3552,
+      "sha256": "b416c87f575c53187eaa07732b5231fb4801bb63d974ed244ade678310fc9c3c",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/exec/conditions.lua",
+      "bytes": 16020,
+      "sha256": "86f4dfe8f2b25593b440a4d6dd6072e47452669180640c889600e92a9993a448",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/exec/costs.lua",
+      "bytes": 3520,
+      "sha256": "cabf138e91d28af26336bee453a9014edd94e0d347868da67977fa2fb647e6b1",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/exec/edittools.lua",
+      "bytes": 3244,
+      "sha256": "2ce6ffdb059a1c0e7064cf25874b8233af7ca837a3053f1b3d2cd5202bab90bb",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/exec/executor.lua",
+      "bytes": 38612,
+      "sha256": "1e153f096a689a1322d13bad4fd21e4b838ae13d7458ea037c61a39b4ea3f796",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/exec/extbridge.lua",
+      "bytes": 5798,
+      "sha256": "297ee38d5f20c2fc91b8769452eef28d02ecc365b2fc317be1bc728596423cd8",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/exec/levels.lua",
+      "bytes": 3598,
+      "sha256": "b5196f57a6249fb2f81f3c90f75444f7bdb3d0a748383d26ea33d604e714c389",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/exec/lifesteal.lua",
+      "bytes": 4121,
+      "sha256": "9a8b421184ae22cc835ee874000680781dd6e3e3d1021e3b1def83422754eb84",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/exec/nodes/basic.lua",
+      "bytes": 9770,
+      "sha256": "51eca0804a2f164e334fc7129ecfe228b22b0d829370d7120f9c994ab510dcb6",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/exec/nodes/flow.lua",
+      "bytes": 9528,
+      "sha256": "4863fa3aa277d1ae4edcf406e641f27a6407e384663717893a13d611160a6849",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/exec/nodes/fx.lua",
+      "bytes": 5578,
+      "sha256": "4c067ac0c0314a5995b7156c9e8e946e57b286cd4cd2a5218c7acaba42aeae47",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/exec/nodes/group.lua",
+      "bytes": 277,
+      "sha256": "0c2aff9d60ebfd034739d4784f134ee7909bee0e8b580b64fd5434d7479b7e58",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/exec/nodes/resource.lua",
+      "bytes": 2210,
+      "sha256": "f1712fdf1ef55dab4f4119a2377c79be0cd5a4f095069b7114c28e0af314dab2",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/exec/rules.lua",
+      "bytes": 9672,
+      "sha256": "45c3a14f50b91ba1381d972a7b7572a3c5daf885306cc50c6a03abbc04da0133",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/exec/scripting.lua",
+      "bytes": 7075,
+      "sha256": "ba600f684c95b35abe7c64d724787905fdac0d1d3f1f6ef332a17e42a0d6505e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/exec/sets.lua",
+      "bytes": 9622,
+      "sha256": "8107627a79fc971bb721f2f5ca27988e25b2d24230b641903b6e2049595c4c40",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/exec/shell_preload.lua",
+      "bytes": 1969,
+      "sha256": "f5d0b574c6636fcb10a5fab45c635b2e9c525646071e201655e19f452d9435fb",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/exec/timeline.lua",
+      "bytes": 7137,
+      "sha256": "69d93399ece3b36563b952f82f46e90da3db69e53c4178634e4011c1761d928c",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/exec/trim.lua",
+      "bytes": 2699,
+      "sha256": "fa76dc455d5c8faf08fb4a7c6f0c6ade506656cc1db2a536889b2269546a3366",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/game/animseen.lua",
+      "bytes": 4572,
+      "sha256": "efc856fc3e3e2243fc90690b80b3b98cc76f91abc428ea7cb4813ef08498f2fb",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/game/barehanded.lua",
+      "bytes": 3640,
+      "sha256": "18303f772a7e037eb2c498b5ec2282a41147af7066b2dabc555ffa0da2ecac69",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/game/battleprobe.lua",
+      "bytes": 5514,
+      "sha256": "659b913f663c481a03ab1bdf2563e3a3c9a43aa71c148447acd7109281c0e839",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/game/catalogs.lua",
+      "bytes": 20660,
+      "sha256": "0a08802242a6faf33f4007c369b83a98125f36f54b5db9caa5113d63d1866b26",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/game/efxseen.lua",
+      "bytes": 6995,
+      "sha256": "d120aa7fcd11e207b7402c2c4181b9ac9b8de06babfdcdf8ff82d70a4c66702c",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/game/equipguard.lua",
+      "bytes": 1739,
+      "sha256": "7d55a414f0656ee7c83c95ece1d54ecc8bf464bc725a103ccf84ecf33270c881",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/game/fxlist.lua",
+      "bytes": 5179,
+      "sha256": "8fbeb0912778ff76fdcabd4bb2a5dc08bd3e8e62764114da153331071b4726eb",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/game/guildvocs.lua",
+      "bytes": 27075,
+      "sha256": "2d815985c1cbec950004bcbb65b44fc3d1430b5200ae1462510e4fc985444318",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/game/input.lua",
+      "bytes": 17168,
+      "sha256": "8a8b976030536d7d17da3ed89df54617030bae4e3b69cb7b837b9d00746a427f",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/game/integration.lua",
+      "bytes": 22899,
+      "sha256": "fddc911605ee8f579a612f903211908d73531e4aefe0d3bfcbc257654c2f5e34",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/game/passives.lua",
+      "bytes": 14770,
+      "sha256": "f9b71e468f7d2a962fc91c229369731c92715792c7021a99449eaad9498ad9a5",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/game/recorder.lua",
+      "bytes": 5517,
+      "sha256": "96c55d7615a3670759b6dd1dbf7ce9e8e02069f57eada4ecd055c5cc1c39d01f",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/game/savesafety.lua",
+      "bytes": 18886,
+      "sha256": "ff9c605948737f8f0bc68d2d43acc4547270434ed1d4a3bbace3a0c51880ed7b",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/game/shellseen.lua",
+      "bytes": 5465,
+      "sha256": "56793bac7aa142204e47f73cb3ac30c3e076dda537e1464b7e8d37be6043e386",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/game/skilldefs.lua",
+      "bytes": 15557,
+      "sha256": "330ac3f6f3a588744a066c7200e3d8eefe47d1bdd4940f25e877d565c8ca6270",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/game/skillstate.lua",
+      "bytes": 9788,
+      "sha256": "207b45c9fd71738d31f7a65b1926a6f928910322ba36e19c50b6c4f06eae529d",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/game/strip.lua",
+      "bytes": 3157,
+      "sha256": "593a95cd5a89fd17c5438fee0cb4d83c16caa3036a57a3625f4ad58afe70d623",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/game/text.lua",
+      "bytes": 15762,
+      "sha256": "99fb7d125fd51016a65b4af06503de54b669db2a3e0b5be9b18a7978b547737f",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/game/vocicons.lua",
+      "bytes": 17133,
+      "sha256": "33a3e6c8349be15bc212300b6554321708e88aef656fd4f759f47e6e5e6d4742",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/game/vocprogress.lua",
+      "bytes": 17573,
+      "sha256": "8e5fcdb260cc41e9a79bfe0d01ef20742cd0fac91d65aaea62b2f3a74e3518fb",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/game/vocstats.lua",
+      "bytes": 9877,
+      "sha256": "54b47b2dbdf97d9ba248dd9ed0f3718035a40aec24039970b64842388dc31044",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/io/config.lua",
+      "bytes": 5138,
+      "sha256": "138ea3e0419d92a8f1635cde27b2023e4ec70d81b5294d301d27dcddfd93bf1b",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/io/doc_store.lua",
+      "bytes": 5018,
+      "sha256": "d6da58069f34a1bea59cff54c689f0c5c62a3642828fa757205b5ddd04a2c1ef",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/io/fsio.lua",
+      "bytes": 3032,
+      "sha256": "7e60880beba4a97ca24230e94c830a5577d0a47db885def7b56c5f245817569b",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/io/packs.lua",
+      "bytes": 6434,
+      "sha256": "0801279c1bbf34a219b746a444b2b1ad63c315aa0e4d5bd58947d4a2639ec0a1",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/io/persist.lua",
+      "bytes": 4072,
+      "sha256": "436f1b99b035d0909e3b5d7be827d97b69fca5fbba936166a083a6385a258418",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/ui/catalog_ui.lua",
+      "bytes": 6355,
+      "sha256": "5fba723c436601f6ad49217378a3382e8d0c5445a31480a8ab8a4f89f7e441c4",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/ui/debug.lua",
+      "bytes": 34445,
+      "sha256": "093c4e4f896b4973eba6eee289c8c8f64a4e405e3577d187680b2190715e2ec7",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/ui/editor.lua",
+      "bytes": 48750,
+      "sha256": "3e7018ae63b3c20fdd023d220ca6235de29937859a47303cb1c5117d2216d423",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/ui/editor_changes.lua",
+      "bytes": 4459,
+      "sha256": "40841590b6975161c79b2b3fe2041218923a1b37a8a49f6fad555e921a2856b1",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/ui/editor_logic.lua",
+      "bytes": 21214,
+      "sha256": "c17e847c166e04073ef4dc0f4888094fad10c64ace4cf7106ffcc0c7e874b766",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/ui/editor_packs.lua",
+      "bytes": 5773,
+      "sha256": "392070f0298e9de7720986ccefae92608f9bf1c05cfb9c08161efb1a3f25a7a9",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/ui/editor_rules.lua",
+      "bytes": 13719,
+      "sha256": "4099aae0697cefef6dda415d348659221e86a573b5bd80c40497505e41797843",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/ui/editor_sets.lua",
+      "bytes": 16507,
+      "sha256": "534c15714d38f9b3a85a2b48b25f7e82bc2302c179f113c6a5293a9c8cab2a12",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/ui/editor_test.lua",
+      "bytes": 14806,
+      "sha256": "692459c77eb85f4ffe587a90b3bdf40336af02e64e3a8ec881301cc25b7ccfe8",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/ui/editor_timeline.lua",
+      "bytes": 24784,
+      "sha256": "30856b6b707ef533319c6b5dd224eca8328e296a359415ac6cdea8e77713b17b",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/ui/icon_picker.lua",
+      "bytes": 8170,
+      "sha256": "14c25b7f7ac4269c3c78344de5529268ddb0dba9f5251411b476b39cd6123329",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/ui/integration_ui.lua",
+      "bytes": 6944,
+      "sha256": "b132b4d7a0840dedee6b4cc276b4becbce0b2f30fbf440d4f1e50a30f5751a0a",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/ui/main.lua",
+      "bytes": 22171,
+      "sha256": "39f41c23402780266e06b172889fde567666efed09ea70ffa8c5db8dc7ebc917",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/ui/recorder.lua",
+      "bytes": 4374,
+      "sha256": "4b9aead271ff75e8b47fca64cb0f87ffb4d438a566efbafb3e05cfddd4cfc65f",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/ui/scale.lua",
+      "bytes": 2348,
+      "sha256": "6fb48d126e30f2f8dcafa303184428f4a952a862673f6f7f6ca565f3d287598f",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/ui/vocation_editor.lua",
+      "bytes": 36866,
+      "sha256": "e3ba43940e9ef7fa730b91d37f1f3c676616ad48ee870c8d57c6fd480803abe3",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/ui/vocation_passives.lua",
+      "bytes": 6992,
+      "sha256": "5fd8966a7260f825ca43401f03ca4dea781315eb98172cec5e7913321e1401a6",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB/ui/widgets.lua",
+      "bytes": 35747,
+      "sha256": "f299912036ca7dde332b578f9fb38e2cf2d7dabc614104b20f45fc278da650d4",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/VSB.lua",
+      "bytes": 24956,
+      "sha256": "f3ee6621ae969f41b490dc224999c949d7a4557d9c85a45d7e09f8de91ce609f",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/autorun/zzz_gravity_magic_fx.lua",
+      "bytes": 8147,
+      "sha256": "e5f16cf2a660a287af7d32c72fd6d0d49d4e9080432aa005ba95b65bdacc053c",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/zzz_gravity_magic_smoke.lua",
+      "bytes": 2043,
+      "sha256": "ec3c56cd63383b1d3b4e794ed96790e47975173acdd5619c7a0722dbd502382d",
+      "distribution": "included overlay"
+    }
+  ],
+  "native_plugins": [
+    {
+      "path": "reframework/plugins/DD2MethodLibrary.dll",
+      "bytes": 100864,
+      "sha256": "c981a9e1c0b37d298691ece85cd09f7b604dd989907968549bd277b138f57b98",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/plugins/reframework-io-extend.dll",
+      "bytes": 356352,
+      "sha256": "120540b1fb6cb4908fb393e34c7b1f23493ee4da2f33537fcbc06118a4f69a68",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/plugins/YowaveUtils.dll",
+      "bytes": 755200,
+      "sha256": "45079ceb35b12975eac1ed9e25a4152d93ecae01bd72864b114a32b9d90b00d7",
+      "distribution": "original download or local dependency"
+    }
+  ],
+  "base_frameworks_and_addon": [
+    {
+      "path": "dinput8.dll",
+      "bytes": 23097856,
+      "sha256": "28222866b3fb8182f522b6eb8d8bf9d04cec08a4e87bfc302c5aa0374b8e2b95",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "dxgi.dll",
+      "bytes": 5592064,
+      "sha256": "0cee63f9c9f13f3ac909c5b4903f4dbb4b719a7ab3b4f13b0deaf83c814b94f7",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "coh_fx_dd2_addon.addon64",
+      "bytes": 96256,
+      "sha256": "6e3e664e9d67ac22b6b0008708e5d18b410ff74937ca53793a2ece2274107124",
+      "distribution": "original download or local dependency"
+    }
+  ],
+  "skill_payload_inventory": [
+    {
+      "path": "reframework/data/SkillMaker/CustomFn/echo_anchors.lua",
+      "bytes": 380,
+      "sha256": "e39bbc24905861af18e06a95bbfce82edb1d60528e9f698e743e9c7d65582924",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/CustomFn/gathering_grove.lua",
+      "bytes": 4532,
+      "sha256": "ebd469d856db430bc8700f13c21be79026be1e17325b290cc07a7b98cb7172d5",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/CustomFn/hold_healing_spot.lua",
+      "bytes": 1638,
+      "sha256": "da5829899dcf79d530599d253fb0dcf209cf9a070a810f27b9af7cab124b5fe6",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/CustomFn/levitate_hold.lua",
+      "bytes": 60,
+      "sha256": "6d0403d701a7c13aceb280e84593449fb56404b80ad5ccc855d0d291e07a71d2",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/CustomFn/plx_summon_decoy.lua",
+      "bytes": 5680,
+      "sha256": "16df5978b9612e9f0525ed3289452760be4f44823d671e38b23ac516bc73c9d0",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/CustomFn/rideable_griffon_flight.lua",
+      "bytes": 869,
+      "sha256": "b361979848ee25058c54126ca13b3fb3bf4d8101b9594726ae9564d2088c07d0",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/CustomFn/scholar_bliz_freeze.lua",
+      "bytes": 5809,
+      "sha256": "f732c604ab806f8dff0ac944f090efbf4f2a1e334181ff7e69d2a2ffbce6568e",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/CustomFn/scholar_magic_light.lua",
+      "bytes": 7587,
+      "sha256": "1c803ceb01753167ad093a64e9ea11d5a52591990fe6b6da007c795a9f2ae1a9",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/CustomFn/sow_kneel.lua",
+      "bytes": 4999,
+      "sha256": "406495dda1519ead46e807db1e7dd581a8c6b996faf3b028c42c1b8c0b79b2d5",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/CustomFn/violet_gate.lua",
+      "bytes": 13979,
+      "sha256": "6248dc5f84fef37711a96f81f9673d076bd60d9ea49b0a9b5841cb04e89b17ce",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/CustomFn/waygate.lua",
+      "bytes": 7401,
+      "sha256": "46e453781b2c7e3d2de309209b85fe17babc74b7cb57e2e81fd1f29e499c3ace",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Aetherlink.json",
+      "bytes": 10273,
+      "sha256": "bd7b291a67c6ca1b9eb1edb377cdd7206ce3d3e68adc463e0248523089c2e2ba",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Alchemist Test.json",
+      "bytes": 5274,
+      "sha256": "bf60c105ba9e971c87114281d35da8279f1b314a36c80ca0f4504d2bba59d8ab",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Charm.json",
+      "bytes": 5341,
+      "sha256": "219e198da358ade51eb068a3903f7f803edb257330376a58d6b29013b8b290b1",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Echo Anchors.json",
+      "bytes": 4807,
+      "sha256": "56e2cdb7db7340ffd9e3cdc7e5af8b3316c28cf2936e5b04de26a33d7471abfd",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Geomancer/Boulder.json",
+      "bytes": 17427,
+      "sha256": "2b46fe95e21e217688b82a9e885a7db9da52490a36e4b9ff11fe606945f4bad4",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Geomancer/Bulwark.json",
+      "bytes": 5496,
+      "sha256": "68dd3e15260c23fd222c90117b41183a3fdd99107bd5ec04bf68203c0ea4eb52",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Geomancer/EarthenGlide.json",
+      "bytes": 23433,
+      "sha256": "41bdbc208b0d236b5d31fa35bd407e18779f370337417b81c66f7eb95ba3438e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Geomancer/Quake.json",
+      "bytes": 100800,
+      "sha256": "432a2be113244d1dced28feef987b14b3b4ae0d8ea7371130c8d6e933199a668",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Geomancer/RockBeat.json",
+      "bytes": 9364,
+      "sha256": "04ead938de152b16f8d7d93037ca08d49d4bce4ed90325290d8d93999ed12617",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Geomancer/Spires.json",
+      "bytes": 57389,
+      "sha256": "ca1ab8c0e9ed9cd7dc2087d87a8c1fb5faa3101a7f045ffc856d7d754ae54915",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Geomancer/Stonebridge.json",
+      "bytes": 65145,
+      "sha256": "282eaf248687d4bfd0ff0f6f59fa2c0886c4d2867c3f65e2ecaf494b765012b6",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Geomancer/StoneSkin.json",
+      "bytes": 14051,
+      "sha256": "021f4a829e27c98c235c99b4666ac43d03e7501ae97b7c4f7b511dd8af6964e6",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Levitate Hold.json",
+      "bytes": 9533,
+      "sha256": "222d8ac71d6b258d9e29f807fda16716431c866e9a0209e441c4f9b7d2b47d11",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Magic Circle Teleport.json",
+      "bytes": 5695,
+      "sha256": "5cc3d7d4f51ddf67d0d493496beb92c2c198b7c87d1ed0c755a59a665659374b",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Actual Wall.json",
+      "bytes": 34266,
+      "sha256": "fa77036b716da0b32fbf85be38298a8ca9a47c1859c980d1b338c499f31e192e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Air-heavy, kick with followup.json",
+      "bytes": 36110,
+      "sha256": "a0e0df7a71d42015d89121ed7c76d4b8d98475ff26767a349b409af7db68c541",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Air-light.json",
+      "bytes": 18864,
+      "sha256": "2cf7a6b6e2e2bb7ded33f86606ff6884bb6f9a7ed49e0e37abd995e5cdd374bf",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Airhop lite.json",
+      "bytes": 9655,
+      "sha256": "62ea0d037f79644428f6a57eadfcb47f290aee07241f532507878ac4bd5728f5",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Arcane Blow.json",
+      "bytes": 26050,
+      "sha256": "006ba59030102ef2d474c22985bb3b2ca885d3d9b510ba0d632321e4279f3b11",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Blade Barrier (hold-start).json",
+      "bytes": 42803,
+      "sha256": "cd140b6b2382918c79ad2441191e74bc8bd7b7e1ec579a9085c72bdc3b16f5dc",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Blink Air Dodge (double-tap).json",
+      "bytes": 40234,
+      "sha256": "b702121725748f335f2989735439922de5c622f8ffb6894acbce592205905b64",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Blink Dodge (double-tap).json",
+      "bytes": 39746,
+      "sha256": "b53ef28010aa4d71de3d84fa52d56dce50ece100eacab862f47418345102b87c",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Blink Dodge followup.json",
+      "bytes": 17929,
+      "sha256": "213a1854c7de9851f763694744f9151dbf9687aa1a471f6cec3cde35c9d803c5",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Blink Down.json",
+      "bytes": 27375,
+      "sha256": "9896959dfa661c29607d36cbf3b20e696a44603642af104534333a44c8bda00c",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Blink Up followup, divekick (hold-start).json",
+      "bytes": 19003,
+      "sha256": "967a65ee190914a326f7d4892e03211ca8ea885a8be4037e6db0b76c87b87c99",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Blink Up.json",
+      "bytes": 31489,
+      "sha256": "6d61af09f8a233fd0e0ca923e704a1aebd6a061c5f1538b573e9906a25b0687c",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Blizzjump (hold-start).json",
+      "bytes": 14024,
+      "sha256": "68cd3530b3ff92975a961be90643201322d4906a3081f6f606df612e8eee2ec5",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Bubble Bomb.json",
+      "bytes": 31854,
+      "sha256": "4210f98aa17688b7049c912f269568cd1496a3b0a287abfcaa1eab0a4198b120",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Climbing heavy.json",
+      "bytes": 5366,
+      "sha256": "129e7845df287eedfe91f74bbf52924e864e32203f54a3b1a665c5e81cd25ebb",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Climbing light (hold).json",
+      "bytes": 5726,
+      "sha256": "067f72ea87e41f27b0f9c1b5f9bcaa1711ab8454f63a567d6031b2ac923264f6",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Cold Orbit.json",
+      "bytes": 131095,
+      "sha256": "5f308099c0a2e71fe017d1f47c7516fb749255e987c8b2902c61eca169d6e2de",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] CoreEx, Arcane Slash (chargeable).json",
+      "bytes": 57085,
+      "sha256": "0b07525a360e1f0d4770b32164ec1a2af917c6df6de23ca896dec40bbdaec449",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] CoreEx, Arrow Wing.json",
+      "bytes": 40192,
+      "sha256": "970c8f8caf866ba0a2f290b1c720b636c611d7d8857008aff15e36e5581136f3",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] CoreEx, Flash Barrier.json",
+      "bytes": 9900,
+      "sha256": "f9b01d97811a526b58832c2f91472aff5eb0001ed0bcb022567e5d65d0864886",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] CoreEx, Scatterbolt (hold).json",
+      "bytes": 14068,
+      "sha256": "b2015c27a65d14eb1f1c3c80b82fd9cfbd9da2bd9c442fe8a81f6b0425642d0d",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Crescent Blade.json",
+      "bytes": 67784,
+      "sha256": "25fb31d69ae3458bfd4cbba35ddd0ac37367436f7e35fdd391f1b4d6330ca9bc",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Dark Fuse.json",
+      "bytes": 38526,
+      "sha256": "2da914eecb8b16501ea1ec196fe1dfc4ed65eef690af0a523abefaa8d8a24451",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Dash-air-heavy, dropkick.json",
+      "bytes": 14085,
+      "sha256": "72940114dbd3b50db9922f118f269cfb8792eeb9647b03ca1367063e2f092fbc",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Dash-heavy, slide.json",
+      "bytes": 13714,
+      "sha256": "b08131d9107bc2e5abf3f53c0a1fa81914efb37adf213ff145623227929ab9bd",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Dash-light.json",
+      "bytes": 22627,
+      "sha256": "05d269b79e59ac9e53961030b6f1f567fbc8146a463f678be38a7bbdff73133e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Element Mine (cycle).json",
+      "bytes": 44890,
+      "sha256": "94705bcab416153921355565f0cf181e433c21230fecf313b21e285cdc1a5cc2",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Enchant_edgy.json",
+      "bytes": 17634,
+      "sha256": "53e0bdcecbdb8fdc40faa87af4119dd2155868fc11a10bfdac97952b9df7b9bf",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Enchant_fire.json",
+      "bytes": 9315,
+      "sha256": "845c10a005e1f0740ad4f55af0a49611c95a6cce5ae5ad01153bf924b974b42c",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Enchant_ice.json",
+      "bytes": 9309,
+      "sha256": "8f03f2ef600e8e52de20f0edadfc882a60accc9ba01ccc272bd0b9ce88cea9ff",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Enchant_init.json",
+      "bytes": 39056,
+      "sha256": "5794e28b03807d4325495ae86e2d276119e46053be22c9703a0853bc50833623",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Enchant_thunder.json",
+      "bytes": 9321,
+      "sha256": "f198c19d33d0aaaa53a26834bc846ee0a11d65cecafbd96e7d74bcad57b5f95d",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Fire Backflip with followup.json",
+      "bytes": 47610,
+      "sha256": "53222e27b0cd3ea8f7ece3ebb170e3537acab1021f84c19702fcfb1a59468c68",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Fire Pillar ranged levi.json",
+      "bytes": 17532,
+      "sha256": "5105de4b5ed323cda27d4a31a08208435bd53967aecc1d210aa2a2c47afc0ab0",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Fire Pillar ranged.json",
+      "bytes": 25767,
+      "sha256": "c8d4379758041867f67981d2eaca13d39cd15661cd32db6c5afd82eac9811c87",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] FireE burst (hold-start).json",
+      "bytes": 14086,
+      "sha256": "847d540e3c924087bbef1b1d8c4123d38f404eb2bb4765578f7ed96a838d5795",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Firewall.json",
+      "bytes": 29806,
+      "sha256": "30c3109f78d872c109239882a18a6ea51f9adb9ad11b1f1eafc51fbab8318e5a",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Flamewave.json",
+      "bytes": 43081,
+      "sha256": "415d6b0095f1e1d4700ea1ace220b2a5944ef54bc07512c87bbb31847b860d80",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Frazil.json",
+      "bytes": 48963,
+      "sha256": "fb0cdc0898a0659e6b2dff7462a08c81056ffdea1e4cd39c88d56524cafb219f",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Frost Fuse.json",
+      "bytes": 38911,
+      "sha256": "2ba98db5a26857a6c428c1ddd9d6a427693e30236c00d53acb37d9002c97d4f0",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Fulmination.json",
+      "bytes": 52969,
+      "sha256": "f275123816d5987f16809e97f062afc5ffb22a9da3d8aa4547c26936dbe9ca2f",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Gigrants.json",
+      "bytes": 40294,
+      "sha256": "bd056394bad4c66db0612a7f188da62465c1eebe1935329777ca32e1d331abe5",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Groundbreaking.json",
+      "bytes": 13686,
+      "sha256": "c77fd05f0f756c42ae8e7c9db006a57e76c37a0faa9f79c42ed4ec63d16bc272",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Hail.json",
+      "bytes": 18212,
+      "sha256": "c2ec3e956346f076cf1dcbcb5cf15a78839cde396d04a0091ceac225101dfbe5",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Heavy backroll.json",
+      "bytes": 13528,
+      "sha256": "9589142e72c93bf970f25d428ba97ee0e1e5c0900bc5ff613d2193ce059917fa",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Heavy hold followup.json",
+      "bytes": 9430,
+      "sha256": "73bdb452a9bc8bb2c007a8c9182d362b9ac4c522766753a78d5c37c5937de880",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Heavy hold, ice spike with followup.json",
+      "bytes": 18434,
+      "sha256": "b06e09af582c88ef2bee572dd804f083c20f0f4ebec26c95614db0eeff6ccd23",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Heavy hold, ice spike.json",
+      "bytes": 9598,
+      "sha256": "a014ecd66cd405fc9ea4fecdf82848b96802a28a7055aadf4312d353a8d24cb0",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Heavy hold, red spike.json",
+      "bytes": 9477,
+      "sha256": "f0e5939b2e05a1a6208a8b504fffbc3ea4ecf278edffe6db3174969adaca03ad",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Heavy, fire uppercut with followup.json",
+      "bytes": 27262,
+      "sha256": "2db5f9a1cb2cbe9928febc2381efc54b006e25a8ba13fbbb46e04bb3c53a70f7",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Heavy, redfire uppercut.json",
+      "bytes": 18192,
+      "sha256": "c1529e0f6fd16294b190f28de8839c727cc49da24f545f60a3e5bdcc5913362a",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Ice Rocket Punch.json",
+      "bytes": 26873,
+      "sha256": "1b1df1b0ec04d8c00998109ed1b988c470627cb83f695a690a0b47af6eb874cf",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Ice Spike ranged levi.json",
+      "bytes": 17513,
+      "sha256": "c5234cc3735133e94f5164aa10c1520105626b4c0324c25cc7aca8aa8843c6db",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Ice Spike ranged.json",
+      "bytes": 25712,
+      "sha256": "fc2985f53bf0afe925ed44c96e76452f4e710359490008937ccff90a74b6cb00",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] IceE burst (hold-start).json",
+      "bytes": 18259,
+      "sha256": "cdb0c4306d6d8f08fcccfa9230f82c9a25adeeadb77895afbd40f4b602135970",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Icicle Barrage with followup.json",
+      "bytes": 73101,
+      "sha256": "0054b55ad46e193e8fe54e2f1805cfd75e85557dc980b8c81d986dc20fa474a3",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Ignite Revolver (hold-change).json",
+      "bytes": 64213,
+      "sha256": "d590aae6291cef75b3964c78d236caf732d7b0476b218b088ae7c91b35ea5f2e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Immolation.json",
+      "bytes": 22984,
+      "sha256": "7bd7733c632a581e2aa84a43166955511a12cf9897955073b2b77d5ceb688b72",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] lazor alt.json",
+      "bytes": 69660,
+      "sha256": "875c63955c57685a305f28d908628f8841f120c2dc9f93fac22fcd7f2345faa2",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] lazor.json",
+      "bytes": 18255,
+      "sha256": "39e6f78ee31eeab3de490fc9cfde04f450829a5efa172c3c498d816493090015",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Levi-heavy strafeL.json",
+      "bytes": 26184,
+      "sha256": "8efa7b20a92e9a37810a3f2e1670a0b7779fa1e8354575bad6e9594dfb68fa82",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Levi-heavy strafeR.json",
+      "bytes": 30309,
+      "sha256": "a831b89b71757bc3cb188eddf016a5ebfb87d614b00af3ee5ead1c4bd52c88f9",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Levi-heavy.json",
+      "bytes": 18862,
+      "sha256": "695ba95e20410952f217bee55aea28680d7100d067178be3ee0db1e538e0d148",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Levi-light (hold).json",
+      "bytes": 11434,
+      "sha256": "d7c4baa3fc4ed9a4505dcb1a384861d568b808a7dc07ebf75626f0d6bd2b9596",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Levitate Boost (hold).json",
+      "bytes": 14597,
+      "sha256": "572556ef8c2cd255d6537e4aefafaef5cf94525646cf86c2e0666bc34b2d1fc3",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Levitate Descend (hold).json",
+      "bytes": 5210,
+      "sha256": "6e689340fb6e329aa5643002064739bea69c8b374150125fa1e71560957dafeb",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Light hold.json",
+      "bytes": 32561,
+      "sha256": "b2e80d4fd064c1a526f108f8ab1823861e1dc60f785f820d0eda2d84de79aa78",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Light moving.json",
+      "bytes": 19315,
+      "sha256": "54e31c864a51dc1188be5b3bb17de08c0f00acc020a96cfab9352df9079ac6a8",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Light1.json",
+      "bytes": 18343,
+      "sha256": "27e34bb99e4293b8575892075c4fad1202ea47ad2bcedb9377937ff22f690f6f",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Light1_old.json",
+      "bytes": 22560,
+      "sha256": "029552ac407dd4f325527f5953fc244e34bd2f1f5f7d72745b0115d9b7964ab3",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Light2.json",
+      "bytes": 18382,
+      "sha256": "3fc14845a8fb74965c9f0c62a81160ec88254d18a81995f6d68e574e767484d3",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Light2_old.json",
+      "bytes": 22527,
+      "sha256": "0a804b7e4ad899c2d14629505f3ca30ca414d112fd0173f59c0868ce14fdd95f",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Light3.json",
+      "bytes": 18277,
+      "sha256": "efb17738f8a49ef055f490380da05fcf0283c779a1ce22e9d13c582e4f67a890",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Lightning Drop.json",
+      "bytes": 55404,
+      "sha256": "5f55968bad0f4193a9ba3424a85f9555016c38cfe01a1b341012ddd9caac6b6c",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Magic Light (toggle).json",
+      "bytes": 28930,
+      "sha256": "ca0b710ce0798bd96d71481219a4a7fc5996b6a91ee23f177b01cb2058ea6708",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Magick Draw-Sheathe.json",
+      "bytes": 27541,
+      "sha256": "a4f2cb584d6f427d12a40e1e3134b97ddd7f6c5e652e406ceffe88dbbd5a67e1",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] MBow mode.json",
+      "bytes": 5465,
+      "sha256": "5768e7519d29d8d2e2f7db457fc02a20cf48f5c628f787b850f6b9cc87a2d957",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Meteor Dive.json",
+      "bytes": 26031,
+      "sha256": "ce488a127c4a79b52d0a67c18c6a7c09a01d9628262a3a967a7c1fc5d3492dd1",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Meteor Shot (hold).json",
+      "bytes": 51982,
+      "sha256": "10994a9400ce20ec3c0e6c51e5fecf546d38a2d0559c34deb624735d35099b13",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Moon Cannon.json",
+      "bytes": 22366,
+      "sha256": "ca0a18403a7324a958f591b5f75a623a9165074844c0c6e279cd541dfc5cfee5",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Numbing Feste.json",
+      "bytes": 14411,
+      "sha256": "650796b12784e99898701d29e665f13999bacea2e0a02745342cfa622e1e6a02",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Phase Dodge (double-tap and hold).json",
+      "bytes": 13511,
+      "sha256": "2eb979e2df6b4cb4fcf40d5a3e17eeeeaaf9cab22828955cb28354d5da47ab44",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Phase Dodge air L (double-tap and hold).json",
+      "bytes": 13335,
+      "sha256": "cedbca16cf30aecf52a15974f4b6f04d270cd786309e3c270beaf1474e88d60e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Phase Dodge air R (double-tap and hold).json",
+      "bytes": 13336,
+      "sha256": "efed1c94e6dfc6eaa5ffb72a585ba9c0d434604390e805706f7eea85eddd9f41",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Phase Dodge followup.json",
+      "bytes": 5694,
+      "sha256": "2b7362cfe2ad0c32f04a124f4ef1d44f165464382c27d5461dfe7f953dded339",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Pindown Heavy hold.json",
+      "bytes": 13807,
+      "sha256": "04a80831d52900f49b31fd8f34a2bfe8f41bf7a0bb6281e9fa543c89aaffd17e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Pindown Heavy.json",
+      "bytes": 9841,
+      "sha256": "25b5e90bea050de2edd1e1930142ea7a67467b543217fc17b14869ef770982e5",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Pindown Light.json",
+      "bytes": 9719,
+      "sha256": "0cf870976eb71399270df9ae0e4cc9e737325158036eb1b6836d1ef4d041e3cd",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Pyramid of Confusion.json",
+      "bytes": 79787,
+      "sha256": "99852fcd94895d1ffde08b28c69716231ab30f069c05dcf76e780462dda0dee9",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Razan.json",
+      "bytes": 76840,
+      "sha256": "dea7aae69df94d0858e0822255d6a9b0e055ec24ed0ea7000427c95e63087221",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Reverse Burst.json",
+      "bytes": 65114,
+      "sha256": "4b1c6675e01487e66f3b3e24f3fe8aa7d53947aa0808ccae598c7908d12641e6",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Rocket Punch.json",
+      "bytes": 17905,
+      "sha256": "6eb08f84fe41cbf86b582d2a373738cd26360b7d58cf07af1127dd96c1486b10",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Rupture.json",
+      "bytes": 25792,
+      "sha256": "d2372de5b899c2f37315290fa2eb87967ce6f90d8549c456414af007a7ca3889",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Safoie.json",
+      "bytes": 30936,
+      "sha256": "4502440ef565678cfa3fb7f1d1d6cf90327234437b59de999ea05070a496d4ed",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Shadow Salvo.json",
+      "bytes": 47272,
+      "sha256": "5fef442e3ccd71d04f8ed341d1f0ccc8ff264a24a3e5a40a4fab1c4c36689a5d",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Sky Pierce.json",
+      "bytes": 55251,
+      "sha256": "6d2ea675225123440563156714f6ad5ade17c10378ea88a597ef4ce18bf83eff",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Spirit Drones.json",
+      "bytes": 39261,
+      "sha256": "f87f7f39d1e94c3a9daad3537c0880db4bfd6ed9598dc860a64e4b02ea81557d",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Spirit Turret (hold-start).json",
+      "bytes": 61597,
+      "sha256": "e003c47d2850ce9f75701e9d246718721a0eb2ac40bd87c49eef63c75766eea5",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Spirit Turret Drone.json",
+      "bytes": 34800,
+      "sha256": "f055c1061ff142659653b5d520cfcfd41da3252fb13e945b24cf09143702eeb0",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Static Shelling.json",
+      "bytes": 59653,
+      "sha256": "57bbaeeb8b9158a5d74417c644aad287fb33b22b4d1dd1e98e5f9cae96ce146f",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] ThunderE burst (hold-start).json",
+      "bytes": 14067,
+      "sha256": "be6926e95d1a7ddb34d75dd6bffeb194569f377a1421a5bc03917409961760cc",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Thunderstorm.json",
+      "bytes": 71644,
+      "sha256": "2901e5d5ef6aac3359465365243eb431528a373a3366e0d865b30de8ddb78bed",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[B] Void Slash.json",
+      "bytes": 30589,
+      "sha256": "77350f21c57cae8304cc113d78e123401cc176f523b301e90323f768908e8fb8",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Airhop.json",
+      "bytes": 5562,
+      "sha256": "0316a4ba6ffe8c1b7cec7d5c4f0f85b025b821b607d823a74af28801e5c630fc",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Apache.json",
+      "bytes": 23653,
+      "sha256": "d6c39d0bd029b29789be74fdfd30592969cacc63264a043cf256e18a338d7294",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Arson (loop).json",
+      "bytes": 13657,
+      "sha256": "bf18cce30e94d7448b20420f1d7cd8c3c046d6043bf5e6b9e9d6ae37f8ecf0d0",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] AS-MOONLIGHT (hold).json",
+      "bytes": 59423,
+      "sha256": "956ae9a6aa0c9b01d083c67ad7ebd7c11b10d1451c21f966139ce4bb6fca7e3e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Aura Farm (hold).json",
+      "bytes": 17478,
+      "sha256": "9a116a78addf215414a944123790d36c585ab5054d18bd975c2e3093f4c8075d",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Blink Drop Extreme.json",
+      "bytes": 9695,
+      "sha256": "9b0567304430ec867c847ed661ab3f22701b5f6b04480474782712c4925c9b95",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Blink_main (hold).json",
+      "bytes": 13718,
+      "sha256": "b648bdfc0f6158a65abcfba88a29dbaa4dd6c47c2a9e6ad1774fd83a9347eca6",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Blink_range-check.json",
+      "bytes": 9395,
+      "sha256": "b8eed602c744b4c981a6d5da8f42bad9cd6fae0915c944c69b5b989b9cb75ab6",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Devil Bringer.json",
+      "bytes": 17472,
+      "sha256": "7370ec93d898ac65054759ad73d475fc24afa6d16a027be18febd5b582038c3f",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Enchant_light (hold to clear).json",
+      "bytes": 19708,
+      "sha256": "0157e5251af14f29bd663d97d3eac369ba8adb801ba02bdd80cbabfef6b87621",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Grand Frigor Bridge (targeted).json",
+      "bytes": 67194,
+      "sha256": "72dad69846e00b033440bdc09b41418b769abaf215ca9c7d1f5c7450a4bd9e18",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Grand Frigor.json",
+      "bytes": 59160,
+      "sha256": "becccafae04a50c04a9efa3ef456aac83d0bf95e285b8663922c2f789e45101e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Gravity Slide.json",
+      "bytes": 24011,
+      "sha256": "d0803fb69a79723578518e91137d8a63fadadd2dd2e5c8d067cbcfef738f346b",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] grug cast rock.json",
+      "bytes": 18011,
+      "sha256": "9fe50504e114903cf5734c78560edd04daf867cb00ee54893f522431b05c8de9",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Heavy hold followup2.json",
+      "bytes": 9488,
+      "sha256": "afb0ba520c7e814c9d626b9ad37ab97b6da3d0dcd33f5c86e1c6e22d692f9d91",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Heavy hold followup3.json",
+      "bytes": 9448,
+      "sha256": "a96f0be7115427b464b12a0241cc2ada9c4ad050e20fa6a722ebe59b35c36785",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] hedgehog.json",
+      "bytes": 13999,
+      "sha256": "c05ba66abbba0e6a9965c8fceda509ef6d1072e3cfb5f73dba6cc70c1b5e8c5d",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Ilzonde.json",
+      "bytes": 18276,
+      "sha256": "d4eededb68ab15fe173acd3b0ad2b4a8eafe3abf77a8e2e7ef275ad32793e142",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Jetpack.json",
+      "bytes": 9965,
+      "sha256": "37acc48e14a44df3c7364fdd3227c07e5636c0af7b4bdbea0882a18e8aaac508",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Me Kara Bii Mu.json",
+      "bytes": 21840,
+      "sha256": "3d425060d5f30cd613e34d14c7989f8a794c0fdd3f300fd3e9298c57f05fb2c4",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] otagei.json",
+      "bytes": 34552,
+      "sha256": "dd0fb6a63666f3afc36af6a114d7ca0cff9b12177484e3ab6df2423869df5a7d",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Pushing Wind (hold).json",
+      "bytes": 22712,
+      "sha256": "6628a35d1a83396044ecc2b4f2d66b9767068b966d39a643557a689f7a64bbf6",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Re-levitate (double-tap).json",
+      "bytes": 5303,
+      "sha256": "d0bba44fcbd20b2dd625fa44d8f6ed9ba16e3d6e1b7d335a2dc483a7ba3acade",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Snake Grenade.json",
+      "bytes": 17791,
+      "sha256": "645efb20fea03e377e78a0344016834b07fee0d2dc9c74075e580352a8d830bb",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Soulslike (hold).json",
+      "bytes": 5603,
+      "sha256": "53bb17d0ca39a26d4fd3549b1de16957cdf8bc87cccbc32c75021859705b6417",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Switch Weapon Mode AS-DS.json",
+      "bytes": 5483,
+      "sha256": "051cd7b22326d45d50ace596511ef04c444a73cfc8504cba1b29762190fb8533",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Switch Weapon Mode fullcycle.json",
+      "bytes": 5401,
+      "sha256": "bd2df0e346610a559c68034d53b7790b837ca2ae2e872076b1ff303c331f9df6",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] theworld.json",
+      "bytes": 21528,
+      "sha256": "94a137898594df8215d7093b90669596c228a39dfd9379e435f245969405ec83",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] To The Leaden Sky.json",
+      "bytes": 6897,
+      "sha256": "5b32fae57686ebb981b20819f3151c6278f6d4d0e07695dee8634630cd3adf70",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] True Ferristone.json",
+      "bytes": 22155,
+      "sha256": "369556ac11e9106718c9dfe954d83721667158bac834923c0440d85a74f16537",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Unlimited Power (hold).json",
+      "bytes": 14185,
+      "sha256": "d1b3e2fa5c4f5d6605b9c07bde466add326a9e1454024699db277fd1d8e06510",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Vanquish (hold).json",
+      "bytes": 27861,
+      "sha256": "77c07fbfb51c29f652fdb6e15a9e0161edae0221a106e5f854c24e774622d883",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Vector Cannon charge.json",
+      "bytes": 31694,
+      "sha256": "d8b5dad90ac3367ef3f21ad7e02ee0bdcf1fe17e0d811e39a7e1a13021fa6589",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Vector Cannon lifering.json",
+      "bytes": 34798,
+      "sha256": "d0f91280eadb5bbf852d39647fe420577c4221a37076a0f72cc278d4d9d93557",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[F] Vector Cannon main.json",
+      "bytes": 118848,
+      "sha256": "88626d98c9de6808bd80a5b640f9dc84fb97b2ebb6d61884d3fb55e4773083ef",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Aromatic Resurgence.json",
+      "bytes": 9648,
+      "sha256": "b6373be50e38a4ef021ae471a15db0ec5c2c4dc254df759998d0420e14cd582c",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Augural Flare.json",
+      "bytes": 13838,
+      "sha256": "2e3ac83f0d3f50e83244bb344aeb0d64b0e0a18da51e6938f6f23993ee464537",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Bolide.json",
+      "bytes": 13758,
+      "sha256": "cb859acc2eeff6e16b9dbc2269e371b8598cdca3fb99626c49db289b015610d7",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Boltchain Stake noscope (airbow).json",
+      "bytes": 9689,
+      "sha256": "02c09d3a663272f8562cb669ac6ad26f83c5ddc19e9f6e60c50008234c0f3bdd",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Brontide.json",
+      "bytes": 20135,
+      "sha256": "538cc8d81aa60a42e729c79c8ea5c8d65eabf1cad98c9e01ce8fee8412646a0a",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Candescent Orb noscope (airbow).json",
+      "bytes": 9658,
+      "sha256": "9ff347d218dfaa445130c452e5f0afe0a1ba407e12c6cc319ed113ad938eea56",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Celerity.json",
+      "bytes": 18077,
+      "sha256": "f34bafc8d96cc05c5060b0a4905962695224b95291d7a2465224ec9e0d7cadd7",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Conversion.json",
+      "bytes": 5219,
+      "sha256": "9ed05dd48befc796ff7390a0dbfd49ade7f46f4fb66c2611d68d90f15731d980",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Decanter.json",
+      "bytes": 9586,
+      "sha256": "e698e39d9cf00c70847e4675d5347357c6905ede4d6708291a0791dd872a900e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Devout Offringe.json",
+      "bytes": 9786,
+      "sha256": "03243baca024c3ec0904f86b909c41f2f095ae87c3cb2ddfc3f5649a448730b5",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Dream Giant's Pommel.json",
+      "bytes": 9849,
+      "sha256": "2fabc4b1a0ba1872ac96509db329983b0859140a1d9239b8f3bd87aa67c6d46a",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Effgial Snuff.json",
+      "bytes": 9584,
+      "sha256": "84acf75236e662e11cf16710e642a9e14660ba2a8770ea5db114902d1444b8b6",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Empyrean.json",
+      "bytes": 17870,
+      "sha256": "5941bff3cc1c097d047d6d51a6197782192726bb303390b5254002f5dd8ab361",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Explosive Escapade.json",
+      "bytes": 10015,
+      "sha256": "248c5c70d41ccf349018c75dec640406a76a18a9ad92bae9bb3c186a68504d10",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] FastSheatheWeapon (standalone).json",
+      "bytes": 5371,
+      "sha256": "e676cd67ada959bcee36a10ae462d688a9c13b562ddc5e47ae2e8714efd26cbc",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Flagration.json",
+      "bytes": 13767,
+      "sha256": "06b8653227f889deab329ae5dbd8cd595d4361ad87e2e88e348e6ce3ff9fd903",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Frigor.json",
+      "bytes": 9586,
+      "sha256": "deb3b4826c542a965b2480141d90c7f6325dc3a152abe90123c08d1bf28543d8",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Hagol.json",
+      "bytes": 13757,
+      "sha256": "53f9acff709d2e8b2d67f13b898e7046af1725d54dbdf04d811e8b5b72ab6015",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Hindridge Mirke.json",
+      "bytes": 10034,
+      "sha256": "dcabea7400ae3705c336f4e9e7fda2b8117ce2822c9db8d1a4ece3c622b0e7e0",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Illusive Divider.json",
+      "bytes": 9661,
+      "sha256": "514c1680143a86a18bf94dd8bac77162df191892a007665e624f46a1198a46d2",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Levin.json",
+      "bytes": 9582,
+      "sha256": "bb3a450c47579a3b50a44324fabcb9f07d1b9064466d948f5b21c2166c9f75f0",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Maelstrom.json",
+      "bytes": 9587,
+      "sha256": "99a81cd101c0737ac9305207afbbd16644f23e6c29f0592dde43c6d0ff024295",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Magick Barrier.json",
+      "bytes": 14545,
+      "sha256": "4e7860428fd74e604e90262f0ef1a6ba56249a736466c156a4ee41d9379733ef",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Magike Speregonne.json",
+      "bytes": 14166,
+      "sha256": "9c9020d222e187428de5577fd62956861e2c1f8cefe8638cd01191a08a5aab62",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Mirour Shelde.json",
+      "bytes": 5587,
+      "sha256": "3bb42f57c362fbe688923c3b855bb3194831c6dc80711ff5146482e9c61b8910",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Numbing Embrace.json",
+      "bytes": 9595,
+      "sha256": "4b4575e6633fbc2601647044ff42ddd30dcce7bde2f566ad55d79763f82b67c8",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Ravinour's Hond.json",
+      "bytes": 5393,
+      "sha256": "2f2762c36427fc8b58f655e32fd1e0eea83599d3d89cae55fe7d7ee3e8d1a318",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Rearmament.json",
+      "bytes": 9723,
+      "sha256": "1c716c6dada893561fb8716f9c5d53e72f87370d8fea9eb7b7f5f7a45922d822",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] RF Bolt (double-tap).json",
+      "bytes": 10047,
+      "sha256": "0dd7d4f089b8e2ea5eddebfd6cde66c70e966c7283e06794eff7e8b53c3b7b5f",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Salamander.json",
+      "bytes": 14586,
+      "sha256": "9ac310cca377dcb744d8ab9176beb5ce2dfbed1246c4aa35dc217e7cffb3a862",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Seching Storm anim.json",
+      "bytes": 9191,
+      "sha256": "4456e5c8876d801054597f607acf5ed7390a67b7ec81107adafd9e620852ce7c",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Seching Storm x6.json",
+      "bytes": 34657,
+      "sha256": "9e9899bb5db4b6a251410e1ee1dcb127ca214aaae18c64c062213e0d9429d214",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Seism.json",
+      "bytes": 9581,
+      "sha256": "c1636abcd238955f193bedf9ab72388c3c9a27e6ee5f3b1f0fa8e9b5084fce6c",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Suffocating Shroud.json",
+      "bytes": 9672,
+      "sha256": "199bd214a374dcf902f4c4fae24096be90538a7dd69d67dace30fa1820361a9a",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Thundermine.json",
+      "bytes": 13761,
+      "sha256": "58a62ca9cead95d04b20f49d9fd23816007656f3fc0f001ee447a957d9cfeb70",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Tricky Terrace.json",
+      "bytes": 9601,
+      "sha256": "1aaf980fbc7ee70f835e558ae3dff9200798fef51dbb91ba964f1315addadaba",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Unto Heven.json",
+      "bytes": 9641,
+      "sha256": "642731d990414e77c56169071d6de41729c0f922063ee9011956eb68a2f37357",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Virtuous Bolt.json",
+      "bytes": 13671,
+      "sha256": "0514b160d35f2a149479456480f29d763191217c7dc7f984b237ab472670785a",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Visitant Aura OFF.json",
+      "bytes": 5261,
+      "sha256": "7f3a6303d6687b54ea2148ca7671de44ff49f178b9f152209f6b7ef23b528113",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[R] Visitant Aura ON.json",
+      "bytes": 9637,
+      "sha256": "a5720b4b2543e34e3ca0450c586e5a5bb15e3544a2d3b9acfaed65f4cfd8239d",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Anodyne.json",
+      "bytes": 17964,
+      "sha256": "3430765c8042d5abe2cba4a79914a1808a45e58d3684bf40193094252eb968ce",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Arctic Bolt variable (hold-start).json",
+      "bytes": 31019,
+      "sha256": "2d278a8b1ef1c8c8a9b95d4869820cb426f191a4a30a6edb191225081f3af8f5",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Bataille Idole cancel.json",
+      "bytes": 17509,
+      "sha256": "8eb25e7025e3f88cb302a5f1fea1f92090b94b5d34a3ef1f752b864cdc92bf8e",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Blazefang Arrow (straight).json",
+      "bytes": 25823,
+      "sha256": "2d4c86716542f937763486d75b62f98124dbf128f5b93e01ed58f25a7d93a07b",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Boltchain Stake noscope (hold-start).json",
+      "bytes": 30417,
+      "sha256": "c29ed62e181ede2e645b4c6b40bdb951ac14ae45c268827b5164ad339804fcf8",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Boltchain Stake noscope levi (hold-start).json",
+      "bytes": 22266,
+      "sha256": "2c55a3e513f7b5026ecb1b7ff81fb5ee1ab22dcf5353faae87776202b395fcc5",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Boltchain Stake single levi.json",
+      "bytes": 26596,
+      "sha256": "18e31c01e19092b461d0ef793dc5c76e67a79800b499a9e1e47da9bb76d60af4",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Boltchain Stake single.json",
+      "bytes": 34596,
+      "sha256": "a62011eb0197c898906a1e61c9b99d203f26120dfa40a41ce777e55b08feb959",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Candescent Orb.json",
+      "bytes": 25894,
+      "sha256": "5a500a5c3f525a3a1ea4df9c79fc5917fbd6435b788df79ba351058f6c10581b",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] CoreEx, Magick Flash Barrier.json",
+      "bytes": 18151,
+      "sha256": "5d489b401260dc405ca12d6987b95ac1f13a9c67c3db97f21cc9c03fab61dd7c",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Dark Bolide auto (hold jump).json",
+      "bytes": 26102,
+      "sha256": "24a7d5378142f9a2abe6b46a5a31c3699aa2a9eea2631e7df65dcc3e6c4f01d5",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Dark Flagration.json",
+      "bytes": 19165,
+      "sha256": "aa66a7923df9ebcd311363e77f006add989181e33a36bb4e88942ea710627ebf",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Dark Maelstrom.json",
+      "bytes": 26340,
+      "sha256": "613da57b978adaa62545eef6f0fe8e549778d4be81052cec97f7d2944b61446b",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Final Maelstrom.json",
+      "bytes": 34904,
+      "sha256": "9d4c3fba104414b398565021cc417239f7a7ddbb87b232e6876315dd732f8e5a",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Forbeding Bolt qcharge (double-tap).json",
+      "bytes": 10370,
+      "sha256": "28edeacdf4cab757a665c479f4c2c5ddb943e8e0d57997f1abeb55cec6e71fd8",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Halidom.json",
+      "bytes": 22212,
+      "sha256": "445f727110e2792c177ec9386919f76af5dfd6939439e1ec0733d61830aca2c6",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Higher Seism.json",
+      "bytes": 103955,
+      "sha256": "4b8ec125eb4ef560f7b05ce7205541b794703729bfe881d6ab28a7fd296d07f8",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Levin levi.json",
+      "bytes": 14131,
+      "sha256": "4690948af18bc0533a42294f9025201b38330fe7244f506d9886a1c1d09bd026",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Low Levin (loop).json",
+      "bytes": 27023,
+      "sha256": "2da57782a21b0121f5f2afe5a64ca2348488a1b86da76ddf382ebf3cbc557a2a",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Magick Flash Barrier.json",
+      "bytes": 14601,
+      "sha256": "dfcf02610cbf885d38a010efe4ce91beb31df3e60940dfc393b3592ff45aef9c",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Numbing Release.json",
+      "bytes": 13838,
+      "sha256": "6523cb2b5d7e3932e141efce655c8d65c18e11c49b72ae93df3ea2803cb565d0",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Ricochet Caster.json",
+      "bytes": 18224,
+      "sha256": "945ebd1aee26ae5ada2b1c2d45d4f4b46667987674a5d818e898a720e69c5668",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Ricochet Freezer.json",
+      "bytes": 113393,
+      "sha256": "82cf6d69af3239f2a3b471abe752665ef42c00db4a925607603aca1c1c5fd856",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Ricochet Neon.json",
+      "bytes": 64500,
+      "sha256": "4d82d7cb03ccfcf9be3182783b072299301e1222e5d9b4414e66fd8ad7a068f0",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Ricochet Party.json",
+      "bytes": 64531,
+      "sha256": "eb055d472fe5cdfd5fd9b52b03b9a467025b2c71bfde4a92f37b61bedd960af9",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RB] Sagittate Palm.json",
+      "bytes": 41214,
+      "sha256": "403c28f7f210773c5009a4ce8b25ba2ef0978e40e285a5765bb48994b25f8c71",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RF] Blazefang Arrow full (airbow).json",
+      "bytes": 18417,
+      "sha256": "f4c82326bd846012230486a5941fd46ca31465828f8252d657a7c7d0c0d3f847",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RF] Flash Brontide.json",
+      "bytes": 21202,
+      "sha256": "c51d01ea6b87eefd88f22ecd299594626e5ee724afdd0af365b4217380a57922",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[RF] Ricochet Hunter full (airbow).json",
+      "bytes": 42886,
+      "sha256": "680b65609920ddc8278ba38a749cbddc3107570b10048740a5f89f34ae09b5b8",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[X] ActReset.json",
+      "bytes": 5235,
+      "sha256": "e99fc04027ccbfeba5a831d29d41e12ffa415e8a698d7cba2483f457bd0b8181",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[X] Anim Canceller.json",
+      "bytes": 6458,
+      "sha256": "ef34a8dd00a607b2123837ddf2a7834f54a46ee77c7b9c917d7c35eced0e6451",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[X] Autoscripts.json",
+      "bytes": 11840,
+      "sha256": "84b585a0b72c31fe8133e4e863e922d483809285b1dbc9d1064f4e483bb234a5",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[X] Autoscripts_lite.json",
+      "bytes": 11218,
+      "sha256": "efbc870cca5e7b7d392cf5f272554d11e79ada5917c151d41d96a1f59692c020",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[X] Charge 3s.json",
+      "bytes": 18477,
+      "sha256": "00456e72ee974570da9a4448c8f2e84b7259b8663113f86c3d985087c8bce944",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[X] Charged.json",
+      "bytes": 10182,
+      "sha256": "92018bc61695b9d979ba0d5887f39ad16e3cb8145378cde0993d77c7ff86598a",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[X] Common Spellcharge.json",
+      "bytes": 18917,
+      "sha256": "9d993ff0db4f165498b06bbb65bcacb9e8f578b750fe4485cbf8aa3c2e005996",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[X] Failsafe Reset.json",
+      "bytes": 5434,
+      "sha256": "f506aa4ba8bfa1ea291de8e9c4fb230d46eb03676b9ece993ed1f37ae8a4388f",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[X] Inhibit Vanilla Input (toggle).json",
+      "bytes": 11477,
+      "sha256": "34c57e4dadd894512aced3cb53c257fffe42e3b353b5ce71603fd6464c887648",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[X] Init hooks.json",
+      "bytes": 10951,
+      "sha256": "1fdcf7c812ec29b41e374f5227e5e0431880d65cddbfdd8f93ebeaae79ec69fd",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[X] Levikeep extension.json",
+      "bytes": 18348,
+      "sha256": "194ccf7f08c44416876d1ee0c8e9a26c0b9bd4dc851fcacf18c2bef60eb1dc68",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[X] OutOfBreath threshold shift.json",
+      "bytes": 5400,
+      "sha256": "8e9527a4ba377815df3d7647845b23da47390aed1c497365f23f168b8ee588c7",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[X] Quickdraw FX.json",
+      "bytes": 14253,
+      "sha256": "c8aa655a7d57d153a660558a2fea7ca21521a2e63703a37b6e84b93077612204",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Omni/[X] Reset Player State lite.json",
+      "bytes": 6334,
+      "sha256": "84bcfe6f535a4b9ba8249f88a1f12ff98513670c27338224bfa56a2b13b11907",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/PLXSummonDecoy.json",
+      "bytes": 9824,
+      "sha256": "273f0f67983b230b77ebfe09435e78b7345829f89357e76c32f330950b3c1f70",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Scholar/DarkDecoy.json",
+      "bytes": 25412,
+      "sha256": "4872c5e74eff40dfa9261d739d6280dcc9ccb9011808c774c2a704e0759b82d3",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Scholar/DarkDecoyNoAoe.json",
+      "bytes": 25412,
+      "sha256": "4872c5e74eff40dfa9261d739d6280dcc9ccb9011808c774c2a704e0759b82d3",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Scholar/FireMeleeRangeFastCast.json",
+      "bytes": 37790,
+      "sha256": "b4521128f4e819b8e9923427e4c091374ff3ea71174c6ba9d659c7c820648558",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Scholar/GatheringGrove.json",
+      "bytes": 4740,
+      "sha256": "22a86da881aa5ca0ac44c28e467552378f7fd6a49c7d5c163e5fd56e87eea3e0",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Scholar/IceRange.json",
+      "bytes": 13291,
+      "sha256": "d80043cf13d132d252d390099e1643e671b73a2b7074d1e77981ab612e77ddf3",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Scholar/LiftNSpike.json",
+      "bytes": 25463,
+      "sha256": "482f7811cc73b6e4eb9a2913fae3f8f3e407eb3918ac0d014c032d6683f4a1dd",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Scholar/MagicLight.json",
+      "bytes": 27555,
+      "sha256": "3d5c028d72fe75efbf4aac905617be62763aba1b7a67d6660ec1ac37cb125a63",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Scholar/NewFireMelee.json",
+      "bytes": 37711,
+      "sha256": "5b732d0ca18d06a24c3de91e0119a565da606eaaf743687cd722b25fc3369d95",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Scholar/RedSpikeOrbs.json",
+      "bytes": 13346,
+      "sha256": "840e11178018bd5429239a3675b65cae7d2bec47e43d2005bee6409eaa66fb0e",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Scholar/ScholarBliz2.json",
+      "bytes": 22259,
+      "sha256": "a90e8ea851e871482d44e65221442dfd073957a799237e779159ef218d81e1c7",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Scholar/ScholarBliz2a.json",
+      "bytes": 13608,
+      "sha256": "e49340479fecbfe0b12eacc12cdace71df913b3b61dd054d698a1f02c71f79a8",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Scholar/ScholarBliz2b.json",
+      "bytes": 13530,
+      "sha256": "cde52d3808db364fe26947adfd1ddf418c0c4a7980f4534aa575476f02e027fb",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Scholar/ScholarBlizzard.json",
+      "bytes": 9188,
+      "sha256": "3925cafbd016312acb1d003cf24348184ddf8fe9d1a024407b99ad74443ecf6b",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Scholar/ScholarCure.json",
+      "bytes": 13249,
+      "sha256": "bd9d4e00698b7cb05dcb8afd2f6b146d6bd23d493773e1823ed255586322e9d6",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Scholar/ScholarFire.json",
+      "bytes": 17368,
+      "sha256": "63a2746a665c33e3356002fbb8d13d3efae7c30a9c4661317a27028a84ac3187",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Scholar/ScholarFire_Air.json",
+      "bytes": 20665,
+      "sha256": "6099ba4e90162cc4106d9c62e3eab8ea5515ecf1ae9efdf374020a150431ebe8",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Scholar/ScholarFireBookTest.json",
+      "bytes": 13321,
+      "sha256": "abf7baad4a49362b2bec4c5bff3d3090d54338236535d69e5e8df2c217d10f87",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Scholar/ScholarFireCopy.json",
+      "bytes": 17344,
+      "sha256": "e86e55816429d4b751339d21fe7790b99ea13fa2a2ba66387a6df213b59a8546",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Scholar/ScholarFireWithThrow.json",
+      "bytes": 17398,
+      "sha256": "02f2c14a417a80987d4ac76086ea9721e21461d07f1798f56fa4c1fed5a6edb1",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Scholar/ScholarIce.json",
+      "bytes": 13368,
+      "sha256": "7f0ae56d2f08951a712870c5f1b94ca2ac460abdc3c09eeee592000cfd13a6df",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Scholar/ScholarIceRanged.json",
+      "bytes": 17566,
+      "sha256": "0fb4e884ba1b767e22776365a003daf22c4dde145d72f82e6c3acaa97ea7aed0",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Scholar/ScholarThunder.json",
+      "bytes": 13362,
+      "sha256": "6f9a5f572b9429b388b17e393b2b9bc296dff1a6ef41f9ffb1f01d2962b76f50",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Striker Electric/Elec Ionic VortexScholarMod.json",
+      "bytes": 17522,
+      "sha256": "e51c8596769fab45929490b0d6ac2dc080a07ec63895658f9b466e0556072eed",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Summon Rideable Griffon.json",
+      "bytes": 9960,
+      "sha256": "061e3ab2cb0c14c64d92eac750c49a69149fbf8a617de48b390844628a1a88fc",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/VerdantHealer/Bloom.json",
+      "bytes": 17516,
+      "sha256": "dd159085262e8c3044ed96de1819de51576073b8878830c9534b58d240fa0412",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/VerdantHealer/Cleanse.json",
+      "bytes": 21450,
+      "sha256": "8a526e1e838e677df3e5b8d025516b5a88179ac2fe63427ce16115e5eaef2650",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/VerdantHealer/Grove.json",
+      "bytes": 5368,
+      "sha256": "430618813e173716efe094ea4117234072704cc4be69b21e324cb22e08114845",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/VerdantHealer/Mend.json",
+      "bytes": 12923,
+      "sha256": "f907903e3492271a58304272cdc56f6c4541f7f8fc720ad7c11e80f3573c54a7",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/VerdantHealer/Pollen.json",
+      "bytes": 64525,
+      "sha256": "7d389be2dcdc7bc47c7677e0aa6b84300b71c221b4aaba719f3526fe8b9c7308",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/VerdantHealer/Quickening.json",
+      "bytes": 17430,
+      "sha256": "6cccf93153f88958a4ec7d639a1e667394f26343bad0057080d46cff177de968",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/VerdantHealer/Revive.json",
+      "bytes": 9347,
+      "sha256": "af40b30fe18c169deba75eec1ae48bd17c9824ddc24c40439151767c2857c3f8",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/VerdantHealer/Thornward.json",
+      "bytes": 14063,
+      "sha256": "521f18cd9e9c9435895bfadc7db253e14d9c84707e8b8b6f271bee4bde514634",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/VerdantHealer/VioletGround.json",
+      "bytes": 14518,
+      "sha256": "22317623bb72822eb11802b080b16c6da3324553b444ea41b35acbafe15b6f6b",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skills/Waygate/Circle.json",
+      "bytes": 9657,
+      "sha256": "c1d5714ecf088f0ce859128a4dda59413e79e4ce40a51c0b75c47c385475a909",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skillsets/Alchemist Test.json",
+      "bytes": 297,
+      "sha256": "93081d1acf5670bba46b583d81440d465d7fa34327d5febfb096513236c15a28",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skillsets/Geomancer.json",
+      "bytes": 1977,
+      "sha256": "08fd9c76d823e1514e58b2959e82fcf1462a38cba65addde663850192a4441d4",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skillsets/Oct20261.json",
+      "bytes": 4044,
+      "sha256": "0fee3797f1d8eb0e6cfa151cf34275d0d6ac524d9fc945859808e1409fc4d2e6",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skillsets/Omnicaster_all.json",
+      "bytes": 55316,
+      "sha256": "dfd2a294b439f0154ccc0e323485775f66e364adaa890d3dbe80239b8447fcad",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skillsets/Omnicaster_controller_all.json",
+      "bytes": 55545,
+      "sha256": "21b1e8904a09b579e103c1acbccb8c6eeb10bfeb3ec7f5c5dd8fc396170aa025",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skillsets/Omnicaster_lite.json",
+      "bytes": 9729,
+      "sha256": "94705082d04f21539460ae6da8f50d568e39a56697c53381b71d2b2eaf65c886",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skillsets/Scholar.json",
+      "bytes": 2695,
+      "sha256": "c6d6d302eabdc34537705f4d6a2993be543d503b7a7bb3a447761a09f32bca9a",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skillsets/ScholarIce.json",
+      "bytes": 763,
+      "sha256": "68b9181c463af755f3e3f8e9d8729972b7e06eed869b162a374e6dfb5a6660f1",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/SkillMaker/Skillsets/Verdant Healer.json",
+      "bytes": 1691,
+      "sha256": "3e2c6224c34922d0df5afa10b75a2979daa1c22614073eb6f3c35cc3930ebaf9",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/VSB/packs/bloodragon_ember_swordsman/pack.json",
+      "bytes": 1201,
+      "sha256": "9c632ca9c7f26d704ab76e46d58dd1be9f2d9224af5e1e32203b051b01aa06fa",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/VSB/packs/bloodragon_ember_swordsman/skills/counter_explosion.json",
+      "bytes": 3705,
+      "sha256": "b805b4f5d78c7db5447e264da17ad497e727520b6a9855cdb265fbd8c8d2fccf",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/VSB/packs/bloodragon_ember_swordsman/skills/dunking_explosion.json",
+      "bytes": 4271,
+      "sha256": "9e6f2ccf4ebb4ce4a9a069d940666de285ddf52ac55e380bebaad36b84eea6d1",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/VSB/packs/bloodragon_ember_swordsman/skills/flaming_dance.json",
+      "bytes": 5001,
+      "sha256": "d90c7fe67e9a6882056d8ca2c348ccb36b2246155c5f23715d5c6d1d1a3eb385",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/VSB/packs/bloodragon_ember_swordsman/skills/flaming_field.json",
+      "bytes": 6251,
+      "sha256": "a86b232eb17cf1515edf43e1d735c7791b35e7e1c4e3aeff595dd1316456beaa",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/VSB/packs/bloodragon_ember_swordsman/skills/flaming_steps.json",
+      "bytes": 9554,
+      "sha256": "e1ffd0c277354a61db0453618013e894ec8a49f14e73ce7fcd04883bcde9317d",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/VSB/packs/bloodragon_ember_swordsman/skills/flash_dodge.json",
+      "bytes": 3598,
+      "sha256": "c2dc212f95b88dd3276580bcc16d962a0002e111d51ce2369a50a5926a3438f9",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/VSB/packs/bloodragon_ember_swordsman/skills/furious_sprint.json",
+      "bytes": 11684,
+      "sha256": "54aa06969644c7317c187d142f62b35d8cb8631c9baeccadecddf8e3a66dca34",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/VSB/packs/bloodragon_ember_swordsman/skills/shield_slash_combo.json",
+      "bytes": 7157,
+      "sha256": "5c3ee0332e67a3cf9e8cc4da105653d350bda28a542454d98f28b6e7b2b1b572",
+      "distribution": "original download or local dependency"
+    },
+    {
+      "path": "reframework/data/VSB/packs/gravity_magic/pack.json",
+      "bytes": 396,
+      "sha256": "c6cea28f61b98a20b005412ef6fcb6f863c09c7bbbb1d8fc4db2b900c72c4db1",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/VSB/packs/gravity_magic/skills/crushing_field.json",
+      "bytes": 1389,
+      "sha256": "e8cbdcdad1da17ef58bb951dfe137a364a1930d43e465c9a81429833bdc57ac1",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/VSB/packs/gravity_magic/skills/featherfall.json",
+      "bytes": 1443,
+      "sha256": "1383b1e168f3d93fef28375f4b3782ea9423e843d8992433e3b4b49aa5b82e2e",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/VSB/packs/gravity_magic/skills/mass_driver.json",
+      "bytes": 1224,
+      "sha256": "c40b711206ce4e2a5b37b6431577f45a43326c2415e2be0c1dfda0aa78024f7f",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/VSB/packs/gravity_magic/skills/orbital_collapse.json",
+      "bytes": 1216,
+      "sha256": "10f619342ad863b9c2d84e4ad2b5ab88175dd91af306fa35383ba4526b68c58d",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/VSB/packs/gravity_magic/skills/repulsion_wave.json",
+      "bytes": 1279,
+      "sha256": "3745b994e9d6311ba04097e2fc9d307d9f3e8a194c343d615c6aaa21d049ab93",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/VSB/packs/gravity_magic/skills/singularity.json",
+      "bytes": 1262,
+      "sha256": "62fab9fc703dde47b47ce3c2d8f125ec33d51600030d7dbfcd25a83dd26dfdc8",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/VSB/packs/rimefist/pack.json",
+      "bytes": 791,
+      "sha256": "e0da3c8e3b491d2ac1e993829e97b51c7aa7fe68c9109f76829f81220cb5e6c9",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/VSB/packs/rimefist/skills/glacier_break.json",
+      "bytes": 1731,
+      "sha256": "ef96aed740f1a880afa9748e28c701b4532b460b049ede3c3c62081e3eb7233c",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/VSB/packs/rimefist/skills/ice_sickle.json",
+      "bytes": 977,
+      "sha256": "62abfea542009bf0824daa53aa07582217ba7f469f0a68a0fcb2733e1153193e",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/VSB/packs/rimefist/skills/rime_jabs.json",
+      "bytes": 1439,
+      "sha256": "e4c302a0f0d799b543912d68deff180add07955eb45524979797b785f1c15cb9",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/VSB/packs/rimefist/skills/snowveil_retreat.json",
+      "bytes": 1796,
+      "sha256": "d6fe451369b223429ddbce49f258811a5743ca3af21967b46160242c1894a0c9",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/data/VSB/packs/rimefist/skills/whiteout_step.json",
+      "bytes": 2651,
+      "sha256": "34452b2e840da1c2674f598e9e41a48c9ba0bcf76b502bac70498108b0b47e95",
+      "distribution": "included overlay"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "uuid": "4241a82a-1efa-4cb8-ab57-322822559ade",
+  "id": "crushing_field",
+  "kind": "custom",
+  "presentation": {
+    "name": {
+      "en": "Crushing Field"
+    },
+    "desc": {
+      "en": "Crush a targeted patch of ground twice inside a collapsing cage of magick."
+    },
+    "icon": 54,
+    "sort_hint": 40
+  },
+  "availability": {
+    "mode": "vocations",
+    "vocations": [
+      "Job06"
+    ],
+    "list_under": "Job06"
+  },
+  "levels": {
+    "1": {
+      "unlock_rank": 1,
+      "dcp_cost": 0
+    }
+  },
+  "conditions": {
+    "not_carrying": true,
+    "not_restricted": true,
+    "min_stamina": 95,
+    "grounded": true
+  },
+  "costs": {
+    "stamina": {
+      "amount": 95
+    },
+    "cooldown_s": 8,
+    "game_stamina": 0
+  },
+  "end": {
+    "at_frame": 101
+  },
+  "timeline": [
+    {
+      "type": "action",
+      "id": "release",
+      "frame": 0,
+      "action": "Job06_CastRockBeat",
+      "no_effects": true,
+      "no_shells": true
+    },
+    {
+      "type": "gravity_magic.fx",
+      "id": "first_break",
+      "frame": 25,
+      "style": "crush",
+      "attack_rate": 0.95,
+      "scale": 0.75
+    },
+    {
+      "type": "gravity_magic.fx",
+      "id": "second_break",
+      "frame": 57,
+      "style": "crush_echo",
+      "attack_rate": 1.3,
+      "scale": 1.0
+    }
+  ]
+}

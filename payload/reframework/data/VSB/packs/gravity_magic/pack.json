@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "uuid": "e70bab37-385c-4477-878e-8461f235fc1d",
+  "id": "gravity_magic",
+  "version": "0.2.0",
+  "vsb_min_version": "1.10.0",
+  "load_order": 120,
+  "name": {
+    "en": "Gravity Magic"
+  },
+  "author": "Local",
+  "description": {
+    "en": "Six Sorcerer weapon skills for ranged pressure, close-range relief, air movement, and heavy area strikes."
+  }
+}

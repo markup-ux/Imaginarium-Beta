@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "uuid": "554d0f68-9013-466e-b493-994176f3f585",
+  "id": "mass_driver",
+  "kind": "custom",
+  "presentation": {
+    "name": {
+      "en": "Mass Driver"
+    },
+    "desc": {
+      "en": "Fire a dense bolt along your aim for quick ranged pressure."
+    },
+    "icon": 34,
+    "sort_hint": 10
+  },
+  "availability": {
+    "mode": "vocations",
+    "vocations": [
+      "Job06"
+    ],
+    "list_under": "Job06"
+  },
+  "levels": {
+    "1": {
+      "unlock_rank": 1,
+      "dcp_cost": 0
+    }
+  },
+  "conditions": {
+    "not_carrying": true,
+    "not_restricted": true,
+    "min_stamina": 45,
+    "grounded": true
+  },
+  "costs": {
+    "stamina": {
+      "amount": 45
+    },
+    "cooldown_s": 2.5,
+    "game_stamina": 0
+  },
+  "end": {
+    "at_frame": 38
+  },
+  "timeline": [
+    {
+      "type": "action",
+      "id": "release",
+      "frame": 0,
+      "action": "Job06_CastBurstShot",
+      "no_effects": true,
+      "no_shells": true
+    },
+    {
+      "type": "gravity_magic.fx",
+      "id": "bolt",
+      "frame": 15,
+      "style": "driver",
+      "attack_rate": 1.25,
+      "shell_lifetime": 2.2,
+      "shell_speed": 1.25
+    }
+  ]
+}

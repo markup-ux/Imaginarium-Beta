@@ -1,0 +1,86 @@
+{
+  "last_sel_spells": {
+    "1": "ImaginariumCurrent\\01 DarkDecoyNoAoe",
+    "2": "ImaginariumCurrent\\02 Aetherlink",
+    "3": "ImaginariumCurrent\\03 MagicLight",
+    "4": "Omni\\[B] Ignite Revolver (hold-change)",
+    "5": "ImaginariumCurrent\\05 LiftNSpike",
+    "6": "ImaginariumCurrent\\06 Air Dash",
+    "7": "ImaginariumCurrent\\07 Boulder",
+    "8": "ImaginariumCurrent\\08 GatheringGrove",
+    "9": "ImaginariumCurrent\\09 ScholarCure",
+    "10": "ImaginariumCurrent\\10 Summon Rideable Griffon"
+  },
+  "controls": {
+    "1": {
+      "button_hold_time": 0.5,
+      "button_press_type": 1,
+      "state_type_idx": 2,
+      "use_modifier2": false,
+      "hotkey": "R"
+    },
+    "2": {
+      "button_hold_time": 0.5,
+      "button_press_type": 1,
+      "state_type_idx": 2,
+      "use_modifier2": false,
+      "hotkey": "F"
+    },
+    "3": {
+      "button_hold_time": 0.5,
+      "button_press_type": 1,
+      "state_type_idx": 2,
+      "use_modifier2": false,
+      "hotkey": "L Mouse"
+    },
+    "4": {
+      "button_hold_time": 0.5,
+      "button_press_type": 1,
+      "state_type_idx": 2,
+      "use_modifier2": false,
+      "hotkey": "Q"
+    },
+    "5": {
+      "button_hold_time": 0.5,
+      "button_press_type": 1,
+      "state_type_idx": 2,
+      "use_modifier2": false,
+      "hotkey": "B"
+    },
+    "6": {
+      "button_hold_time": 0.5,
+      "button_press_type": 1,
+      "state_type_idx": 2,
+      "use_modifier2": false,
+      "hotkey": "E"
+    },
+    "7": {
+      "button_hold_time": 0.5,
+      "button_press_type": 1,
+      "state_type_idx": 2,
+      "use_modifier2": false,
+      "hotkey": "H"
+    },
+    "8": {
+      "button_hold_time": 0.5,
+      "button_press_type": 1,
+      "state_type_idx": 2,
+      "use_modifier2": false,
+      "hotkey": "Y"
+    },
+    "9": {
+      "button_hold_time": 0.5,
+      "button_press_type": 1,
+      "state_type_idx": 2,
+      "use_modifier2": false,
+      "hotkey": "C"
+    },
+    "10": {
+      "button_hold_time": 0.5,
+      "button_press_type": 1,
+      "state_type_idx": 2,
+      "use_modifier2": false,
+      "hotkey": "G"
+    }
+  }
+}

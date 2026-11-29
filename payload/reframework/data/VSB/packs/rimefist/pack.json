@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "uuid": "e2f1ed11-ee68-487c-84b2-d300e09d1262",
+  "id": "rimefist",
+  "version": "0.1.0",
+  "vsb_min_version": "1.10.0",
+  "load_order": 110,
+  "name": {
+    "en": "Rimefist"
+  },
+  "description": {
+    "en": "A barehanded Thief vocation that builds frost with its fists and uses short steps to control striking distance."
+  },
+  "vocation": {
+    "name": {
+      "en": "Rimefist"
+    },
+    "description": {
+      "en": "An unarmed cryomancer who fights up close and slips away behind a veil of ice."
+    },
+    "weapon": "Job04",
+    "bare_handed": true,
+    "progression": {
+      "unlock_rank": 1,
+      "difficulty": 1
+    },
+    "stats": {
+      "element_resist": {
+        "Ice": 8
+      }
+    }
+  },
+  "author": "Local"
+}

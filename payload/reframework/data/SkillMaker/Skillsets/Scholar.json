@@ -1,0 +1,94 @@
+{
+    "controls": {
+        "1": {
+            "button_hold_time": 0.5,
+            "button_press_type": 1,
+            "hotkey": "V",
+            "state_type_idx": 2,
+            "use_modifier2": false
+        },
+        "10": {
+            "button_hold_time": 0.5,
+            "button_press_type": 1,
+            "hotkey": "G",
+            "state_type_idx": 2,
+            "use_modifier2": false
+        },
+        "13": {
+            "button_hold_time": 0.5,
+            "button_press_type": 1,
+            "hotkey": "R",
+            "state_type_idx": 2,
+            "use_modifier2": false
+        },
+        "2": {
+            "button_hold_time": 0.5,
+            "button_press_type": 1,
+            "hotkey": "F",
+            "state_type_idx": 2,
+            "use_modifier2": false
+        },
+        "3": {
+            "button_hold_time": 0.5,
+            "button_press_type": 1,
+            "hotkey": "L Mouse",
+            "state_type_idx": 2,
+            "use_modifier2": false
+        },
+        "4": {
+            "button_hold_time": 0.5,
+            "button_press_type": 1,
+            "hotkey": "Q",
+            "state_type_idx": 2,
+            "use_modifier2": false
+        },
+        "5": {
+            "button_hold_time": 0.5,
+            "button_press_type": 1,
+            "hotkey": "B",
+            "state_type_idx": 2,
+            "use_modifier2": false
+        },
+        "6": {
+            "button_hold_time": 0.5,
+            "button_press_type": 1,
+            "hotkey": "E",
+            "state_type_idx": 2,
+            "use_modifier2": false
+        },
+        "7": {
+            "button_hold_time": 0.5,
+            "button_press_type": 1,
+            "hotkey": "H",
+            "state_type_idx": 2,
+            "use_modifier2": false
+        },
+        "8": {
+            "button_hold_time": 0.5,
+            "button_press_type": 1,
+            "hotkey": "Y",
+            "state_type_idx": 2,
+            "use_modifier2": false
+        },
+        "9": {
+            "button_hold_time": 0.5,
+            "button_press_type": 1,
+            "hotkey": "C",
+            "state_type_idx": 2,
+            "use_modifier2": false
+        }
+    },
+    "last_sel_spells": {
+        "1": "Scholar\\ScholarBliz2a",
+        "10": "Scholar\\RedSpikeOrbs",
+        "13": "Scholar\\GatheringGrove",
+        "2": "Scholar\\IceRange",
+        "3": "Scholar\\ScholarFire",
+        "4": "Scholar\\FireMeleeRangeFastCast",
+        "5": "Scholar\\LiftNSpike",
+        "6": "Air Dash",
+        "7": "Scholar\\MagicLight",
+        "8": "Echo Anchors",
+        "9": "Scholar\\ScholarCure"
+    }
+}

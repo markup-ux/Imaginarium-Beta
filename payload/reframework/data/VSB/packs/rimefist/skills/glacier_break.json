@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "uuid": "e71c829c-893b-4419-9249-c99fde9b0adc",
+  "id": "glacier_break",
+  "kind": "custom",
+  "presentation": {
+    "name": {
+      "en": "Glacier Break"
+    },
+    "desc": {
+      "en": "Deliver a committed heavy blow and bring up a short ice spike directly in front of you."
+    },
+    "icon": 80,
+    "sort_hint": 40
+  },
+  "availability": {
+    "mode": "vocations",
+    "vocations": [
+      "Job04"
+    ],
+    "unlock_by": "custom"
+  },
+  "levels": {
+    "1": {
+      "unlock_rank": 1,
+      "dcp_cost": 0
+    }
+  },
+  "conditions": {
+    "grounded": true,
+    "not_carrying": true,
+    "not_restricted": true,
+    "min_stamina": 95
+  },
+  "costs": {
+    "stamina": {
+      "amount": 95
+    },
+    "cooldown_s": 7.0,
+    "game_stamina": 0
+  },
+  "end": {
+    "at_frame": 76
+  },
+  "timeline": [
+    {
+      "type": "hit",
+      "id": "heavy_impact",
+      "frame": 0,
+      "until": 58,
+      "attack_rate": 1.75,
+      "element": "Ice",
+      "apply_status": {
+        "status": "Freeze",
+        "mode": "buildup",
+        "buildup": 25
+      }
+    },
+    {
+      "type": "action",
+      "id": "breaker",
+      "frame": 0,
+      "action": "BareHandHeavyShort",
+      "speed": 0.9
+    },
+    {
+      "type": "shell",
+      "id": "glacier",
+      "frame": 24,
+      "shell": "AppSystem/Shell/UserData/HumanShellParamData_JobMagic.user",
+      "shell_id": 12,
+      "cast": {
+        "mode": "owner",
+        "offset": [
+          0,
+          0,
+          1.25
+        ]
+      },
+      "ground": "ground",
+      "scale": 0.65,
+      "lifetime": 1.0,
+      "element": "Ice",
+      "attack_rate": 0.85
+    }
+  ]
+}
