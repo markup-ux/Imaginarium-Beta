@@ -25,6 +25,8 @@ if ($LASTEXITCODE -ne 0) { throw "Homecoming asset extraction failed." }
 if ($LASTEXITCODE -ne 0) { throw "Homecoming mesh staging failed." }
 & $Python -B "$renderer/stage_ice_audio.py" $originals "$data/audio" --ffmpeg $FFmpeg
 if ($LASTEXITCODE -ne 0) { throw "Homecoming audio staging failed." }
+& $Python -B "$PSScriptRoot/build_coh_power_catalog.py" "$stage/reframework/data/coh-powers" --homecoming-live "$HomecomingAssets/live"
+if ($LASTEXITCODE -ne 0) { throw "Homecoming power catalog export failed." }
 
 cmake -S $renderer -B $build -G "Visual Studio 17 2022" -A x64 "-DCOH_RESHADE_SDK=$ReShadeInclude"
 if ($LASTEXITCODE -ne 0) { throw "Renderer configuration failed." }
@@ -40,8 +42,9 @@ New-Item -ItemType Directory -Path $autorun, $shaders -Force | Out-Null
 Copy-Item -LiteralPath "$renderer/CoHDirectDepth.fx" -Destination $shaders
 $scripts = @(
     "coh_direct_fx.lua", "coh_direct_ice_root.lua", "coh_direct_particles.lua",
-    "coh_direct_resources.lua", "coh_ice_blast.lua", "ddon_coh_direct_mesh_test.lua",
-    "ddon_reborn_coh_ice_control.lua"
+    "coh_direct_resources.lua", "coh_ice_blast.lua", "coh_power_actions.lua",
+    "ddon_coh_direct_mesh_test.lua", "ddon_reborn_coh_ice_control.lua",
+    "ddon_reborn_coh_power_catalog.lua"
 )
 foreach ($script in $scripts) { Copy-Item -LiteralPath "$payload/$script" -Destination $autorun }
 Write-Output "Staged the DD2 overlay in $stage"

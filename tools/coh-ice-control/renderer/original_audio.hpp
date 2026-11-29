@@ -5,6 +5,11 @@
 #include <memory>
 
 namespace cohfx {
+inline constexpr std::size_t import_first = 128;
+inline constexpr std::size_t import_end = 192;
+
+inline bool imported(std::size_t id) { return id >= import_first && id < import_end; }
+
 class Audio {
 public:
     Audio();

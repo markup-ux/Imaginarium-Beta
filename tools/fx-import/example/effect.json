@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "assets": {
+    "spark": {"kind": "visual", "texture": "glow.png", "blend": "additive"},
+    "shard": {"kind": "visual", "texture": "glow.png", "mesh": "triangle.obj"},
+    "chime": {"kind": "sound", "file": "chime.wav"}
+  },
+  "effects": [
+    {
+      "name": "Rising spark",
+      "cues": [
+        {
+          "asset": "spark",
+          "duration": 1.3,
+          "end_offset": [0, 1.3, 0],
+          "scale": 0.25,
+          "end_scale": 0.75,
+          "tint": [0.3, 0.85, 1, 1],
+          "end_tint": [0.3, 0.85, 1, 0]
+        },
+        {"asset": "shard", "at": 0.15, "duration": 0.6, "offset": [0.4, 0, 0], "scale": 0.4},
+        {"asset": "chime", "at": 0.15, "duration": 0.4, "gain": 0.4}
+      ]
+    }
+  ]
+}

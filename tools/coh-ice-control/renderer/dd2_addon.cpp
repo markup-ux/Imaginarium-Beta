@@ -113,12 +113,13 @@ struct Model {
     cohfx::Texture texture;
     cohfx::Geometry mesh;
     std::vector<DepthDescriptors> depth_descriptors;
+    cohfx::Blend blend = cohfx::Blend::alpha;
     bool logged = false;
 };
 struct Scene {
     DXGI_FORMAT format{};
     std::unique_ptr<cohfx::Renderer> renderer;
-    std::array<std::unique_ptr<Model>, std::size(models)> loaded;
+    std::array<std::unique_ptr<Model>, cohfx::import_end> loaded;
 };
 api::effect_runtime* active_runtime = nullptr;
 std::vector<std::unique_ptr<Scene>> scenes;
@@ -143,10 +144,10 @@ std::vector<std::byte> read(const fs::path& path, std::streamsize limit) {
     if (!file) throw std::runtime_error("CoH renderer input changed");
     return data;
 }
-bool read_packets(std::vector<Packet>& packets) {
-    constexpr std::array<const wchar_t*, 2> slots{L"frame-a.bin", L"frame-b.bin"};
+void read_packets(std::vector<Packet>& packets, const std::array<const wchar_t*, 2>& slots, bool imports) {
     const auto now = fs::file_time_type::clock::now();
     auto newest = fs::file_time_type::min();
+    std::vector<Packet> latest;
     for (const auto slot : slots) {
         const auto path = assets / slot;
         std::error_code error;
@@ -154,7 +155,8 @@ bool read_packets(std::vector<Packet>& packets) {
         if (error || time <= newest || now - time > std::chrono::milliseconds(220)) continue;
         std::ifstream file(path, std::ios::binary | std::ios::ate);
         const auto size = file.tellg();
-        if (!file || size <= 0 || size > static_cast<std::streamoff>(max_draws * sizeof(Packet))
+        if (!file || size < 0 || (!imports && size == 0) ||
+            size > static_cast<std::streamoff>(max_draws * sizeof(Packet))
             || size % sizeof(Packet)) continue;
         std::vector<Packet> candidate(static_cast<std::size_t>(size) / sizeof(Packet));
         file.seekg(0);
@@ -163,8 +165,9 @@ bool read_packets(std::vector<Packet>& packets) {
         for (const auto& draw : candidate) {
             const auto index = model_id(draw);
             const bool sound = draw.reversed == 3 && cohfx::Audio::valid_id(index);
-            const bool geometry = draw.reversed <= 2 && index < std::size(models);
-            valid &= (draw.protocol & 0x00FFFFFF) == packet_signature && (sound || geometry);
+            const bool geometry = draw.reversed <= 2 && (index < std::size(models) || cohfx::imported(index));
+            valid &= (draw.protocol & 0x00FFFFFF) == packet_signature &&
+                     imports == cohfx::imported(index) && (sound || geometry);
             if (sound) {
                 const auto& t = draw.transform;
                 valid &= t[0] >= 1 && t[0] <= 16000000 && t[1] >= 0 && t[1] <= 1 &&
@@ -175,9 +178,9 @@ bool read_packets(std::vector<Packet>& packets) {
         }
         if (!valid) continue;
         newest = time;
-        packets = std::move(candidate);
+        latest = std::move(candidate);
     }
-    return newest != fs::file_time_type::min();
+    packets.insert(packets.end(), latest.begin(), latest.end());
 }
 
 Scene& get_scene(DXGI_FORMAT format, ID3D12Device& device) {
@@ -193,8 +196,20 @@ Model& get_model(Scene& scene, std::size_t index, ID3D12GraphicsCommandList& lis
     auto& entry = scene.loaded[index];
     if (entry) return *entry;
     auto model = std::make_unique<Model>();
-    if (models[index].mesh) {
-        const auto wire = read(assets / models[index].mesh, 4 * 1024 * 1024);
+    fs::path mesh, texture;
+    if (cohfx::imported(index)) {
+        const auto stem = assets / L"imports" / std::to_wstring(index);
+        const auto flags = std::to_integer<unsigned>(read(stem.wstring() + L".flags", 1).front());
+        if (flags & 1) mesh = stem.wstring() + L".vertices";
+        texture = stem.wstring() + L".texture";
+        if (flags & 2) model->blend = cohfx::Blend::additive;
+    } else {
+        if (models[index].mesh) mesh = assets / models[index].mesh;
+        texture = assets / models[index].texture;
+        model->blend = models[index].blend;
+    }
+    if (!mesh.empty()) {
+        const auto wire = read(mesh, 4 * 1024 * 1024);
         if (wire.size() % sizeof(cohfx::Vertex)) throw std::runtime_error("Invalid CoH mesh vertex stream");
         std::vector<cohfx::Vertex> vertices(wire.size() / sizeof(cohfx::Vertex));
         std::memcpy(vertices.data(), wire.data(), wire.size());
@@ -202,8 +217,7 @@ Model& get_model(Scene& scene, std::size_t index, ID3D12GraphicsCommandList& lis
     } else {
         model->mesh = scene.renderer->load_geometry(billboard);
     }
-    const auto texture = read(assets / models[index].texture, 4 * 1024 * 1024);
-    model->texture = scene.renderer->load_texture(list, texture);
+    model->texture = scene.renderer->load_texture(list, read(texture, 4 * 1024 * 1024));
     entry = std::move(model);
     return *entry;
 }
@@ -219,13 +233,16 @@ void draw_frame(api::effect_runtime* runtime, api::command_list* cmd, api::resou
             log(reshade::log::level::info, "CoH Direct FX is receiving D3D12 frame callbacks.");
         }
         std::vector<Packet> packets;
-        read_packets(packets);
+        read_packets(packets, {L"frame-a.bin", L"frame-b.bin"}, false);
+        read_packets(packets, {L"import-a.bin", L"import-b.bin"}, true);
         audio.begin_frame();
         for (const auto& packet : packets) {
             if (packet.reversed != 3 || logged_audio_error) continue;
             const auto& t = packet.transform;
             try {
-                audio.play(assets, model_id(packet), static_cast<uint32_t>(t[0]), t[1], t[2] == 1);
+                const auto id = model_id(packet);
+                const auto key = static_cast<uint32_t>(t[0]) | (cohfx::imported(id) ? 0x1000000u : 0u);
+                audio.play(assets, id, key, t[1], t[2] == 1);
             } catch (const std::exception& exception) {
                 logged_audio_error = true;
                 log(reshade::log::level::error, exception.what());
@@ -286,15 +303,15 @@ void draw_frame(api::effect_runtime* runtime, api::command_list* cmd, api::resou
                     frame.renderer->sample_depth(model.texture, source)});
                 heap = model.depth_descriptors.back().heap.Get();
             }
-            const auto blend = models[model_id(packet)].blend;
             frame.renderer->draw(*list, model.mesh, model.texture, packet.transform, packet.tint,
-                                 blend, heap, &source);
+                                 model.blend, heap, &source);
             if (!model.logged) {
                 model.logged = true;
                 char message[180]{};
                 const auto desc = depth_resource->GetDesc();
                 std::snprintf(message, sizeof(message), "%s submitted at %ux%u, depth %llux%u, mode %u (%zu draw requests).",
-                    models[model_id(packet)].label, source.width, source.height, static_cast<unsigned long long>(desc.Width),
+                    cohfx::imported(model_id(packet)) ? "Imported FX" : models[model_id(packet)].label,
+                    source.width, source.height, static_cast<unsigned long long>(desc.Width),
                     desc.Height, packet.reversed, packets.size());
                 log(reshade::log::level::info, message);
             }
@@ -320,7 +337,7 @@ void reset(api::effect_runtime* runtime) {
 
 extern "C" __declspec(dllexport) const char* NAME = "DDON Reborn CoH Direct FX";
 extern "C" __declspec(dllexport) const char* DESCRIPTION =
-    "Draws original Homecoming effect assets using DD2 scene depth.";
+    "Draws locally imported effect assets using DD2 scene depth.";
 
 BOOL APIENTRY DllMain(HMODULE module, DWORD reason, LPVOID reserved) {
     if (reason == DLL_PROCESS_ATTACH) {

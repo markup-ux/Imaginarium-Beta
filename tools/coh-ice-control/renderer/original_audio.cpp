@@ -62,7 +62,7 @@ Clip load_clip(const std::filesystem::path& path) {
 }
 }
 
-bool Audio::valid_id(std::size_t id) { return id < names.size(); }
+bool Audio::valid_id(std::size_t id) { return id < names.size() || imported(id); }
 
 struct Audio::Impl {
     struct Voice {
@@ -74,7 +74,7 @@ struct Audio::Impl {
 
     Microsoft::WRL::ComPtr<IXAudio2> engine;
     IXAudio2MasteringVoice* output{};
-    std::array<Clip, names.size()> clips;
+    std::unordered_map<std::size_t, Clip> clips;
     std::unordered_map<uint32_t, Voice> voices;
     uint64_t frame{};
 
@@ -114,7 +114,9 @@ void Audio::play(const std::filesystem::path& root, std::size_t id, uint32_t key
     if (state.voices.size() >= 32) return;
     auto& clip = state.clips[id];
     if (clip.data.empty()) {
-        clip = load_clip(root / L"audio" / (std::wstring(names[id]) + L".wav"));
+        const auto path = imported(id) ? root / L"imports" / (std::to_wstring(id) + L".wav")
+                                       : root / L"audio" / (std::wstring(names[id]) + L".wav");
+        clip = load_clip(path);
     }
     auto& voice = state.voices.try_emplace(key).first->second;
     voice.last_frame = state.frame;
