@@ -1,0 +1,2062 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imaginarium Motion Library</title>
+<style>
+  :root { color-scheme: dark; font: 14px system-ui, sans-serif; color:var(--text); background:var(--midnight); }
+  * { box-sizing:border-box; }
+  body { margin:0; }
+  header { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:16px 22px; border-bottom:1px solid #34415a; }
+  h1 { font-size:22px; letter-spacing:-.04em; margin:0; }
+  h2 { font-size:14px; margin:0; }
+  main { display:grid; grid-template-columns:minmax(260px,365px) 1fr; min-height:calc(100vh - 60px); }
+  aside { padding:16px; background:var(--surface); border-right:1px solid #34415a; }
+  input,button,select { font:inherit; color:inherit; border:1px solid var(--border); background:var(--slate); border-radius:6px; padding:7px 9px; }
+  button:not(:disabled) { cursor:pointer; } button:disabled { opacity:.5; }
+  button.primary { color:var(--midnight); background:var(--primary); border-color:var(--primary); font-weight:700; }
+  input:focus-visible, button:focus-visible, select:focus-visible { outline:2px solid var(--primary); outline-offset:2px; }
+  [hidden] { display:none !important; }
+  .library-tabs { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px; }
+  .library-tabs button[aria-pressed=true] { border-color:var(--primary); }
+  #effects-library select, #coh-library select, #bless-library select { max-width:100%; }
+  #bless-animation { display:block; width:100%; }
+  #bless-source { overflow-wrap:anywhere; }
+  #coh-animation { display:block; width:100%; margin-top:5px; padding:3px; }
+  #coh-animation option { padding:4px 6px; }
+  #coh-animation-name { margin:6px 0; overflow-wrap:anywhere; }
+  #effect-choice { width:100%; margin-bottom:8px; }
+  #effect-status { min-height:1.4em; color:#adb9cd; overflow-wrap:anywhere; }
+  .filters { display:grid; grid-template-columns:1fr 1.4fr; gap:8px; margin-top:10px; }
+  #vocation-controls { grid-column:1/-1; display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  #vocation-controls select { min-width:0; width:100%; }
+  #search { grid-column:1/-1; width:100%; }
+  #catalog-view-field { display:grid; gap:4px; margin-top:8px; }
+  #dd2-clip-filters { grid-column:1/-1; display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  #dd2-clip-filters select { min-width:0; width:100%; }
+  #results { display:flex; flex-direction:column; gap:4px; margin:10px 0; max-height:43vh; min-height:80px; overflow:auto; }
+  #ffxi-results { display:grid; gap:4px; margin:10px 0; max-height:36vh; overflow:auto; }
+  #ffxi-library input, #ffxi-library select { width:100%; }
+  #ffxi-library label { display:grid; gap:5px; margin:8px 0; }
+  #ffxi-gear-item { padding:3px; }
+  #ffxi-library .ffxi-converted-field { display:flex; align-items:center; gap:7px; }
+  #ffxi-converted, #ffxi-idle, #ffxi-materials { width:auto; }
+  #ffxi-gear-item option { padding:4px 6px; }
+  #ffxi-gear-status, #ffxi-gear-export-status { margin:6px 0; }
+  #ffxi-gear-export { width:100%; text-align:left; }
+  .row { width:100%; text-align:left; overflow-wrap:anywhere; padding:7px 8px; }
+  .row[aria-pressed=true] { border-color:var(--primary); }
+  #ffxi-results .row[aria-pressed=true] { background:var(--selected); box-shadow:inset 3px 0 var(--primary); }
+  .asset-id { display:block; color:#adb9cd; font-size:.78rem; margin-top:3px; }
+  .list-nav { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+  .muted, #status { color:#adb9cd; }
+  #selection { padding-top:14px; margin-top:14px; border-top:1px solid #34415a; }
+  #selection select:not([hidden]) { display:block; width:100%; margin:8px 0; }
+  #actions, .sequence-actions { display:flex; flex-wrap:wrap; gap:6px; }
+  #sequence-list { padding-left:26px; max-height:18rem; overflow-y:auto; }
+  #sequence-list li { margin:5px 0; }
+  #sequence-list button { margin-left:5px; padding:2px 6px; }
+  #status { min-height:1.4em; margin-top:8px; }
+  details { padding-top:12px; margin-top:12px; border-top:1px solid #34415a; }
+  summary { cursor:pointer; }
+  .settings { display:grid; grid-template-columns:1fr 1fr; gap:6px; margin:10px 0; }
+  .settings label { display:flex; flex-direction:column; gap:5px; min-width:0; }
+  .settings label[hidden] { display:none; }
+  #outfit, #scene-items { display:flex; flex-wrap:wrap; gap:5px; margin:8px 0; }
+  #gear-search, #gear-results, #gear-member { width:100%; margin-bottom:8px; }
+  #gear-slot-field { grid-column:1/-1; }
+  #gear-palette-field:not([hidden]) { display:grid; gap:5px; margin:8px 0; }
+  #gear-palette { width:100%; }
+  .token { padding:4px 6px; overflow-wrap:anywhere; }
+  .viewer { min-width:0; }
+  .gear-feedback:not([hidden]) { display:flex; align-items:center; gap:8px; }
+  #gear-feedback { margin:8px 0; color:var(--target); overflow-wrap:anywhere; }
+  #gear-feedback[data-state="error"] { color:#ffc1a8; }
+  .gear-spinner { width:14px; height:14px; flex:0 0 14px; border:2px solid #52627b;
+    border-top-color:#92dcff; border-radius:50%; animation:gear-spin .8s linear infinite; }
+  @keyframes gear-spin { to { transform:rotate(360deg); } }
+  @media (prefers-reduced-motion:reduce) { .gear-spinner { animation:none; } }
+  #viewer-gear-progress { position:sticky; top:12px; height:0; z-index:1; justify-content:flex-end;
+    align-items:flex-start; pointer-events:none; margin:0 16px; }
+  #viewer-gear-progress > span { display:flex; align-items:center; gap:9px; padding:9px 12px;
+    border:1px solid #52627b; border-radius:6px; background:var(--slate); color:var(--text); }
+  #viewer-empty { padding:28px clamp(14px, 3vw, 42px); }
+  iframe:not([hidden]) { width:100%; height:max(620px,calc(100vh - 67px)); border:0; display:block; background:var(--midnight); }
+  @media (max-width:740px) {
+    main { grid-template-columns:1fr; }
+    aside { border-right:0; border-bottom:1px solid #34415a; }
+    #results { max-height:225px; }
+  }
+
+  :root {
+    --midnight:#10141f; --slate:#1e293b; --surface:#211e35; --border:#50516a;
+    --primary:#a78bfa; --source:#60a5fa; --target:#2dd4bf; --key:#fbbf24;
+    --effects:#f472b6; --success:#34d399; --text:#edf1fa;
+    --selected:color-mix(in srgb,var(--primary) 20%,var(--surface));
+  }
+  button:not(:disabled) { transition:border-color .16s, background .16s; }
+  button:not(:disabled):hover { border-color:var(--primary); }
+  @media (prefers-reduced-motion:reduce) { button { transition:none !important; } }
+
+  header { background:linear-gradient(105deg,var(--surface),var(--midnight)); }
+  aside { box-shadow:3px 0 18px #0003; }
+  #animations-tab { color:var(--source); } #effects-tab { color:var(--effects); }
+  #ffxi-tab { color:var(--key); } #coh-tab { color:var(--target); }
+  .library-tabs button[aria-pressed=true] { background:var(--selected); box-shadow:inset 0 -2px var(--primary); }
+  #effect-status { color:var(--effects); }
+  #gear-feedback[data-state="success"] { color:var(--success); }
+</style>
+<header><h1>Imaginarium Motion Library <small>Beta</small></h1></header>
+<main>
+  <aside>
+    <nav class="library-tabs" aria-label="Preview library">
+      <button id="animations-tab" aria-controls="animations-library" aria-pressed="true" type="button">Animations</button>
+      <button id="effects-tab" aria-controls="effects-library" aria-pressed="false" type="button">Effects</button>
+      <button id="ffxi-tab" aria-controls="ffxi-library" aria-pressed="false" type="button">FFXI</button>
+      <button id="coh-tab" aria-controls="coh-library" aria-pressed="false" type="button" hidden>City of Heroes</button>
+      <button id="bless-tab" aria-controls="bless-library" aria-pressed="false" type="button">Bless Online</button>
+    </nav>
+    <div id="animations-library">
+    <h2>Installed asset catalog</h2>
+    <label id="catalog-view-field">Browse <select id="catalog-view">
+      <option value="assets">Assets and motion files</option>
+      <option value="dd2-clips">All DD2 animation clips</option>
+    </select></label>
+    <div class="filters">
+      <select id="game" aria-label="Game"><option value="">Both games</option><option>DDON</option><option>DD2</option></select>
+      <select id="kind" aria-label="Asset category">
+        <option value="animation">Animations</option><option value="appearance">Character parts</option>
+        <option value="armor">Armor</option><option value="weapon">Weapons</option>
+        <option value="model">DDON models</option><option value="target">DD2 targets</option><option value="">All assets</option>
+      </select>
+      <div id="vocation-controls">
+        <select id="vocation" aria-label="Vocation"><option value="">All vocations</option></select>
+        <select id="catalog-sort" aria-label="Sort animations">
+          <option value="">Catalog order</option><option value="vocation">Vocation A–Z</option>
+        </select>
+      </div>
+      <div id="dd2-clip-filters" hidden>
+        <select id="dd2-bank" aria-label="DD2 character bank"><option value="">All character banks</option></select>
+        <select id="dd2-vocation" aria-label="DD2 vocation"><option value="">All vocations</option></select>
+        <select id="dd2-availability" aria-label="DD2 clip availability">
+          <option value="">All entries</option><option value="playable">Previewable clips</option>
+          <option value="unavailable">References and unsupported</option>
+        </select>
+        <select id="dd2-sort" aria-label="Sort DD2 clips">
+          <option value="name">Name A–Z</option><option value="name-desc">Name Z–A</option>
+          <option value="resource">Resource</option><option value="shortest">Shortest first</option>
+          <option value="longest">Longest first</option>
+        </select>
+      </div>
+      <input id="search" type="search" placeholder="Search names or asset IDs" aria-label="Search assets">
+    </div>
+    <div id="results"></div>
+    <div class="list-nav"><button id="previous">Previous</button><span id="count" class="muted" role="status"></span><button id="next">Next</button></div>
+    <section id="selection" hidden>
+      <h2 id="title"></h2>
+      <select id="member" aria-label="Archive member"></select>
+      <select id="clip" aria-label="Animation clip" hidden></select>
+      <div id="actions"></div>
+      <details id="sequence" hidden>
+        <summary>Clip sequence</summary>
+        <ol id="sequence-list"></ol>
+        <div class="sequence-actions">
+          <button id="sequence-add" type="button">Add selected clip</button>
+          <button id="sequence-load" type="button" disabled>Load sequence</button>
+          <button id="preview-single-clip" type="button" hidden>Preview selected clip</button>
+        </div>
+      </details>
+      <label id="motion-effect-field" hidden>Motion effect
+        <select id="motion-effect" aria-label="Motion effect"></select>
+      </label>
+      <div id="status" role="status"></div>
+    </section>
+    <details id="equipment">
+      <summary>Equipment</summary>
+      <div class="settings">
+        <label>Character <select id="gear-game"><option value="DDON">DDON source</option><option value="DD2">DD2 target</option></select></label>
+        <label>Type <select id="gear-kind"><option value="weapon">Weapons</option><option value="armor">Armor</option></select></label>
+        <label id="gear-slot-field"><span id="gear-slot-label">Weapon type</span>
+          <select id="gear-slot"><option value="">All weapon types</option></select>
+        </label>
+      </div>
+      <input id="gear-search" type="search" placeholder="Search equipment name or ID" aria-label="Search equipment">
+      <select id="gear-results" aria-label="Equipment results" size="5"></select>
+      <div class="list-nav"><button id="gear-previous">Previous</button><span id="gear-count" class="muted" role="status"></span><button id="gear-next">Next</button></div>
+      <select id="gear-member" aria-label="Equipment model" hidden></select>
+      <label id="gear-palette-field" hidden>DD2 color variant <select id="gear-palette"></select></label>
+      <div id="gear-feedback" class="gear-feedback" role="status" hidden>
+        <span id="gear-feedback-spinner" class="gear-spinner" aria-hidden="true"></span>
+        <span id="gear-feedback-text"></span>
+      </div>
+      <div class="settings">
+        <label id="gear-set-field" hidden>Armor set <select id="gear-set"></select></label>
+      </div>
+      <div class="sequence-actions">
+        <button id="clear-armor" type="button">Clear armor</button>
+        <button id="clear-weapon" type="button">Clear weapon</button>
+        <button id="restore-gear" type="button">Restore defaults</button>
+      </div>
+      <div id="outfit"></div>
+    </details>
+    <details open>
+      <summary>Character setup</summary>
+      <div class="settings">
+        <label>DDON character <select id="ddon-character"><option value="base">Default male</option><option value="female">Default female</option></select></label>
+        <label>DD2 character <select id="dd2-character"><option value="base">Base player</option></select></label>
+        <label>DD2 body <select id="body"><option value="male">Male</option><option value="female">Female</option></select></label>
+        <label>Height scale <input id="height" type="number" min=".65" max="1.45" step=".05" value="1"></label>
+      </div>
+      <label><input id="feet" type="checkbox" checked> Reconstruct DDON foot markers</label>
+      <label><input id="test-armor" type="checkbox" checked> Wear armor</label>
+    </details>
+    <details id="target-fx">
+      <summary>Target and FX</summary>
+      <div id="scene-items"></div>
+      <div class="settings">
+        <label>Target distance <input id="distance" type="number" min=".3" max="4" step=".1" value="1.3"></label>
+        <label>Attach on sample <input id="hit" type="number" min="0" step="1" value="12"></label>
+        <label>Source event marker <select id="source-event"><option value="">Manual sample</option></select></label>
+        <label id="effect-field" hidden>Archive FX mesh <select id="effect"><option value="">Off</option></select></label>
+        <label>Attachment height <input id="anchor" type="number" min="0" max="1" step=".05" value=".65"></label>
+        <label>Object scale <input id="object-scale" type="number" min=".05" max="2" step=".05" value=".3"></label>
+        <label>Target joint <select id="joint"><option value="">Height marker</option></select></label>
+      </div>
+      <small id="fx-status" class="muted">Select an animation to check for FX meshes.</small>
+    </details>
+    </div>
+    <section id="effects-library" hidden>
+      <h2>Effect library</h2>
+      <div class="settings">
+        <label>Game <select id="effect-game"><option value="">Both games</option><option>DDON</option><option>DD2</option></select></label>
+      </div>
+      <select id="effect-choice" aria-label="Effect" size="5"></select>
+      <small id="effect-source" class="muted"></small>
+      <div class="settings">
+        <label>Placement
+          <select id="effect-anchor"><option value="body">Character center</option><option value="hand">Right hand</option>
+            <option value="ground">Ground</option><option value="target">Selected target</option></select>
+        </label>
+        <label>Trigger
+          <select id="effect-trigger"><option value="action">Action start</option><option value="marker">Target and FX marker</option></select>
+        </label>
+      </div>
+      <p id="effect-motion" class="muted"></p>
+      <div class="sequence-actions">
+        <button id="play-effect" type="button">Play effect</button>
+        <button id="play-effect-motion" type="button" class="primary">Play with motion</button>
+      </div>
+      <p id="effect-status" role="status"></p>
+    </section>
+    <section id="ffxi-library" hidden>
+      <label>Race <select id="ffxi-race"><option value="HumeMale">Hume Male</option></select></label>
+      <details id="ffxi-equipment">
+        <summary>Equipment</summary>
+        <div class="settings">
+          <label>Model <select id="ffxi-gear-game"><option value="FFXI">FFXI source</option><option value="DD2">DD2 target</option></select></label>
+          <label>Slot <select id="ffxi-gear-slot"></select></label>
+        </div>
+        <input id="ffxi-gear-search" type="search" placeholder="Search equipment by name or DAT" aria-label="Search FFXI tab equipment">
+        <p id="ffxi-gear-status" class="muted" role="status"></p>
+        <label>Items <select id="ffxi-gear-item" size="6" disabled></select></label>
+        <label class="ffxi-converted-field"><input id="ffxi-idle" type="checkbox">Idle pose</label>
+        <label id="ffxi-converted-field" class="ffxi-converted-field"><input id="ffxi-converted" type="checkbox" checked>Preview converted gear on DD2</label>
+        <label id="ffxi-materials-field" class="ffxi-converted-field"><input id="ffxi-materials" type="checkbox" checked>Enhanced materials (4K export)</label>
+        <button id="ffxi-world-preview" type="button">World preview · Adaman Hauberk</button>
+        <button id="ffxi-gear-export" type="button" class="primary" disabled>Export DD2 replacement</button>
+        <p id="ffxi-gear-export-status" class="muted" role="status"></p>
+      </details>
+      <h2>FFXI player motions</h2>
+      <div class="settings">
+        <label>Job <select id="ffxi-job"><option value="">All jobs</option></select></label>
+        <label>Weapon <select id="ffxi-weapon"><option value="">All weapons</option></select></label>
+      </div>
+      <div class="settings">
+        <label>Motion type <select id="ffxi-type"><option value="">All motions</option><option value="casting">Casting</option></select></label>
+        <label>Sort by <select id="ffxi-order"><option value="category">Category</option><option value="job">Job</option><option value="weapon">Weapon</option><option value="name">Name</option></select></label>
+      </div>
+      <input id="ffxi-search" type="search" placeholder="Search motion, category or DAT" aria-label="Search FFXI motions">
+      <div id="ffxi-results"></div>
+      <div class="list-nav">
+        <button id="ffxi-prev" type="button">Previous</button>
+        <span id="ffxi-count" class="muted"></span>
+        <button id="ffxi-next" type="button">Next</button>
+      </div>
+      <label id="ffxi-clip-field" hidden>Track <select id="ffxi-clip"></select></label>
+      <p id="ffxi-status" class="muted" role="status"></p>
+      <div class="sequence-actions">
+        <button id="ffxi-proof" type="button">Fast Blade comparison</button>
+        <button id="ffxi-launch" type="button">Open full XI asset viewer</button>
+      </div>
+      <p class="muted">Characters and gear, monsters, spells and effects, zones, textures, and audio open in XI Model Viewer.</p>
+    </section>
+    <section id="coh-library" hidden>
+      <h2>Homecoming animations</h2>
+      <p><label>Preview <select id="coh-mode">
+        <option value="catalog">Animation library</option><option value="flight">DD2 flight comparison</option>
+      </select></label></p>
+      <div id="coh-catalog-controls">
+        <p><label>Body <select id="coh-catalog-body">
+          <option value="">All bodies and rigs</option><option value="male" selected>Male</option>
+          <option value="fem">Female</option><option value="huge">Huge</option><option value="other">Other rigs</option>
+        </select></label></p>
+        <p><label>Category <select id="coh-category">
+          <option value="">All animations</option><option value="emotes">Emotes</option>
+        </select></label></p>
+        <p><label>Archetype <select id="coh-archetype"></select></label></p>
+        <p><label>Search <input id="coh-search" type="search" placeholder="Search Homecoming animations"></label></p>
+        <p><label>Animation <select id="coh-animation" size="7"></select></label></p>
+        <p id="coh-animation-name" class="muted" hidden></p>
+        <p class="muted" id="coh-count" role="status"></p>
+      </div>
+      <div id="coh-flight-controls" hidden>
+      <p><label>Flight style <select id="coh-style"></select></label></p>
+      <p><label>Homecoming body <select id="coh-body"></select></label></p>
+      <p><label>Flight animation <select id="coh-clip"></select></label></p>
+      <p><label><input id="coh-wings" type="checkbox" checked> Show Angel Wings</label></p>
+      </div>
+    </section>
+    <section id="bless-library" hidden>
+      <h2>Bless Online animations</h2>
+      <p><label>Category <select id="bless-family">
+        <option value="">All animations</option><option>Player</option><option>NPC</option><option>Other</option>
+      </select></label></p>
+      <p><label>Class <select id="bless-class"><option value="">All classes</option></select></label></p>
+      <p><label>Race <select id="bless-race"><option value="">All races</option></select></label></p>
+      <p><label>Body <select id="bless-body"><option value="">All bodies</option></select></label></p>
+      <p><label>Motion type <select id="bless-kind"><option value="">All motion types</option></select></label></p>
+      <p><label>Sort by <select id="bless-order">
+        <option value="">Default</option><option value="skill">Skill name</option>
+        <option value="class">Class</option><option value="race">Race</option>
+        <option value="kind">Motion type</option><option value="name">Asset name</option>
+      </select></label></p>
+      <p><label>Search <input id="bless-search" type="search" placeholder="Clip, package, or animation set"></label></p>
+      <p><label>Animation <select id="bless-animation" size="7"></select></label></p>
+      <div class="sequence-actions">
+        <button id="bless-prev" type="button" disabled>Previous</button>
+        <button id="bless-next" type="button" disabled>Next</button>
+      </div>
+      <p class="muted" id="bless-count" role="status"></p>
+      <p class="muted" id="bless-source" role="status"></p>
+    </section>
+  </aside>
+  <section id="standard-viewer" class="viewer">
+    <div id="viewer-gear-progress" class="gear-feedback" aria-hidden="true" hidden>
+      <span><span class="gear-spinner"></span><span id="viewer-gear-progress-text"></span></span>
+    </div>
+    <p id="viewer-empty" class="muted" role="status">Select an animation to see its DD2 comparison.</p>
+    <iframe id="viewer" title="Motion preview" hidden></iframe>
+  </section>
+  <iframe id="ffxi-viewer" title="Imported motion preview" hidden></iframe>
+</main>
+<script>
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const selected = { asset: null, clips: [], sequence: [], activeSequence: [], playAll: false };
+  const setup = {wear: [], armorSet: {}, clearArmor: {}, clearWeapon: {}};
+  let armorSets = null;
+  const slots = {
+    rig: 'DDON rig', head: 'DD2 head', weapon_ddon: 'DDON weapon', weapon_dd2: 'DD2 weapon',
+    mob: 'Target', object: 'Attached object', mob_motion: 'Target motion'
+  };
+  let page = 0, total = 0, searchTimer, searchVersion = 0, selectionVersion = 0, previewVersion = 0, lastURL;
+  let gearPage = 0, gearVersion = 0, gearMemberVersion = 0, gearTimer, gearRows = [];
+  let pendingPreview, gearUpdate, gearPalettes = [];
+  const vfx = {items: null, open: false, layer: null};
+  function url(route, params) { return route + '?' + params.toString(); }
+  async function api(route, params) {
+    const response = await fetch(url(route, params));
+    const data = await response.json();
+    if (!response.ok) throw Error(data.error || response.statusText);
+    return data;
+  }
+  const describe = item => {
+    if (!item) return '';
+    if (item.label) return item.label;
+    const resource = item.name.split('/').pop();
+    if (item.shared) return 'Shared mesh · ' + item.aliases[0];
+    return item.type_label ? item.type_label + ' · ' + resource : resource;
+  };
+  function action(label, run, primary = false) {
+    const button = document.createElement('button');
+    button.textContent = label;
+    if (primary) button.className = 'primary';
+    button.addEventListener('click', run);
+    return button;
+  }
+  function message(value) { $(vfx.open ? 'effect-status' : 'status').textContent = value; }
+  function syncEffectControls() {
+    const item = vfx.items?.find(row => row.id === $('effect-choice').value);
+    const motion = selected.asset?.kind === 'animation' && Boolean($('clip').value) && !$('clip').hidden;
+    $('effect-source').textContent = item?.source || '';
+    $('effect-motion').textContent = motion
+      ? 'Motion: ' + describe(selected.asset) : 'Select an animation in the Animations tab to play it with an effect.';
+    $('play-effect').disabled = !item;
+    $('play-effect-motion').disabled = !item || !motion;
+    $('motion-effect-field').hidden = !motion;
+    const choice = $('motion-effect');
+    choice.value = vfx.layer?.id || (selected.spriteOff ? 'off' : 'auto');
+    if (choice.value === '') choice.value = 'auto';
+    $('effect-anchor').querySelector('[value="target"]').disabled = !setup.mob;
+    if (!setup.mob && $('effect-anchor').value === 'target') $('effect-anchor').value = 'body';
+    return item;
+  }
+  function showEffectChoices() {
+    const choice = $('effect-choice');
+    const previous = choice.value;
+    const game = $('effect-game').value;
+    options(choice, (vfx.items || []).filter(row => !game || row.game === game)
+      .map(row => ({name: row.game + ' · ' + row.name, key: row.id})));
+    if ([...choice.options].some(option => option.value === previous)) choice.value = previous;
+    else choice.selectedIndex = choice.options.length ? 0 : -1;
+    syncEffectControls();
+  }
+  async function openEffects(resume = null) {
+    closeFfxi();
+    vfx.open = true;
+    $('animations-tab').setAttribute('aria-pressed', 'false');
+    $('effects-tab').setAttribute('aria-pressed', 'true');
+    $('animations-library').hidden = true;
+    $('effects-library').hidden = false;
+    syncEffectControls();
+    try {
+      if (!vfx.items) vfx.items = await api('/api/effects', new URLSearchParams());
+      if (!vfx.open) return;
+      showEffectChoices();
+      setFields(['effect-choice'], resume?.fields);
+      loadPreview({solo: true, restore: resume?.preview});
+    } catch (error) {
+      if (vfx.open) message(error.message);
+    }
+  }
+  $('effects-tab').addEventListener('click', () => openEffects());
+  function closeFfxi() {
+    $('ffxi-tab').setAttribute('aria-pressed', 'false');
+    $('ffxi-library').hidden = true;
+    $('coh-tab').setAttribute('aria-pressed', 'false');
+    $('coh-library').hidden = true;
+    $('bless-tab').setAttribute('aria-pressed', 'false');
+    $('bless-library').hidden = true;
+    $('ffxi-viewer').hidden = true;
+    $('ffxi-viewer').removeAttribute('src');
+    $('standard-viewer').hidden = false;
+  }
+  let ffxiPage = 0, ffxiVersion = 0, ffxiSelection = 0, ffxiDat = '', ffxiFamily = '', ffxiSelected = '';
+  const ffxiEquipment = {FFXI: {}, DD2: {}};
+  const ffxiGearSlots = {
+    FFXI: {face:'Face', head:'Head', body:'Body', hands:'Hands', legs:'Legs', feet:'Feet', main:'Main hand', sub:'Offhand', range:'Ranged or instrument'},
+    DD2: {head:'Head', chest:'Chest', body:'Body clothing', arms:'Hands and arms', legwear:'Legwear', feet:'Feet', cloak:'Cloak', weapon:'Weapon'},
+  };
+  const ffxiRace = () => $('ffxi-race').value || 'HumeMale';
+  const ffxiOutfit = game => ffxiEquipment[game][ffxiRace()] ??= {};
+  const ffxiLastGearSlot = {FFXI: 'body', DD2: 'chest'};
+  let ffxiGearVersion = 0;
+  let ffxiExporting = false;
+  let ffxiMotionFrame = null;
+  function updateFfxiGearExport() {
+    const select = $('ffxi-gear-item');
+    const replacement = select.selectedOptions[0]?.dataset.replacement;
+    const button = $('ffxi-gear-export');
+    const source = $('ffxi-gear-game').value === 'FFXI';
+    button.hidden = !source;
+    button.disabled = select.disabled || !replacement || ffxiExporting;
+    button.textContent = replacement ? 'Export DD2 replacement for ' + replacement : 'Export DD2 replacement';
+    button.title = ffxiRace() === 'HumeMale' ? 'Select supported armor or a main-hand sword.' : 'DD2 export supports Hume Male.';
+  }
+  $('ffxi-gear-export').addEventListener('click', async () => {
+    const select = $('ffxi-gear-item');
+    const option = select.selectedOptions[0];
+    if (ffxiExporting || !option?.dataset.replacement) return;
+    const params = ffxiParams();
+    params.set('slot', $('ffxi-gear-slot').value);
+    params.set('dat', option.value);
+    const enhanced = $('ffxi-materials').checked;
+    if (enhanced) params.set('materials', '4k');
+    const status = $('ffxi-gear-export-status');
+    ffxiExporting = true;
+    updateFfxiGearExport();
+    status.textContent = 'Building ' + option.textContent + ' for DD2…';
+    try {
+      const response = await fetch('/export/ffxi-equipment?' + params, {method: 'POST'});
+      if (!response.ok) throw new Error((await response.json()).error);
+      const download = document.createElement('a');
+      const blobUrl = URL.createObjectURL(await response.blob());
+      download.href = blobUrl;
+      download.download = 'FFXI-' + option.value.replaceAll('/', '-') + (enhanced ? '-DD2-4K.zip' : '-DD2.zip');
+      download.click();
+      setTimeout(() => URL.revokeObjectURL(blobUrl), 5000);
+      status.textContent = 'Exported ' + option.textContent + ' for ' + option.dataset.replacement + '.';
+    } catch (error) {
+      status.textContent = error.message;
+    } finally {
+      ffxiExporting = false;
+      updateFfxiGearExport();
+    }
+  });
+  async function ffxiGearSearch() {
+    const version = ++ffxiGearVersion;
+    const game = $('ffxi-gear-game').value, slot = $('ffxi-gear-slot').value;
+    const select = $('ffxi-gear-item');
+    const status = $('ffxi-gear-status');
+    select.disabled = true;
+    status.textContent = 'Loading equipment…';
+    updateFfxiGearExport();
+    const params = ffxiParams();
+    params.set('game', game);
+    params.set('slot', slot);
+    params.set('q', $('ffxi-gear-search').value);
+    try {
+      const items = await api('/api/ffxi/gear', params);
+      if (version !== ffxiGearVersion) return;
+      const current = ffxiOutfit(game)[slot];
+      const options = items.map(item => {
+        const option = new Option(item.name, item.id);
+        if (item.replacement) option.dataset.replacement = item.replacement;
+        return option;
+      });
+      if (current && !items.some(item => item.id === current.id)) {
+        const option = new Option(current.name, current.id);
+        if (current.replacement) option.dataset.replacement = current.replacement;
+        options.push(option);
+      }
+      select.replaceChildren(new Option(game === 'DD2' ? 'Unequipped' : 'Default equipment', ''), ...options);
+      select.value = current?.id || '';
+      select.disabled = false;
+      updateFfxiGearExport();
+      status.textContent = items.length ? items.length.toLocaleString() + (items.length === 1 ? ' item' : ' items') : 'No matching equipment.';
+    } catch (error) {
+      if (version !== ffxiGearVersion) return;
+      select.replaceChildren();
+      updateFfxiGearExport();
+      status.textContent = 'Could not load equipment. ' + error.message;
+    }
+  }
+  function ffxiUpdateGearSlots() {
+    const game = $('ffxi-gear-game');
+    const hasTarget = ffxiRace() === 'HumeMale';
+    game.querySelector('[value="DD2"]').disabled = !hasTarget;
+    $('ffxi-converted-field').hidden = !hasTarget;
+    $('ffxi-materials-field').hidden = !hasTarget;
+    if (!hasTarget) game.value = 'FFXI';
+    const slots = $('ffxi-gear-slot');
+    slots.replaceChildren(...Object.entries(ffxiGearSlots[game.value]).map(([id, label]) => new Option(label, id)));
+    slots.value = ffxiLastGearSlot[game.value];
+    ffxiGearSearch();
+  }
+  $('ffxi-equipment').addEventListener('toggle', () => {
+    if ($('ffxi-equipment').open) ffxiUpdateGearSlots();
+  });
+  $('ffxi-gear-game').addEventListener('change', ffxiUpdateGearSlots);
+  $('ffxi-gear-slot').addEventListener('change', () => {
+    ffxiLastGearSlot[$('ffxi-gear-game').value] = $('ffxi-gear-slot').value;
+    ffxiGearSearch();
+  });
+  $('ffxi-gear-search').addEventListener('input', ffxiGearSearch);
+  $('ffxi-idle').addEventListener('change', () => {
+    if ($('ffxi-idle').checked) {
+      ffxiMotionFrame = $('ffxi-viewer').contentDocument?.querySelector('#timeline')?.value ?? null;
+      ffxiPreview();
+    } else if (ffxiDat) {
+      ffxiPreview(false, ffxiMotionFrame);
+    } else if (['FFXI', 'DD2'].some(game => Object.keys(ffxiOutfit(game)).length)) {
+      ffxiStartEquipmentMotion();
+    } else {
+      $('ffxi-proof').click();
+    }
+  });
+  for (const id of ['ffxi-converted', 'ffxi-materials']) {
+    $(id).addEventListener('change', () => { if (ffxiDat || $('ffxi-idle').checked) ffxiPreview(true); });
+  }
+  $('ffxi-gear-item').addEventListener('change', () => {
+    const select = $('ffxi-gear-item');
+    const outfit = ffxiOutfit($('ffxi-gear-game').value), slot = $('ffxi-gear-slot').value;
+    if (select.value) {
+      const option = select.selectedOptions[0];
+      outfit[slot] = {id: option.value, name: option.textContent, replacement: option.dataset.replacement};
+    } else delete outfit[slot];
+    updateFfxiGearExport();
+    if (ffxiDat || $('ffxi-idle').checked) ffxiPreview(true);
+    else ffxiStartEquipmentMotion();
+  });
+  async function ffxiStartEquipmentMotion() {
+    try {
+      const params = ffxiParams();
+      params.set('q', 'Fast Blade');
+      const data = await api('/api/ffxi/catalog', params);
+      if (data.items.length) await ffxiChoose(data.items[0]);
+      else $('ffxi-gear-status').textContent = 'Choose a motion to preview this equipment.';
+    } catch (error) {
+      $('ffxi-gear-status').textContent = error.message;
+    }
+  }
+  const ffxiParams = () => new URLSearchParams({race: $('ffxi-race').value || 'HumeMale'});
+  async function ffxiSearch() {
+    const version = ++ffxiVersion;
+    const params = ffxiParams();
+    params.set('q', $('ffxi-search').value);
+    params.set('page', ffxiPage);
+    for (const key of ['job', 'weapon', 'order', 'type']) params.set(key, $('ffxi-' + key).value);
+    try {
+      const data = await api('/api/ffxi/catalog', params);
+      if (version !== ffxiVersion) return;
+      const racePicker = $('ffxi-race');
+      if (racePicker.options.length !== data.races.length) {
+        const race = racePicker.value;
+        racePicker.replaceChildren(...data.races.map(item => new Option(item.name, item.id)));
+        if ([...racePicker.options].some(option => option.value === race)) racePicker.value = race;
+      }
+      for (const [key, label, items] of [['job', 'All jobs', data.jobs], ['weapon', 'All weapons', data.weapons]]) {
+        const picker = $('ffxi-' + key);
+        const selected = picker.value;
+        picker.replaceChildren(new Option(label, ''), ...items.map(item => new Option(item.name, item.id)));
+        if (selected && !items.some(item => item.id === selected)) {
+          picker.add(new Option(selected, selected));
+        }
+        picker.value = selected;
+      }
+      $('ffxi-count').textContent = data.total.toLocaleString() + ' entries';
+      $('ffxi-prev').disabled = ffxiPage === 0;
+      $('ffxi-next').disabled = (ffxiPage + 1) * 40 >= data.total;
+      $('ffxi-results').replaceChildren(...data.items.map(item => {
+        const button = action(item.name, () => ffxiChoose(item));
+        button.className = 'row';
+        button.dataset.motion = item.family || item.dat;
+        button.setAttribute('aria-pressed', button.dataset.motion === ffxiSelected);
+        const label = button.appendChild(document.createElement('small'));
+        label.className = 'asset-id';
+        const groups = new Set([item.group, ...item.weapons.map(key => data.weapons.find(item => item.id === key)?.name)]);
+        label.textContent = [...groups].filter(Boolean).concat(item.dat).join(' · ');
+        return button;
+      }));
+      if (!data.total) {
+        const empty = document.createElement('p');
+        empty.className = 'muted';
+        empty.textContent = 'No motions match the current filters.';
+        $('ffxi-results').append(empty);
+      }
+    } catch (error) {
+      if (version === ffxiVersion) $('ffxi-status').textContent = error.message;
+    }
+  }
+  $('ffxi-world-preview').addEventListener('click', () => {
+    const viewer = $('ffxi-viewer');
+    viewer.onload = async () => {
+      const doc = viewer.contentDocument;
+      const ready = viewer.contentWindow?.previewReady;
+      const models = ready && await ready;
+      if (doc !== viewer.contentDocument) return;
+      let message = 'World preview ready.';
+      if (!models?.length) {
+        try { message = JSON.parse(doc.body.textContent).error || 'Could not open the world preview.'; }
+        catch { message = 'Could not open the world preview.'; }
+      }
+      $('ffxi-status').textContent = message;
+    };
+    $('ffxi-status').textContent = 'Loading the replacement PAK and outdoor lighting…';
+    viewer.src = '/ffxi/world';
+  });
+  function ffxiPreview(keepFrame = false, restoreFrame = null) {
+    const params = ffxiParams();
+    params.set('dat', ffxiDat);
+    if (ffxiFamily) params.set('family', ffxiFamily);
+    params.set('clip', $('ffxi-clip').value);
+    params.set('converted', $('ffxi-converted').checked ? '1' : '0');
+    if ($('ffxi-materials').checked) params.set('materials', '4k');
+    if ($('ffxi-idle').checked) params.set('pose', 'idle');
+    for (const [game, key] of [['FFXI', 'xi_gear'], ['DD2', 'dd2_gear']])
+      for (const [slot, item] of Object.entries(ffxiOutfit(game))) params.append(key, slot + ':' + item.id);
+    const frame = restoreFrame ?? (keepFrame === true ? $('ffxi-viewer').contentDocument?.querySelector('#timeline')?.value : null);
+    $('ffxi-status').textContent = $('ffxi-idle').checked ? 'Loading the idle pose…' : keepFrame === true ? 'Loading equipment onto the models…' : 'Building the selected track preview…';
+    $('ffxi-viewer').onload = async () => {
+      const doc = $('ffxi-viewer').contentDocument;
+      const title = doc?.querySelector('h1')?.textContent;
+      const timeline = doc?.querySelector('#timeline');
+      if (timeline && frame != null) {
+        timeline.value = frame;
+        timeline.dispatchEvent(new Event('input'));
+      }
+      let detail = '';
+      if (!title) {
+        try { detail = JSON.parse(doc?.body?.textContent).error; } catch {}
+      }
+      if (title) await $('ffxi-viewer').contentWindow?.previewReady;
+      if (doc !== $('ffxi-viewer').contentDocument) return;
+      $('ffxi-status').textContent = title ? 'Preview ready.' : detail || 'Could not build this preview.';
+    };
+    $('ffxi-viewer').src = '/ffxi/clip?' + params;
+  }
+  async function ffxiChoose(item, resumeFields = null) {
+    ffxiSelected = item.family || item.dat;
+    for (const button of $('ffxi-results').querySelectorAll('button'))
+      button.setAttribute('aria-pressed', button.dataset.motion === ffxiSelected);
+    const version = ++ffxiSelection;
+    const params = ffxiParams();
+    params.set('dat', item.dat);
+    if (item.family) params.set('family', item.family);
+    $('ffxi-clip-field').hidden = true;
+    $('ffxi-status').textContent = 'Decoding ' + item.dat + '…';
+    try {
+      const tracks = await api('/api/ffxi/clips', params);
+      if (version !== ffxiSelection || $('ffxi-library').hidden) return;
+      if (!tracks.length) throw new Error('This DAT has no playable tracks.');
+      $('ffxi-idle').checked = false;
+      ffxiMotionFrame = null;
+      ffxiDat = item.dat;
+      ffxiFamily = item.family || '';
+      $('ffxi-clip').replaceChildren(...tracks.map(track => new Option(
+        track === 'full' ? ffxiFamily ? 'Complete cast' : 'Complete motion' : track, track)));
+      $('ffxi-clip-field').hidden = false;
+      setFields(['ffxi-clip', 'ffxi-idle'], resumeFields);
+      ffxiPreview();
+    } catch (error) {
+      if (version === ffxiSelection) $('ffxi-status').textContent = error.message;
+    }
+  }
+  $('ffxi-clip').addEventListener('change', ffxiPreview);
+  $('ffxi-search').addEventListener('input', () => { ffxiPage = 0; ffxiSearch(); });
+  for (const key of ['job', 'weapon', 'order', 'type']) $('ffxi-' + key).addEventListener('change', () => {
+    if (key === 'type') {
+      const casting = $('ffxi-type').value === 'casting';
+      if (casting) $('ffxi-weapon').value = '';
+      $('ffxi-weapon').disabled = casting;
+    }
+    ffxiPage = 0;
+    ffxiSearch();
+  });
+  $('ffxi-race').addEventListener('change', () => {
+    $('ffxi-proof').click();
+    $('ffxi-job').value = '';
+    $('ffxi-weapon').value = '';
+    ffxiPage = 0;
+    ffxiSearch();
+    if ($('ffxi-equipment').open) ffxiUpdateGearSlots();
+  });
+  $('ffxi-prev').addEventListener('click', () => { ffxiPage--; ffxiSearch(); });
+  $('ffxi-next').addEventListener('click', () => { ffxiPage++; ffxiSearch(); });
+  $('ffxi-proof').addEventListener('click', () => {
+    ffxiSelection++;
+    $('ffxi-idle').checked = false;
+    ffxiMotionFrame = null;
+    ffxiDat = '';
+    ffxiFamily = '';
+    ffxiSelected = '';
+    for (const button of $('ffxi-results').querySelectorAll('button')) button.setAttribute('aria-pressed', 'false');
+    $('ffxi-clip-field').hidden = true;
+    $('ffxi-viewer').onload = null;
+    $('ffxi-viewer').src = '/ffxi-preview';
+    $('ffxi-status').textContent = 'Fast Blade · Hume Male → DD2 Arisen';
+  });
+  $('ffxi-launch').addEventListener('click', async () => {
+    try {
+      const response = await fetch('/ffxi/launch', {method: 'POST'});
+      const result = await response.json();
+      if (!response.ok) throw new Error(result.error);
+      $('ffxi-status').textContent = result.started ? 'Opened XI Model Viewer.' : 'XI Model Viewer is already running.';
+    } catch (error) {
+      $('ffxi-status').textContent = error.message;
+    }
+  });
+  $('ffxi-tab').addEventListener('click', () => {
+    if (!$('ffxi-library').hidden) return;
+    closeFfxi();
+    cancelPreview();
+    vfx.open = false;
+    for (const tab of ['animations', 'effects']) {
+      $(tab + '-tab').setAttribute('aria-pressed', 'false');
+      $(tab + '-library').hidden = true;
+    }
+    $('standard-viewer').hidden = true;
+    $('ffxi-tab').setAttribute('aria-pressed', 'true');
+    $('ffxi-library').hidden = false;
+    $('ffxi-viewer').src = '/ffxi-preview';
+    $('ffxi-viewer').hidden = false;
+    const startup = new URLSearchParams(location.search);
+    if (startup.get('tab') === 'ffxi' || startup.get('equipment') === '1') $('ffxi-equipment').open = true;
+    ffxiSearch();
+  });
+  let cohClips = [];
+  let mysticFlightClips = [];
+  let cohBodies = [];
+  let cohCatalog = null;
+  const cohStartup = new URLSearchParams(location.search).get('tab');
+  const cohCatalogReady = api('/api/coh/catalog', new URLSearchParams()).then(data => {
+    if (!data.clips.length) return;
+    cohCatalog = data;
+    options($('coh-archetype'), [
+      {key: '', name: 'All archetypes'},
+      ...data.archetypes.map(name => ({key: name, name})),
+      {key: 'Shared powers', name: 'Shared powers'},
+      {key: 'unclassified', name: 'No archetype link'},
+    ]);
+    $('coh-archetype').options[0].disabled = false;
+    $('coh-archetype').value = '';
+    $('coh-tab').hidden = false;
+    if (cohStartup === 'coh') $('coh-tab').click();
+    else if (!$('coh-library').hidden && cohStartup !== 'mystic-flight') syncCohMode();
+  }).catch(error => {
+    $('coh-mode').querySelector('option[value="catalog"]').disabled = true;
+    console.debug(error.message);
+  });
+
+  function syncCohCatalog() {
+    const body = $('coh-catalog-body').value;
+    const emotesOnly = $('coh-category').value === 'emotes';
+    const archetypeSelect = $('coh-archetype');
+    archetypeSelect.disabled = emotesOnly;
+    const archetype = emotesOnly ? '' : archetypeSelect.value;
+    const terms = $('coh-search').value.trim().toLowerCase().split(/\s+/);
+    const rows = cohCatalog.clips.filter(row => {
+      const matchesClass = !archetype || (archetype === 'unclassified'
+        ? !row.archetypes.length : row.archetypes.includes(archetype));
+      const searchText = [row.name, row.key, ...row.archetypes, ...row.emotes].join(' ').toLowerCase();
+      return (!body || row.body === body) && matchesClass && (!emotesOnly || row.emotes.length) &&
+        terms.every(term => searchText.includes(term));
+    }).sort((a, b) => a.name.localeCompare(b.name) || a.key.localeCompare(b.key));
+    const select = $('coh-animation');
+    const previous = select.value;
+    options(select, [{key: '', name: rows.length ? 'Select an animation' : 'No matching animations'},
+      ...rows.map(row => {
+        const name = emotesOnly && !row.emotes.includes(row.name) ? row.name + ' · ' + row.emotes[0] : row.name;
+        return {key: row.key, name: body && body !== 'other' ? name : name + ' · ' + row.rig};
+      })]);
+    select.value = rows.some(row => row.key === previous) ? previous : '';
+    for (const option of select.options) option.title = option.text;
+    select.disabled = !rows.length;
+    $('coh-count').textContent = rows.length.toLocaleString() + (emotesOnly ? ' emote clips' : ' animations')
+      + ' · Homecoming ' + cohCatalog.build
+      + (cohCatalog.warning ? ' · ' + cohCatalog.warning : '');
+    loadCohAnimation();
+  }
+
+  function loadCohAnimation() {
+    const viewer = $('ffxi-viewer');
+    viewer.onload = null;
+    const select = $('coh-animation');
+    const clip = select.value;
+    const name = $('coh-animation-name');
+    name.textContent = clip ? select.selectedOptions[0].text : '';
+    name.hidden = !clip;
+    const target = clip ? url('/coh/animation', new URLSearchParams({clip})) : 'about:blank';
+    if (viewer.getAttribute('src') !== target) viewer.src = target;
+  }
+
+  function syncCohMode() {
+    const mode = $('coh-mode');
+    if (!cohCatalog) mode.value = 'flight';
+    if (!cohClips.length && cohCatalog) mode.value = 'catalog';
+    mode.closest('p').hidden = !cohCatalog || !cohClips.length;
+    const flight = mode.value === 'flight';
+    $('coh-flight-controls').hidden = !flight;
+    $('coh-catalog-controls').hidden = flight;
+    if (flight) loadCohFlight();
+    else syncCohCatalog();
+  }
+
+  $('coh-mode').addEventListener('change', syncCohMode);
+  $('coh-animation').addEventListener('change', loadCohAnimation);
+  $('coh-catalog-body').addEventListener('change', syncCohCatalog);
+  $('coh-category').addEventListener('change', syncCohCatalog);
+  $('coh-archetype').addEventListener('change', syncCohCatalog);
+  $('coh-search').addEventListener('input', syncCohCatalog);
+  const cohClipsReady = api('/api/coh/clips', new URLSearchParams()).then(({clips, mysticClips, bodies, styles}) => {
+    if (!clips.length || !bodies.length || !styles.length) return;
+    cohClips = clips;
+    mysticFlightClips = mysticClips;
+    cohBodies = bodies;
+    options($('coh-style'), styles);
+    syncCohClips();
+    $('coh-tab').hidden = false;
+    if (cohStartup === 'mystic-flight' && styles.some(row => row.key === 'mystic')) {
+      $('coh-mode').value = 'flight';
+      $('coh-style').value = 'mystic';
+      syncCohClips();
+      $('coh-tab').click();
+    } else if (!$('coh-library').hidden) {
+      syncCohMode();
+    }
+  }).catch(error => console.error(error));
+  function syncCohClips() {
+    const select = $('coh-clip');
+    const previous = select.value;
+    const mystic = $('coh-style').value === 'mystic';
+    const body = $('coh-body');
+    const previousBody = body.value;
+    const bodies = mystic ? cohBodies.filter(row => row.key === 'male') : cohBodies;
+    options(body, bodies);
+    if (bodies.some(row => row.key === previousBody)) body.value = previousBody;
+    const wings = $('coh-wings');
+    wings.checked = !mystic;
+    wings.closest('p').hidden = mystic;
+    const rows = mystic ? mysticFlightClips : cohClips;
+    options(select, rows);
+    select.value = rows.some(row => row.key === previous) ? previous : 'hover';
+  }
+  function loadCohFlight() {
+    $('ffxi-viewer').onload = null;
+    $('ffxi-viewer').src = url('/coh/clip', new URLSearchParams({
+      clip: $('coh-clip').value,
+      body: $('coh-body').value,
+      style: $('coh-style').value,
+      wings: $('coh-wings').checked ? '1' : '0',
+    }));
+  }
+  $('coh-clip').addEventListener('change', loadCohFlight);
+  $('coh-wings').addEventListener('change', loadCohFlight);
+  $('coh-body').addEventListener('change', loadCohFlight);
+  $('coh-style').addEventListener('change', () => {
+    syncCohClips();
+    loadCohFlight();
+  });
+  $('coh-tab').addEventListener('click', () => {
+    if (!$('coh-library').hidden) return;
+    cancelPreview();
+    closeFfxi();
+    vfx.open = false;
+    for (const tab of ['animations', 'effects']) {
+      $(tab + '-tab').setAttribute('aria-pressed', 'false');
+      $(tab + '-library').hidden = true;
+    }
+    $('coh-tab').setAttribute('aria-pressed', 'true');
+    $('coh-library').hidden = false;
+    $('standard-viewer').hidden = true;
+    $('ffxi-viewer').hidden = false;
+    $('coh-mode').value = cohCatalog && cohStartup !== 'mystic-flight' ? 'catalog' : 'flight';
+    syncCohMode();
+  });
+  let blessPage = 0, blessRequest = 0, blessTimer, blessRows = [], blessNeedsDefault = true;
+  async function syncBlessCatalog() {
+    const request = ++blessRequest;
+    const select = $('bless-animation');
+    const choice = select.value;
+    $('bless-count').textContent = 'Reading the local Bless Online catalog…';
+    $('bless-prev').disabled = $('bless-next').disabled = true;
+    try {
+      const data = await api('/api/bless/catalog', new URLSearchParams({
+        q: $('bless-search').value, family: $('bless-family').value, page: blessPage,
+        race: $('bless-race').value, body: $('bless-body').value, class: $('bless-class').value,
+        kind: $('bless-kind').value, order: $('bless-order').value
+      }));
+      if (request !== blessRequest || $('bless-library').hidden) return;
+      blessRows = data.rows;
+      for (const [field, values] of Object.entries(data.choices)) {
+        const fieldSelect = $('bless-' + field);
+        if (fieldSelect.options.length === 1) {
+          for (const value of values) fieldSelect.add(new Option(value, value));
+        }
+      }
+      select.replaceChildren(new Option('Select an animation', ''));
+      for (const row of blessRows) {
+        const context = [row.class, row.race, row.body].filter(Boolean).join(' · ');
+        const option = new Option(row.display + ' · ' + (context || row.set || row.package.split('/').pop()), row.id);
+        option.title = row.name + ' · ' + (row.set || row.package);
+        select.add(option);
+      }
+      select.value = blessRows.some(row => row.id === choice) ? choice : '';
+      if (blessNeedsDefault) {
+        const defaultClip = blessRows.find(row => row.default);
+        if (defaultClip) {
+          select.value = defaultClip.id;
+          loadBlessPreview();
+          blessNeedsDefault = false;
+        }
+      }
+      $('bless-prev').disabled = blessPage === 0;
+      $('bless-next').disabled = (blessPage + 1) * data.pageSize >= data.count;
+      const range = data.count ? (blessPage * data.pageSize + 1).toLocaleString() + '–'
+        + Math.min((blessPage + 1) * data.pageSize, data.count).toLocaleString() + ' of ' : '';
+      $('bless-count').textContent = range + data.count.toLocaleString() + ' animations · Steam build ' + data.build;
+    } catch (error) {
+      if (request === blessRequest) $('bless-count').textContent = error.message;
+    }
+  }
+  $('bless-search').addEventListener('input', () => {
+    clearTimeout(blessTimer);
+    blessPage = 0;
+    blessTimer = setTimeout(syncBlessCatalog, 180);
+  });
+  for (const field of ['family', 'class', 'race', 'body', 'kind', 'order']) {
+    $('bless-' + field).addEventListener('change', () => { blessPage = 0; syncBlessCatalog(); });
+  }
+  $('bless-prev').addEventListener('click', () => { blessPage--; syncBlessCatalog(); });
+  $('bless-next').addEventListener('click', () => { blessPage++; syncBlessCatalog(); });
+  function loadBlessPreview() {
+    const selected = blessRows.find(row => row.id === $('bless-animation').value);
+    const viewer = $('ffxi-viewer');
+    if (!selected) {
+      $('bless-source').textContent = '';
+      viewer.removeAttribute('src');
+      return;
+    }
+    $('bless-source').textContent = 'Loading ' + selected.display + '…';
+    const route = url('/bless/animation', new URLSearchParams({clip: selected.id}));
+    viewer.src = route;
+  }
+  $('bless-animation').addEventListener('change', loadBlessPreview);
+  $('ffxi-viewer').addEventListener('load', () => {
+    if ($('bless-library').hidden) return;
+    const selected = blessRows.find(row => row.id === $('bless-animation').value);
+    if (selected) $('bless-source').textContent = [selected.name, selected.set, selected.package].filter(Boolean).join(' · ');
+  });
+  $('bless-tab').addEventListener('click', () => {
+    if (!$('bless-library').hidden) return;
+    cancelPreview();
+    closeFfxi();
+    vfx.open = false;
+    for (const tab of ['animations', 'effects']) {
+      $(tab + '-tab').setAttribute('aria-pressed', 'false');
+      $(tab + '-library').hidden = true;
+    }
+    $('bless-tab').setAttribute('aria-pressed', 'true');
+    $('bless-library').hidden = false;
+    $('standard-viewer').hidden = true;
+    $('ffxi-viewer').hidden = false;
+    $('bless-source').textContent = '';
+    const selected = $('bless-animation').value;
+    blessNeedsDefault = !selected;
+    if (selected) loadBlessPreview();
+    syncBlessCatalog();
+  });
+  if (new URLSearchParams(location.search).get('tab') === 'bless' && !window.savedViewerOutfit?.session) $('bless-tab').click();
+  $('animations-tab').addEventListener('click', () => {
+    if (!vfx.open && $('ffxi-library').hidden && $('coh-library').hidden && $('bless-library').hidden) return;
+    closeFfxi();
+    vfx.open = false;
+    cancelPreview();
+    $('animations-tab').setAttribute('aria-pressed', 'true');
+    $('effects-tab').setAttribute('aria-pressed', 'false');
+    $('animations-library').hidden = false;
+    $('effects-library').hidden = true;
+    if (browsingDd2Clips()) search();
+    syncEffectControls();
+    if (selected.asset && (selected.asset.kind !== 'animation' || $('clip').value)) loadPreview();
+    else {
+      $('viewer').hidden = true;
+      $('viewer-empty').hidden = false;
+      $('viewer-empty').textContent = 'Select an animation to see its DD2 comparison.';
+    }
+  });
+  $('effect-game').addEventListener('change', () => {
+    showEffectChoices();
+    loadPreview({solo: true});
+  });
+  $('effect-choice').addEventListener('change', () => {
+    syncEffectControls();
+    loadPreview({solo: true});
+  });
+  $('play-effect').addEventListener('click', () => loadPreview({solo: true, autoplay: true}));
+  $('play-effect-motion').addEventListener('click', () => {
+    const effect = syncEffectControls();
+    if (!effect) return;
+    vfx.layer = {...effect, anchor: $('effect-anchor').value, trigger: $('effect-trigger').value};
+    loadPreview({autoplay: true});
+  });
+  $('motion-effect').addEventListener('change', () => {
+    const value = $('motion-effect').value;
+    const option = selected.spriteChoices.find(item => item.id === value);
+    vfx.layer = option ? {...option, anchor: option.anchor || 'body', trigger: 'action'} : null;
+    selected.spriteOff = value === 'off';
+    $('effect').value = value === 'auto' && !selected.defaultEffect && !$('effect-field').hidden ? '0' : '';
+    loadPreview({samePose: true});
+  });
+  function cancelPreview() {
+    ++previewVersion;
+    pendingPreview?.abort();
+    pendingPreview = null;
+  }
+  function options(node, rows) {
+    node.replaceChildren(...rows.map(row => {
+      const entry = new Option(row.name, row.key);
+      entry.disabled = row.key === '';
+      return entry;
+    }));
+  }
+  function showGearFeedback(text, state) {
+    $('gear-feedback-text').textContent = text;
+    $('gear-feedback').dataset.state = state;
+    $('gear-feedback').hidden = !text;
+    const loading = state === 'loading';
+    $('gear-feedback-spinner').hidden = !loading;
+    $('viewer-gear-progress').hidden = !loading;
+    $('viewer-gear-progress-text').textContent = loading ? text : '';
+  }
+  function beginGearUpdate(item) {
+    const update = {game: item.game, name: describe(item), target: item.game === 'DD2' ? 'DD2 target' : 'DDON source'};
+    gearUpdate = update;
+    showGearFeedback('Loading ' + update.name + ' on the ' + update.target + '…', 'loading');
+    return update;
+  }
+  function finishGearUpdate(update, error) {
+    if (!update || update !== gearUpdate) return;
+    gearUpdate = null;
+    if (error) showGearFeedback('Could not load ' + update.name + '. ' + error, 'error');
+    else showGearFeedback(update.name + ' loaded on the ' + update.target + '.', 'ready');
+  }
+  function refreshOutfit() {
+    updateTokens();
+    if (selected.asset?.kind === 'animation' && !$('clip').hidden) loadPreview({samePose: true});
+  }
+  function equip(item, member, name, update = beginGearUpdate(item)) {
+    update.building = true;
+    const piece = {...item, member, name: name || item.name};
+    if (item.kind === 'weapon') {
+      setup['weapon_' + item.game.toLowerCase()] = piece;
+      setup.clearWeapon[item.game] = false;
+    } else {
+      setup.wear = setup.wear.filter(worn => worn.id !== piece.id &&
+        !(item.slot && worn.game === item.game && worn.slot === item.slot));
+      setup.wear.push(piece);
+    }
+    previewGear(item.game);
+  }
+  function previewGear(game) {
+    const motion = selected.asset?.kind === 'animation';
+    const playerMotion = $('member').selectedOptions[0]?.textContent.toLowerCase().startsWith('obj/pl/pl000000/');
+    const comparison = selected.asset?.id === 0 || (playerMotion && !setup.rig);
+    if (!motion || (!comparison && (selected.asset.game !== 'DD2' || game !== 'DD2'))) {
+      setup.rig = null;
+      updateTokens();
+      select({id: 0, game: 'DDON', kind: 'animation', name: 'Fighter attack study'});
+    } else {
+      refreshOutfit();
+    }
+  }
+  function renderArmorSets() {
+    const game = $('gear-game').value;
+    const savedBody = $('dd2-character').value === 'saved';
+    const sets = (armorSets || []).filter(set => set.game === game && (!set.body || savedBody || set.body === $('body').value));
+    $('gear-set-field').hidden = sets.length === 0;
+    $('gear-set').replaceChildren(new Option('Choose an armor set', ''), ...sets.map(set =>
+      new Option(set.name + ' · ' + set.count + ' pieces', set.id)));
+    $('gear-set').value = sets.some(set => set.id === setup.armorSet[game]) ? setup.armorSet[game] : '';
+  }
+  function changeGear(game, armor, weapon, restore = false) {
+    ++gearMemberVersion;
+    gearUpdate = null;
+    showGearFeedback('', '');
+    if (armor) {
+      setup.wear = setup.wear.filter(piece => piece.game !== game || piece.kind !== 'armor');
+      delete setup.armorSet[game];
+      setup.clearArmor[game] = !restore;
+    }
+    if (weapon) {
+      setup['weapon_' + game.toLowerCase()] = null;
+      setup.clearWeapon[game] = !restore;
+    }
+    renderArmorSets();
+    previewGear(game);
+  }
+  $('clear-armor').addEventListener('click', () => changeGear($('gear-game').value, true, false));
+  $('clear-weapon').addEventListener('click', () => changeGear($('gear-game').value, false, true));
+  $('restore-gear').addEventListener('click', () => changeGear($('gear-game').value, true, true, true));
+  $('gear-set').addEventListener('change', () => {
+    const set = armorSets?.find(item => item.id === $('gear-set').value);
+    if (!set) {
+      renderArmorSets();
+      return;
+    }
+    ++gearMemberVersion;
+    setup.wear = setup.wear.filter(piece => piece.game !== set.game || piece.kind !== 'armor');
+    setup.armorSet[set.game] = set.id;
+    setup.clearArmor[set.game] = false;
+    const update = beginGearUpdate({game: set.game, label: set.name});
+    update.building = true;
+    previewGear(set.game);
+  });
+  async function searchGear() {
+    renderArmorSets();
+    const version = ++gearVersion;
+    ++gearMemberVersion;
+    if (gearUpdate && !gearUpdate.building) {
+      gearUpdate = null;
+      showGearFeedback('', '');
+    }
+    $('gear-member').hidden = true;
+    $('gear-palette-field').hidden = true;
+    gearPalettes = [];
+    $('gear-results').replaceChildren();
+    $('gear-count').textContent = 'Searching…';
+    const kind = $('gear-kind').value;
+    const slot = $('gear-slot');
+    const armor = kind === 'armor';
+    $('gear-slot-label').textContent = armor ? 'Armor slot' : 'Weapon type';
+    const params = new URLSearchParams({game: $('gear-game').value, kind,
+                                       q: $('gear-search').value, page: gearPage});
+    if (slot.value) params.set(armor ? 'armor_region' : 'weapon_family', slot.value);
+    try {
+      const [result, sets] = await Promise.all([
+        api('/api/catalog', params),
+        armorSets ? Promise.resolve(armorSets) : api('/api/armor-sets', new URLSearchParams())
+      ]);
+      if (version !== gearVersion) return;
+      armorSets = sets;
+      renderArmorSets();
+      const filters = armor ? result.armor_filters : result.weapon_filters;
+      const current = slot.value;
+      slot.replaceChildren(new Option(armor ? 'All armor slots' : 'All weapon types', ''), ...filters.map(item =>
+        new Option(item.label, item.value)));
+      slot.value = filters.some(item => item.value === current) ? current : '';
+      gearRows = result.items;
+      $('gear-previous').disabled = gearPage === 0;
+      $('gear-next').disabled = (gearPage + 1) * 40 >= result.total;
+      $('gear-count').textContent = `${result.total.toLocaleString()} items`;
+      options($('gear-results'), gearRows.map((item, index) => ({
+        key: String(index),
+        name: item.label || item.shared ? describe(item) + ' · ' + item.name.split('/').pop().split('.mesh.')[0] : describe(item)
+      })));
+      Array.from($('gear-results').options).forEach((option, index) => {
+        option.title = (gearRows[index].aliases || []).join(', ');
+      });
+      $('gear-results').selectedIndex = -1;
+    } catch (error) {
+      if (version === gearVersion) $('gear-count').textContent = error.message;
+    }
+  }
+  async function selectGear() {
+    const version = ++gearMemberVersion;
+    const item = gearRows[$('gear-results').selectedIndex];
+    $('gear-member').hidden = true;
+    $('gear-palette-field').hidden = true;
+    gearPalettes = [];
+    if (!item) return;
+    const update = beginGearUpdate(item);
+    try {
+      const {members, palettes = []} = await api('/api/members', new URLSearchParams({asset: item.id}));
+      if (version !== gearMemberVersion) return;
+      options($('gear-member'), members.map((name, index) => ({key: String(index), name})));
+      $('gear-member').hidden = members.length < 2;
+      gearPalettes = palettes;
+      if (members.length && palettes.length > 1) {
+        options($('gear-palette'), palettes.map(look => ({key: String(look.id), name: look.label})));
+        $('gear-palette').value = String(item.id);
+        $('gear-palette-field').hidden = false;
+      }
+      if (members.length) equip(item, '0', members[0], update);
+      else finishGearUpdate(update, 'No preview model is available.');
+    } catch (error) {
+      if (version === gearMemberVersion) finishGearUpdate(update, error.message);
+    }
+  }
+  function updateTokens() {
+    $('outfit').replaceChildren();
+    $('scene-items').replaceChildren();
+    for (const [slot, label] of Object.entries(slots)) {
+      const item = setup[slot];
+      if (!item) continue;
+      const button = action(`${label} · ${describe(item)} ×`, () => { setup[slot] = null; refreshOutfit(); });
+      button.className = 'token';
+      $(['mob', 'object', 'mob_motion'].includes(slot) ? 'scene-items' : 'outfit').append(button);
+    }
+    setup.wear.forEach(item => {
+      const button = action(`${item.game} · ${describe(item)} ×`, () => {
+        setup.wear = setup.wear.filter(piece => piece.id !== item.id); refreshOutfit();
+      });
+      button.className = 'token';
+      $('outfit').append(button);
+    });
+  }
+  const browsingDd2Clips = () => $('catalog-view').value === 'dd2-clips';
+  let dd2IndexTimer;
+  function updateCatalogSelection(clip = $('clip').value) {
+    for (const button of $('results').querySelectorAll('button[data-id]')) {
+      button.setAttribute('aria-pressed', Number(button.dataset.id) === selected.asset?.id &&
+        (button.dataset.clip === undefined || button.dataset.clip === clip));
+    }
+  }
+  async function browseDd2Clips(version) {
+    const params = new URLSearchParams({
+      q: $('search').value, page, bank: $('dd2-bank').value, vocation: $('dd2-vocation').value,
+      availability: $('dd2-availability').value, sort: $('dd2-sort').value,
+    });
+    const response = await api('/api/dd2/clips', params);
+    if (version !== searchVersion || !browsingDd2Clips()) return;
+    for (const [id, values] of [['dd2-bank', response.groups], ['dd2-vocation', response.vocations]]) {
+      if ($(id).options.length === 1) {
+        for (const value of values) $(id).add(new Option(value, value));
+      }
+    }
+    total = response.total;
+    const size = response.pageSize;
+    const count = response.total.toLocaleString();
+    const range = total ? `${(page * size + 1).toLocaleString()}–${Math.min((page + 1) * size, total).toLocaleString()} of ` : '';
+    const progress = response.complete ? '' :
+      ` · Indexing ${response.scanned.toLocaleString()}/${response.banks.toLocaleString()} resources`;
+    const unavailable = response.complete && (response.missing || response.unreadable)
+      ? ` · ${response.missing.toLocaleString()} absent, ${response.unreadable.toLocaleString()} unreadable resources` : '';
+    $('count').textContent = response.error || `${range}${count} clips${progress}${unavailable}`;
+    $('previous').disabled = page === 0;
+    $('next').disabled = (page + 1) * size >= total;
+    const results = $('results');
+    const scroll = results.scrollTop;
+    const focus = results.contains(document.activeElement) ? document.activeElement.dataset : null;
+    const rows = response.items.map(clip => {
+      const button = action(clip.name, () => select(clip.item, clip.key));
+      button.className = 'row';
+      button.dataset.id = clip.item.id;
+      button.dataset.clip = clip.key;
+      button.disabled = clip.key === '';
+      button.title = clip.resource;
+      const detail = button.appendChild(document.createElement('small'));
+      detail.className = 'asset-id';
+      const type = {reference: 'Resource reference', tree: 'Motion tree', unsupported: 'Preview unavailable'};
+      detail.textContent = [
+        clip.vocation || clip.bank, clip.resource.split('/').pop(),
+        clip.duration == null ? '' : clip.duration.toFixed(2) + ' s', type[clip.kind],
+      ].filter(Boolean).join(' · ');
+      return button;
+    });
+    results.replaceChildren(...rows);
+    updateCatalogSelection();
+    const focused = focus && rows.find(row => row.dataset.id === focus.id && row.dataset.clip === focus.clip);
+    focused?.focus({preventScroll: true});
+    results.scrollTop = scroll;
+    if (!response.complete && !$('animations-library').hidden)
+      dd2IndexTimer = setTimeout(search, 1200);
+  }
+  async function search() {
+    clearTimeout(dd2IndexTimer);
+    const version = ++searchVersion;
+    if (browsingDd2Clips()) {
+      try { await browseDd2Clips(version); }
+      catch (error) { if (version === searchVersion) $('count').textContent = error.message; }
+      return;
+    }
+    const game = $('game').value;
+    const kind = $('kind').value;
+    const vocation = $('vocation');
+    const showVocation = kind === 'animation';
+    $('vocation-controls').hidden = !showVocation;
+    const params = new URLSearchParams({game, kind, q: $('search').value, page});
+    if (showVocation) {
+      params.set('vocation', vocation.value);
+      params.set('sort', $('catalog-sort').value);
+    }
+    try {
+      const response = await api('/api/catalog', params);
+      if (version !== searchVersion) return;
+      if (vocation.options.length === 1) {
+        for (const name of response.vocations) vocation.add(new Option(name, name));
+      }
+      for (const game of ['ddon', 'dd2']) {
+        const character = $(game + '-character');
+        const name = response[game + '_character'];
+        if (name && character.options.length === 1) {
+          character.add(new Option(name, 'saved', true, true), 0);
+        }
+      }
+      $('body').disabled = $('dd2-character').value === 'saved';
+      total = response.total;
+      $('count').textContent = `${total.toLocaleString()} entries`;
+      $('previous').disabled = page === 0;
+      $('next').disabled = (page + 1) * 40 >= total;
+      $('results').replaceChildren(...response.items.map(item => {
+        const vocationLabel = item.game === 'DD2' && item.vocation ? `${item.vocation} · ` : '';
+        const button = action(`${item.game} · ${vocationLabel}${describe(item)}${item.count > 1 ? ' · ' + item.count + ' files' : ''}`, () => select(item));
+        button.className = 'row';
+        button.title = [item.name, ...(item.aliases || [])].join(' · ');
+        if (item.label) {
+          const resource = button.appendChild(document.createElement('small'));
+          resource.className = 'asset-id';
+          resource.textContent = item.name.split('/').pop();
+        }
+        button.setAttribute('aria-pressed', selected.asset?.id === item.id);
+        button.dataset.id = item.id;
+        return button;
+      }));
+      $('results').scrollTop = 0;
+    } catch (error) { $('count').textContent = error.message; }
+  }
+  function setupParams() {
+    const params = new URLSearchParams({asset: selected.asset.id, member: $('member').value});
+    for (const slot of Object.keys(slots)) {
+      if (!setup[slot]) continue;
+      params.set(slot, setup[slot].id);
+      params.set(slot + '_member', setup[slot].member);
+      if (slot === 'mob_motion') params.set('mob_motion_clip', setup[slot].clip);
+    }
+    for (const piece of setup.wear) params.append('wear', piece.id + ':' + piece.member);
+    for (const field of ['body', 'height', 'distance', 'hit', 'anchor', 'object-scale']) {
+      params.set(field.replace('-', '_'), $(field).value);
+    }
+    params.set('feet', $('feet').checked);
+    params.set('test_armor', $('test-armor').checked);
+    for (const game of ['DDON', 'DD2']) {
+      if (setup.clearArmor[game]) params.append('clear_armor', game);
+      if (setup.clearWeapon[game]) params.append('clear_weapon', game);
+      if (setup.armorSet[game]) params.set('armor_set_' + game.toLowerCase(), setup.armorSet[game]);
+    }
+    params.set('ddon_character', $('ddon-character').value);
+    params.set('ddon_body', $('ddon-character').value === 'female' ? 'female' : 'male');
+    params.set('dd2_character', $('dd2-character').value);
+    params.set('joint', $('joint').value);
+    if ($('source-event').value !== '') params.set('hit_time', $('source-event').value);
+    if (!$('effect-field').hidden && $('effect').value !== '') params.set('effect', $('effect').value);
+    return params;
+  }
+  function sequenceLimit() {
+    return Math.max(8, selected.clips.filter(item => item.key !== '').length);
+  }
+  function renderSequence() {
+    const list = $('sequence-list');
+    list.replaceChildren();
+    for (const [index, key] of selected.sequence.entries()) {
+      const row = list.appendChild(document.createElement('li'));
+      const name = selected.clips.find(clip => clip.key === key).name;
+      row.append(name);
+      const remove = action('Remove', () => { selected.sequence.splice(index, 1); renderSequence(); });
+      remove.setAttribute('aria-label', `Remove ${name} from position ${index + 1}`);
+      row.append(remove);
+    }
+    $('sequence-add').disabled = !$('clip').value || selected.sequence.length >= sequenceLimit();
+    $('sequence-load').disabled = selected.sequence.length < 2;
+    $('preview-single-clip').hidden = !selected.activeSequence.length;
+  }
+  async function select(asset, clip = null, resume = null, preview = true) {
+    cancelPreview();
+    if (asset.kind !== 'animation' && gearUpdate?.building) {
+      gearUpdate = null;
+      showGearFeedback('', '');
+    }
+    $('viewer').hidden = true;
+    $('viewer-empty').hidden = false;
+    $('viewer-empty').textContent = asset.kind === 'animation' ? 'Reading animation clips…' : 'Reading model…';
+    const version = ++selectionVersion;
+    selected.asset = asset;
+    selected.clips = [];
+    selected.activeSequence = [];
+    selected.playAll = false;
+    $('sequence').hidden = true;
+    $('effect-field').hidden = true;
+    $('effect').replaceChildren(new Option('Off', ''));
+    $('fx-status').textContent = 'Select an animation to check for FX meshes.';
+    updateEvents();
+    $('selection').hidden = false;
+    $('title').textContent = describe(asset);
+    $('title').title = asset.name;
+    $('clip').hidden = true;
+    $('member').replaceChildren();
+    $('actions').replaceChildren();
+    updateCatalogSelection(clip);
+    message('Reading file entries…');
+    try {
+      const data = await api('/api/members', new URLSearchParams({asset: asset.id}));
+      if (version !== selectionVersion) return;
+      options($('member'), data.members.map((name, i) => ({name, key: String(i)})));
+      setFields(['member'], resume?.asset ? {member: String(data.members.indexOf(resume.asset.member))} : null);
+      await chooseMember(clip, resume, preview);
+    } catch (error) {
+      if (version === selectionVersion) {
+        message(error.message);
+        $('viewer-empty').textContent = error.message;
+        if (gearUpdate?.building) finishGearUpdate(gearUpdate, error.message);
+      }
+    }
+  }
+  async function chooseMember(preferredClip = null, resume = null, preview = true) {
+    cancelPreview();
+    const asset = selected.asset;
+    const version = ++selectionVersion;
+    selected.defaultEffect = null;
+    selected.spriteChoices = [];
+    selected.spriteOff = false;
+    vfx.layer = null;
+    $('motion-effect-field').hidden = true;
+    selected.sequence = [];
+    selected.activeSequence = [];
+    selected.playAll = false;
+    $('sequence').hidden = true;
+    $('sequence').open = false;
+    $('actions').replaceChildren();
+    if (asset.kind === 'animation') {
+      $('viewer').hidden = true;
+      $('viewer-empty').hidden = false;
+      $('viewer-empty').textContent = 'Reading animation clips…';
+      message('Reading motion slots…');
+      $('clip').hidden = true;
+      try {
+        const data = await api('/api/clips', setupParams());
+        if (version !== selectionVersion) return;
+        options($('clip'), data.clips);
+        if (typeof preferredClip === 'string' && data.clips.some(clip => clip.key === preferredClip))
+          $('clip').value = preferredClip;
+        updateCatalogSelection();
+        selected.defaultEffect = data.default_effect;
+        const effects = data.effects || [];
+        selected.spriteChoices = data.sprite_choices || [];
+        const auto = selected.defaultEffect?.name || (effects.length ? 'archive mesh' : 'no linked effect');
+        options($('motion-effect'), [
+          {key: 'auto', name: 'Automatic · ' + auto},
+          {key: 'off', name: 'Off'},
+          ...selected.spriteChoices.map(item => ({key: item.id, name: item.game + ' · ' + item.name})),
+        ]);
+        $('effect-field').hidden = !effects.length;
+        $('effect').replaceChildren(...effects.map((path, index) =>
+          new Option(path.split('/').pop(), String(index))), new Option('Off', ''));
+        if (selected.defaultEffect) $('effect').value = '';
+        $('fx-status').textContent = selected.defaultEffect
+          ? 'The motion loads with the automatic effect. Choose a variant under Motion effect.'
+          : effects.length
+          ? 'The first archive mesh is selected by default. The sample or event marker sets its preview timing.'
+          : 'This archive has no indexed FX mesh. Native particles and trails are not supported.';
+        selected.clips = data.clips;
+        const playable = data.clips.filter(item => item.key !== '').map(item => item.key);
+        const multi = asset.game === 'DDON' && playable.length >= 2;
+        $('sequence').hidden = !multi;
+        if (multi) {
+          selected.sequence = playable;
+          selected.activeSequence = [...playable];
+          selected.playAll = true;
+          $('sequence').open = true;
+        }
+        if (resume) {
+          const validClips = keys => Array.isArray(keys) ? keys.filter(key => playable.includes(key)) : [];
+          selected.sequence = validClips(resume.sequence);
+          selected.activeSequence = validClips(resume.activeSequence);
+          selected.playAll = multi && resume.playAll === true;
+          $('sequence').open = Boolean(resume.panels?.sequence);
+          selected.spriteOff = resume.spriteOff === true;
+          const sprite = [...selected.spriteChoices, ...(vfx.items || [])].find(item => item.id === resume.layer?.id);
+          if (sprite) vfx.layer = {...sprite, anchor: resume.layer.anchor, trigger: resume.layer.trigger};
+          setFields(['effect'], resume.fields);
+        }
+        if (multi) renderSequence();
+        updateEvents();
+        setFields(['source-event'], resume?.fields);
+        $('clip').hidden = false;
+        message(`${data.slots} indexed slots · ${data.unavailable} unavailable in this preview${data.message ? '. ' + data.message : ''}`);
+        if (data.clips.some(item => item.key !== '')) {
+          $('actions').append(action('Reload preview', loadPreview));
+          if (data.dd2_export) {
+            $('actions').append(action('Export selected clip for DD2', exportDd2Clip));
+            $('actions').append(action('Export selected clip for Toolkit', exportToolkitClip));
+          }
+          $('actions').append(action('Equipment', () => {
+            $('equipment').open = true;
+            $('gear-search').focus();
+          }));
+          $('actions').append(action('FX', () => {
+            const panel = $('target-fx');
+            panel.open = true;
+            panel.scrollIntoView({block: 'nearest'});
+            if (!$('effect-field').hidden) $('effect').focus({preventScroll: true});
+            else $('motion-effect').focus({preventScroll: true});
+          }));
+          if (asset.game === 'DDON') $('actions').append(action('Use as target motion', () => {
+            setup.mob_motion = {...asset, member: $('member').value, clip: $('clip').value,
+                                memberName: $('member').selectedOptions[0].textContent,
+                                name: $('clip').selectedOptions[0].textContent};
+            updateTokens(); message('Target motion saved. Load the attacker’s animation to apply it.');
+          }));
+          if (preview) loadPreview({restore: resume?.preview});
+        } else {
+          $('viewer-empty').textContent = data.message || 'This archive member has no playable clips.';
+          if (gearUpdate?.building) finishGearUpdate(gearUpdate, $('viewer-empty').textContent);
+        }
+      } catch (error) {
+        if (version === selectionVersion) {
+          message(error.message);
+          $('viewer-empty').textContent = error.message;
+          if (gearUpdate?.building) finishGearUpdate(gearUpdate, error.message);
+        }
+      }
+      return;
+    }
+    message('');
+    $('actions').append(action('Reload preview', loadPreview));
+    const setSlot = slot => {
+      setup[slot] = {...asset, member: $('member').value, name: $('member').selectedOptions[0].textContent};
+      updateTokens(); message('Selection saved. Load an animation to apply it.');
+      if (slot === 'mob') loadTargetJoints(setup.mob);
+    };
+    if (asset.game === 'DDON' && (asset.kind === 'model' || asset.kind === 'appearance'))
+      $('actions').append(action('Use as DDON rig', () => setSlot('rig')));
+    if (asset.kind === 'weapon') $('actions').append(action('Equip right hand', () => {
+      equip(asset, $('member').value, $('member').selectedOptions[0]?.textContent);
+    }));
+    if (asset.game === 'DD2' && asset.kind === 'appearance') {
+      if (asset.name.includes('/head/')) $('actions').append(action('Use this head', () => setSlot('head')));
+    }
+    const wearable = asset.kind === 'armor' || asset.kind === 'appearance' &&
+      (asset.game === 'DDON' || /\/(?:hair|beard)\//.test(asset.name));
+    if (wearable) $('actions').append(action('Add to outfit', () => {
+      equip(asset, $('member').value, $('member').selectedOptions[0]?.textContent);
+    }));
+    if (asset.kind === 'target' || asset.kind === 'model') $('actions').append(action('Set as target', () => setSlot('mob')));
+    $('actions').append(action('Set as attached object', () => setSlot('object')));
+    if (preview) loadPreview({restore: resume?.preview});
+  }
+  function updateEvents() {
+    const picker = $('source-event');
+    const keys = selected.activeSequence.length ? selected.activeSequence : [$('clip').value];
+    picker.replaceChildren(new Option('Manual sample', ''));
+    let offset = 0;
+    for (const key of keys) {
+      const row = selected.clips.find(item => item.key === key);
+      if (!row) continue;
+      for (const marker of row.events || []) {
+        const time = offset + marker.time;
+        const name = `${time.toFixed(3)} s · group ${marker.group} · ${JSON.stringify(marker.codes)}`;
+        picker.append(new Option(name.slice(0, 105), String(time)));
+      }
+      offset += row.duration || 0;
+    }
+  }
+  async function loadTargetJoints(item) {
+    $('joint').replaceChildren(new Option('Height marker', ''));
+    try {
+      const result = await api('/api/joints', new URLSearchParams({asset: item.id, member: item.member}));
+      if (item !== setup.mob) return;
+      for (const joint of result.joints) $('joint').append(new Option(joint, joint));
+    } catch { /* Some props and creatures have no named mesh joints. */ }
+  }
+  async function loadPreview({samePose = false, solo = false, autoplay = false, restore = null} = {}) {
+    const effect = syncEffectControls();
+    if (solo ? !effect : !selected.asset || (selected.asset.kind === 'animation' && !$('clip').value)) return;
+    cancelPreview();
+    const version = ++previewVersion;
+    const controller = new AbortController();
+    pendingPreview = controller;
+    const params = solo ? new URLSearchParams({effect: effect.id}) : setupParams();
+    const viewer = $('viewer');
+    const position = restore ?? (samePose ? previewPosition(viewer) : null);
+    const animation = !solo && selected.asset.kind === 'animation';
+    const update = animation && gearUpdate?.building ? gearUpdate : null;
+    if (animation) {
+      params.set('clip', $('clip').value);
+      if (selected.spriteOff) params.set('sprite_off', 'true');
+      if (vfx.layer) {
+        params.set('sprite', vfx.layer.id);
+        params.set('effect_anchor', vfx.layer.anchor === 'target' && !setup.mob ? 'body' : vfx.layer.anchor);
+        params.set('effect_trigger', vfx.layer.trigger);
+      }
+      if (selected.playAll) params.set('sequence', 'all');
+      else for (const key of selected.activeSequence) params.append('stage', key);
+    }
+    const name = solo ? effect.name : selected.activeSequence.length ? `${describe(selected.asset)} clip sequence`
+      : animation ? $('clip').selectedOptions[0].textContent : describe(selected.asset);
+    const building = `Building ${name}…`;
+    message(building);
+    $('viewer-empty').textContent = building;
+    if (!samePose) {
+      viewer.hidden = true;
+      $('viewer-empty').hidden = false;
+    }
+    try {
+      const response = await fetch(url(solo ? '/effect-preview' : '/scene', params), {signal: controller.signal});
+      if (!response.ok) throw Error((await response.json()).error || response.statusText);
+      const result = await response.blob();
+      if (version !== previewVersion) return;
+      if (lastURL) URL.revokeObjectURL(lastURL);
+      lastURL = URL.createObjectURL(result);
+      const src = lastURL;
+      viewer.onload = async () => {
+        const doc = viewer.contentDocument;
+        if (version !== previewVersion || doc?.URL !== src) return;
+        viewer.hidden = false;
+        $('viewer-empty').hidden = true;
+        restorePreviewPosition(viewer, position);
+        viewer.contentWindow.dispatchEvent(new Event('resize'));
+        if (update) {
+          try {
+            const models = await viewer.contentWindow.previewReady;
+            if (version !== previewVersion) return;
+            finishGearUpdate(update, models?.some(label => label.startsWith(update.game))
+              ? null : 'The character model is unavailable in this preview.');
+          } catch (error) {
+            if (version !== previewVersion) return;
+            finishGearUpdate(update, error.message);
+          }
+        }
+        if (autoplay) {
+          await viewer.contentWindow.previewReady;
+          if (version !== previewVersion) return;
+          doc.querySelector('#play')?.click();
+        }
+        message('Preview loaded.');
+      };
+      viewer.src = src;
+    } catch (error) {
+      if (version === previewVersion && error.name !== 'AbortError') {
+        message(error.message);
+        $('viewer-empty').textContent = error.message;
+        finishGearUpdate(update, error.message);
+      }
+    } finally {
+      if (pendingPreview === controller) pendingPreview = null;
+    }
+  }
+  $('member').addEventListener('change', chooseMember);
+  async function exportToolkitClip(event) {
+    if (!$('clip').value) {
+      message('Select a playable clip before exporting.');
+      return;
+    }
+    const button = event.currentTarget;
+    button.disabled = true;
+    message('Preparing toolkit document…');
+    try {
+      const params = setupParams();
+      params.set('clip', $('clip').value);
+      const response = await fetch('/export/toolkit?' + params);
+      if (!response.ok) throw new Error((await response.json()).error);
+      const url = URL.createObjectURL(await response.blob());
+      const download = document.createElement('a');
+      download.href = url;
+      download.download = 'DDON-Toolkit-Motion.json';
+      download.click();
+      setTimeout(() => URL.revokeObjectURL(url), 30_000);
+      message('Toolkit document ready. Import the JSON in the standalone workstation.');
+    } catch (error) {
+      message(error.message);
+    } finally {
+      button.disabled = false;
+    }
+  }
+  async function exportDd2Clip(event) {
+    if (!$('clip').value) {
+      message('Select a playable clip before exporting.');
+      return;
+    }
+    const button = event.currentTarget;
+    button.disabled = true;
+    message('Building DD2 playback package…');
+    try {
+      const params = setupParams();
+      params.set('clip', $('clip').value);
+      const response = await fetch('/export/dd2?' + params);
+      if (!response.ok) throw new Error((await response.json()).error);
+      const url = URL.createObjectURL(await response.blob());
+      const download = document.createElement('a');
+      download.href = url;
+      download.download = 'DDON-Reborn-DD2-Preview.zip';
+      download.click();
+      setTimeout(() => URL.revokeObjectURL(url), 30_000);
+      message('DD2 playback package built. See the ZIP for installation steps.');
+    } catch (error) {
+      message(error.message);
+    } finally {
+      button.disabled = false;
+    }
+  }
+  function previewSingleClip() {
+    selected.activeSequence = [];
+    selected.playAll = false;
+    renderSequence();
+    updateEvents();
+    loadPreview();
+  }
+  $('clip').addEventListener('change', previewSingleClip);
+  $('preview-single-clip').addEventListener('click', previewSingleClip);
+  $('sequence-add').addEventListener('click', () => {
+    if ($('clip').value && selected.sequence.length < sequenceLimit()) selected.sequence.push($('clip').value);
+    renderSequence();
+  });
+  $('sequence-load').addEventListener('click', () => {
+    selected.activeSequence = [...selected.sequence];
+    selected.playAll = false;
+    renderSequence();
+    updateEvents();
+    loadPreview();
+  });
+  for (const key of ['effect', 'source-event', 'hit']) $(key).addEventListener('change', () => {
+    if (key === 'effect') {
+      vfx.layer = null;
+      selected.spriteOff = true;
+    }
+    if (selected.asset?.kind === 'animation' &&
+        (!$('effect-field').hidden || setup.object || vfx.layer?.trigger === 'marker')) loadPreview();
+  });
+  for (const key of ['body', 'height', 'feet', 'test-armor', 'ddon-character', 'dd2-character']) $(key).addEventListener('change', () => {
+    $('body').disabled = $('dd2-character').value === 'saved';
+    renderArmorSets();
+    if (selected.asset?.kind === 'animation' && !$('clip').hidden) {
+      if (key === 'ddon-character' && selected.asset.game === 'DDON') chooseMember();
+      else loadPreview();
+    }
+  });
+  $('catalog-view').addEventListener('change', () => {
+    const clips = browsingDd2Clips();
+    for (const id of ['game', 'kind', 'vocation-controls']) $(id).hidden = clips;
+    $('dd2-clip-filters').hidden = !clips;
+    $('search').placeholder = clips ? 'Search clip names, IDs, or resources' : 'Search names or asset IDs';
+    page = total = 0;
+    $('results').replaceChildren();
+    $('previous').disabled = $('next').disabled = true;
+    $('count').textContent = clips ? 'Reading DD2 animation resources…' : '';
+    search();
+  });
+  for (const key of ['dd2-bank', 'dd2-vocation', 'dd2-availability', 'dd2-sort']) $(key).addEventListener('change', () => {
+    page = 0;
+    $('results').scrollTop = 0;
+    search();
+  });
+  $('clip').addEventListener('change', () => updateCatalogSelection());
+  for (const key of ['game', 'kind', 'vocation', 'catalog-sort']) $(key).addEventListener('change', () => {
+    if (key === 'game') $('vocation').replaceChildren(new Option('All vocations', ''));
+    page = 0;
+    search();
+  });
+  function openCatalogPage(nextPage) {
+    page = nextPage;
+    $('results').scrollTop = 0;
+    search();
+  }
+  $('search').addEventListener('input', () => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => openCatalogPage(0), 180);
+  });
+  $('previous').addEventListener('click', () => { if (page > 0) openCatalogPage(page - 1); });
+  $('next').addEventListener('click', () => { if ((page + 1) * 40 < total) openCatalogPage(page + 1); });
+  $('equipment').addEventListener('toggle', () => {
+    if ($('equipment').open && !$('gear-results').length) searchGear();
+  });
+  for (const key of ['gear-game', 'gear-kind', 'gear-slot']) $(key).addEventListener('change', () => {
+    if (key !== 'gear-slot') $('gear-slot').value = '';
+    gearPage = 0; searchGear();
+  });
+  $('gear-search').addEventListener('input', () => {
+    clearTimeout(gearTimer);
+    gearTimer = setTimeout(() => { gearPage = 0; searchGear(); }, 180);
+  });
+  $('gear-previous').addEventListener('click', () => { if (gearPage > 0) { gearPage--; searchGear(); } });
+  $('gear-next').addEventListener('click', () => { gearPage++; searchGear(); });
+  $('gear-results').addEventListener('change', selectGear);
+  $('gear-palette').addEventListener('change', () => {
+    const item = gearRows[$('gear-results').selectedIndex];
+    const variant = gearPalettes.find(look => String(look.id) === $('gear-palette').value);
+    if (!item || !variant || $('gear-palette-field').hidden) return;
+    const chosen = {...item, id: variant.id, label: variant.label, key: variant.key};
+    equip(chosen, $('gear-member').value, $('gear-member').selectedOptions[0]?.textContent, beginGearUpdate(chosen));
+  });
+  $('gear-member').addEventListener('change', () => {
+    const item = gearRows[$('gear-results').selectedIndex];
+    const variant = gearPalettes.find(look => String(look.id) === $('gear-palette').value);
+    const chosen = item && variant ? {...item, id: variant.id, label: variant.label, key: variant.key} : item;
+    if (chosen) equip(chosen, $('gear-member').value, $('gear-member').selectedOptions[0]?.textContent, beginGearUpdate(chosen));
+  });
+  const outfitFields = ['ddon-character', 'dd2-character', 'body', 'height', 'test-armor'];
+  const outfitSlots = Object.keys(slots);
+  const libraryTabs = ['animations', 'effects', 'ffxi', 'coh', 'bless'];
+  const catalogFields = ['catalog-view', 'game', 'kind', 'search', 'vocation', 'catalog-sort',
+    'dd2-bank', 'dd2-vocation', 'dd2-sort', 'dd2-availability'];
+  const sceneFields = ['feet', 'distance', 'hit', 'anchor', 'object-scale', 'joint', 'source-event', 'effect',
+    'effect-game', 'effect-choice', 'effect-anchor', 'effect-trigger'];
+  const importedFields = ['ffxi-race', 'ffxi-job', 'ffxi-weapon', 'ffxi-order', 'ffxi-type', 'ffxi-search',
+    'ffxi-converted', 'ffxi-materials', 'ffxi-idle', 'ffxi-clip', 'ffxi-gear-game',
+    'bless-family', 'bless-race', 'bless-body', 'bless-class', 'bless-kind', 'bless-order', 'bless-search',
+    'bless-animation', 'coh-mode', 'coh-catalog-body', 'coh-category', 'coh-archetype', 'coh-search',
+    'coh-animation', 'coh-style', 'coh-wings', 'coh-body', 'coh-clip'];
+  const previewFields = ['loop', 'speed', 'in-place', 'color', 'geomancer-fx', 'cage-color', 'fire-hand'];
+  function pendingSelection() {
+    return !$('member').options.length || (selected.asset.kind === 'animation' && $('clip').hidden);
+  }
+  const panelsToSave = ['equipment', 'target-fx', 'ffxi-equipment', 'sequence'];
+  const importedRoutes = {
+    ffxi: ['/ffxi-preview', '/ffxi/clip', '/ffxi/world'],
+    coh: ['/coh/clip', '/coh/animation'],
+    bless: ['/bless/animation'],
+  };
+  let outfitReady = false;
+
+  function savedPiece(item) {
+    return item?.key ? {key: item.key, member: item.memberName ?? item.name, clip: item.clip, label: item.clip ? item.name : undefined} : null;
+  }
+  function readFields(ids, get = $) {
+    return Object.fromEntries(ids.flatMap(id => {
+      const control = get(id);
+      return control ? [[id, control.type === 'checkbox' ? control.checked : control.value]] : [];
+    }));
+  }
+  function setFields(ids, values, get = $) {
+    for (const id of ids) {
+      const node = get(id);
+      const value = values?.[id];
+      if (!node) continue;
+      if (node.type === 'checkbox' && typeof value === 'boolean') node.checked = value;
+      else if (typeof value === 'string' &&
+        (!node.options || [...node.options].some(option => option.value === value))) node.value = value;
+    }
+  }
+  function previewPosition(viewer) {
+    const doc = viewer.hidden ? null : viewer.contentDocument;
+    const camera = doc?.defaultView?.getPreviewCamera?.();
+    if (!camera) return null;
+    return {frame: Number(doc.getElementById('timeline')?.value) || 0, camera,
+      fields: readFields(previewFields, id => doc.getElementById(id)),
+      equipmentOpen: doc.getElementById('equipment-report')?.open};
+  }
+  function restorePreviewPosition(viewer, position) {
+    const doc = viewer.contentDocument;
+    const timeline = doc?.getElementById('timeline');
+    if (!position || !timeline) return;
+    setFields(previewFields, position.fields, id => doc.getElementById(id));
+    const report = doc.getElementById('equipment-report');
+    if (report && typeof position.equipmentOpen === 'boolean') report.open = position.equipmentOpen;
+    if (Number.isFinite(position.frame)) {
+      timeline.value = Math.max(0, Math.min(position.frame, Number(timeline.max)));
+      timeline.dispatchEvent(new Event('input'));
+    }
+    doc.defaultView.setPreviewCamera?.(position.camera);
+  }
+  function importedRoute(tab, path) {
+    if (!importedRoutes[tab] || typeof path !== 'string' || !path.startsWith('/')) return null;
+    const target = new URL(path, location.href);
+    return target.origin === location.origin && importedRoutes[tab].includes(target.pathname) ? target : null;
+  }
+  function viewerSession() {
+    const tab = libraryTabs.find(name => $(name + '-tab').getAttribute('aria-pressed') === 'true') || 'animations';
+    const importedViewer = $('ffxi-viewer');
+    const imported = importedRoute(tab, importedViewer.getAttribute('src'));
+    const preview = imported ? (importedViewer.contentDocument?.URL === imported.href ? previewPosition(importedViewer) : null)
+      : previewPosition($('viewer'));
+    const asset = selected.asset?.key ? {key: selected.asset.key, member: $('member').selectedOptions[0]?.textContent} :
+      selected.asset?.id === 0 ? {fighter: true, member: $('member').selectedOptions[0]?.textContent} : null;
+    return {tab, asset, clip: $('clip').hidden ? null : $('clip').value,
+      sequence: selected.sequence, activeSequence: selected.activeSequence, playAll: selected.playAll,
+      spriteOff: selected.spriteOff, layer: vfx.layer && {id: vfx.layer.id, anchor: vfx.layer.anchor, trigger: vfx.layer.trigger},
+      fields: readFields([...catalogFields, ...sceneFields, ...importedFields]),
+      panels: Object.fromEntries(panelsToSave.map(id => [id, $(id).open])),
+      page, ffxiPage, blessPage, ffxiEquipment,
+      imported: imported && imported.pathname + imported.search,
+      preview};
+  }
+  window.getViewerOutfit = () => outfitReady && (!selected.asset || !pendingSelection()) ? {
+    version: 1,
+    character: Object.fromEntries(outfitFields.map(key => [key, $(key).type === 'checkbox' ? $(key).checked : $(key).value])),
+    slots: Object.fromEntries(outfitSlots.map(slot => [slot, savedPiece(setup[slot])])),
+    gear: {armorSet: setup.armorSet, clearArmor: setup.clearArmor, clearWeapon: setup.clearWeapon},
+    armor: setup.wear.map(savedPiece).filter(Boolean),
+    session: viewerSession(),
+  } : null;
+  async function restoreImportedSession(resume) {
+    const tab = resume.tab;
+    const target = importedRoute(tab, resume.imported);
+    const viewer = $('ffxi-viewer');
+    if (tab === 'coh') await Promise.all([cohCatalogReady, cohClipsReady]);
+    if (tab === 'ffxi') {
+      for (const game of ['FFXI', 'DD2']) Object.assign(ffxiEquipment[game], resume.ffxiEquipment?.[game]);
+      ffxiPage = Number.isSafeInteger(resume.ffxiPage) && resume.ffxiPage >= 0 ? resume.ffxiPage : 0;
+    }
+    if (tab === 'bless') {
+      blessPage = Number.isSafeInteger(resume.blessPage) && resume.blessPage >= 0 ? resume.blessPage : 0;
+    }
+    setFields(importedFields, resume.fields);
+    $(tab + '-tab').click();
+    if (tab === 'coh' && !$('coh-library').hidden) {
+      syncCohClips();
+      setFields(importedFields, resume.fields);
+      syncCohMode();
+      setFields(['coh-animation'], resume.fields);
+      if ($('coh-mode').value === 'catalog') loadCohAnimation();
+    }
+    if (!target || $(tab + '-library').hidden) return;
+    if (tab === 'ffxi' && target.pathname === '/ffxi/clip') {
+      const dat = target.searchParams.get('dat');
+      if (dat) {
+        await ffxiChoose({dat, family: target.searchParams.get('family')}, resume.fields);
+      }
+      setFields(['ffxi-idle'], resume.fields);
+    }
+    if (tab === 'bless') {
+      await syncBlessCatalog();
+      setFields(importedFields, resume.fields);
+      await syncBlessCatalog();
+      setFields(['bless-animation'], resume.fields);
+    }
+    const path = target.pathname + target.search;
+    const restore = () => {
+      if (viewer.contentDocument?.URL !== target.href) return;
+      viewer.removeEventListener('load', restore);
+      restorePreviewPosition(viewer, resume.preview);
+    };
+    viewer.addEventListener('load', restore);
+    if (viewer.getAttribute('src') !== path) viewer.src = path;
+    restore();
+  }
+
+  async function startLibrary() {
+    const startFfxi = new URLSearchParams(location.search).get('tab') === 'ffxi';
+    const saved = window.savedViewerOutfit;
+    const resume = saved?.version === 1 && libraryTabs.includes(saved.session?.tab) ? saved.session : null;
+    const sidebar = document.querySelector('aside');
+    if (saved?.version === 1) sidebar.inert = true;
+    await search();
+    if (resume) {
+      setFields(catalogFields, resume.fields);
+      if (browsingDd2Clips()) $('catalog-view').dispatchEvent(new Event('change'));
+      page = Number.isSafeInteger(resume.page) && resume.page >= 0 ? resume.page : 0;
+      await search();
+      setFields(catalogFields, resume.fields);
+      if (browsingDd2Clips()) await search();
+    }
+    if (saved?.version !== 1) {
+      outfitReady = true;
+      if (startFfxi) $('ffxi-tab').click();
+      return;
+    }
+    const params = new URLSearchParams();
+    const armor = Array.isArray(saved.armor) ? saved.armor : [];
+    for (const piece of [...Object.values(saved.slots || {}), ...armor]) {
+      if (piece?.key) params.append('piece', piece.key);
+    }
+    if (resume?.asset?.key) params.append('piece', resume.asset.key);
+    $('viewer-empty').textContent = 'Restoring saved session…';
+    try {
+      const entries = await api('/api/outfit', params);
+      for (const key of outfitFields) {
+        const value = saved.character?.[key];
+        const node = $(key);
+        if (node.type === 'checkbox' && typeof value === 'boolean') node.checked = value;
+        else if (node instanceof HTMLSelectElement && [...node.options].some(option => option.value === value))
+          node.value = value;
+        else if (key === 'height' && Number(value) >= Number(node.min) && Number(value) <= Number(node.max))
+          node.value = value;
+      }
+      $('body').disabled = $('dd2-character').value === 'saved';
+      function restore(piece) {
+        const row = piece && entries[piece.key];
+        const member = row?.members?.findIndex(name => name.toLowerCase() === String(piece.member).toLowerCase()) ?? -1;
+        return member < 0 ? null : {...row.item, member: String(member), name: piece.label || row.members[member],
+          memberName: row.members[member], clip: piece.clip};
+      }
+      for (const slot of outfitSlots) setup[slot] = restore(saved.slots?.[slot]);
+      for (const game of ['DDON', 'DD2']) {
+        if (typeof saved.gear?.armorSet?.[game] === 'string') setup.armorSet[game] = saved.gear.armorSet[game];
+        if (saved.gear?.clearArmor?.[game] === true) setup.clearArmor[game] = true;
+        if (saved.gear?.clearWeapon?.[game] === true) setup.clearWeapon[game] = true;
+      }
+      setup.wear = armor.map(restore).filter(Boolean);
+      updateTokens();
+      const missing = armor.length - setup.wear.length +
+        outfitSlots.filter(slot => saved.slots?.[slot] && !setup[slot]).length;
+      if ($('outfit').children.length || missing || Object.keys(setup.armorSet).length ||
+          Object.keys(setup.clearArmor).length || Object.keys(setup.clearWeapon).length) $('equipment').open = true;
+      if (missing) showGearFeedback('Some saved equipment is unavailable in the current asset catalog.', 'error');
+      const starter = {id: 0, game: 'DDON', kind: 'animation', name: 'Fighter attack study'};
+      if (resume) {
+        setFields(sceneFields, resume.fields);
+        if (setup.mob) {
+          await loadTargetJoints(setup.mob);
+          setFields(['joint'], resume.fields);
+        }
+        if (resume.layer) {
+          try { vfx.items = await api('/api/effects', new URLSearchParams()); }
+          catch { /* Embedded archive effects can still be restored. */ }
+        }
+        const item = resume.asset?.fighter ? starter : entries[resume.asset?.key]?.item;
+        if (item) await select(item, resume.clip, resume, resume.tab === 'animations');
+        if (resume.tab === 'effects') await openEffects(resume);
+        else if (importedRoutes[resume.tab]) await restoreImportedSession(resume);
+        for (const id of panelsToSave)
+          if (typeof resume.panels?.[id] === 'boolean') $(id).open = resume.panels[id];
+        if (resume.asset && !item) message('The last selected asset is unavailable in the current catalog.');
+      } else if (!startFfxi) await select(starter);
+      outfitReady = true;
+    } catch (error) {
+      $('viewer-empty').textContent = 'Could not restore the saved equipment. ' + error.message;
+    } finally {
+      sidebar.inert = false;
+      if (startFfxi && !resume) $('ffxi-tab').click();
+    }
+  }
+  startLibrary();
+</script>

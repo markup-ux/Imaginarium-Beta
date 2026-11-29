@@ -9,6 +9,11 @@ Imaginarium Beta is a Dragon’s Dogma 2 mod project for the Steam PC edition. T
 - **Other mods.** The [REFramework guide](REFRAMEWORK.md) lists the installed scripts, menu labels, plugin roles, and creator credits. The [reference profile](reframework-profile.json) records the installed files and checksums.
 - **Twinned Keys.** Reset Scripts grants zero keys by default. The **Twinned Keys** panel has a button for explicitly granting two to the current test character.
 
+## Build maps and browse animations
+
+- **Unreal conversion tools.** Export an editable Unreal level, compile DD2 meshes and materials, build a native floor archive, and stage a verified test overlay. [Unreal-to-DD2 guide](tools/unreal-conversion/README.md)
+- **Imaginarium Motion Library.** Build the Windows app and browse the DDON, DD2, Final Fantasy XI, Homecoming, and Bless Online catalogs from your local installations. Preview motions side by side and export supported DDON clips for DD2 playback tests. [Motion Library setup and controls](tools/motion-library/README.md)
+
 ## Test setup
 
 Use a separate Steam test account with access to DD2 and a fresh save. Keep your regular Steam account and its saves outside the test session. The scripts run inside DD2, where vanilla autosave remains active. Concept Zones moves the player to a world-space location. Use **Return to ground** before quitting, unloading the mod, or resetting REFramework scripts.

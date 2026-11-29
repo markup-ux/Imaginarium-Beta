@@ -1,0 +1,239 @@
+{
+  "c902a417": {
+    "crc": "f24c1ee2",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Name",
+        "native": true,
+        "original_type": "",
+        "size": 4,
+        "type": "String"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Tag",
+        "native": true,
+        "original_type": "",
+        "size": 4,
+        "type": "String"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "UpdateSelf",
+        "native": true,
+        "original_type": "",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "DrawSelf",
+        "native": true,
+        "original_type": "",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Timescale",
+        "native": true,
+        "original_type": "",
+        "size": 4,
+        "type": "F32"
+      }
+    ],
+    "name": "via.GameObject",
+    "parent": "System.Object"
+  },
+  "dfac3046": {
+    "crc": "4fededa7",
+    "fields": [
+      {
+        "align": 16,
+        "array": false,
+        "name": "Position",
+        "native": true,
+        "original_type": "via.Vec3",
+        "size": 16,
+        "type": "Vec3"
+      },
+      {
+        "align": 16,
+        "array": false,
+        "name": "Rotation",
+        "native": true,
+        "original_type": "via.Quaternion",
+        "size": 16,
+        "type": "Quaternion"
+      },
+      {
+        "align": 16,
+        "array": false,
+        "name": "Scale",
+        "native": true,
+        "original_type": "via.Vec3",
+        "size": 16,
+        "type": "Vec3"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ParentJoint",
+        "native": true,
+        "original_type": "",
+        "size": 4,
+        "type": "String"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "SameJointsContraint",
+        "native": true,
+        "original_type": "",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "AbsoluteScaling",
+        "native": true,
+        "original_type": "",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "JointSegmentScale",
+        "native": true,
+        "original_type": "",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "JointFastLockScene",
+        "native": true,
+        "original_type": "",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "name": "StockDefaultByte0",
+        "type": "U8",
+        "size": 1,
+        "align": 1,
+        "array": false,
+        "native": false,
+        "original_type": "System.Byte"
+      },
+      {
+        "name": "StockDefaultByte1",
+        "type": "U8",
+        "size": 1,
+        "align": 1,
+        "array": false,
+        "native": false,
+        "original_type": "System.Byte"
+      },
+      {
+        "name": "StockDefaultByte2",
+        "type": "U8",
+        "size": 1,
+        "align": 1,
+        "array": false,
+        "native": false,
+        "original_type": "System.Byte"
+      },
+      {
+        "name": "StockDefaultByte3",
+        "type": "U8",
+        "size": 1,
+        "align": 1,
+        "array": false,
+        "native": false,
+        "original_type": "System.Byte"
+      },
+      {
+        "name": "StockDefaultByte4",
+        "type": "U8",
+        "size": 1,
+        "align": 1,
+        "array": false,
+        "native": false,
+        "original_type": "System.Byte"
+      },
+      {
+        "name": "StockDefaultByte5",
+        "type": "U8",
+        "size": 1,
+        "align": 1,
+        "array": false,
+        "native": false,
+        "original_type": "System.Byte"
+      }
+    ],
+    "name": "via.Transform",
+    "parent": "via.Component"
+  },
+  "dfe77aa7": {
+    "crc": "a4b4d533",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "Enabled",
+        "native": true,
+        "original_type": "",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "DeveloperDraw",
+        "native": true,
+        "original_type": "",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "DevelopDrawFillMode",
+        "native": true,
+        "original_type": "via.physics.FillMode",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "DependencyResources",
+        "native": true,
+        "original_type": "via.ResourceHolder",
+        "size": 4,
+        "type": "Resource"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "v4_Resources",
+        "native": true,
+        "original_type": "via.resource_handle",
+        "size": 4,
+        "type": "Resource"
+      }
+    ],
+    "name": "via.physics.CompositeColliderSet",
+    "parent": "via.physics.CollidableBase"
+  }
+}

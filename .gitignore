@@ -20,3 +20,12 @@ return.json
 placement.json
 live_view.json
 load_*.json
+.venv/
+tools/motion-library/work/
+tools/motion-library/desktop/bin/
+tools/motion-library/desktop/obj/
+tools/motion-library/tools/skilltool/bin/
+tools/motion-library/tools/skilltool/obj/
+tools/unreal-conversion/work/
+tools/unreal-conversion/compiler/bin/
+tools/unreal-conversion/compiler/obj/
