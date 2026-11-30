@@ -1,0 +1,275 @@
+[
+  {
+    "actor": "Spaceship landscape key",
+    "color": [
+      1.0,
+      0.93,
+      0.81
+    ],
+    "range_m": 31.0,
+    "intensity": 24.0,
+    "lights": [
+      {
+        "x": -104.0,
+        "y": 13.0,
+        "z": -15.0
+      },
+      {
+        "x": -104.0,
+        "y": 13.0,
+        "z": 13.0
+      },
+      {
+        "x": -35.0,
+        "y": 15.0,
+        "z": -8.0
+      },
+      {
+        "x": -35.0,
+        "y": 15.0,
+        "z": 13.0
+      },
+      {
+        "x": 11.0,
+        "y": 13.0,
+        "z": -15.0
+      },
+      {
+        "x": 11.0,
+        "y": 13.0,
+        "z": 13.0
+      }
+    ]
+  },
+  {
+    "actor": "Spaceship planter display",
+    "color": [
+      1.0,
+      0.97,
+      0.9
+    ],
+    "day_color": [
+      0.92,
+      0.97,
+      1.0
+    ],
+    "day_multiplier": 0.65,
+    "night_multiplier": 0.95,
+    "range_m": 18.0,
+    "intensity": 9.0,
+    "lights": [
+      {
+        "x": -109.0,
+        "y": 5.5,
+        "z": -12.0
+      },
+      {
+        "x": -109.0,
+        "y": 5.5,
+        "z": 12.0
+      },
+      {
+        "x": 14.5,
+        "y": 5.5,
+        "z": -12.0
+      },
+      {
+        "x": 14.5,
+        "y": 5.5,
+        "z": 12.0
+      }
+    ]
+  },
+  {
+    "actor": "Spaceship palm canopy fill",
+    "color": [
+      0.97,
+      1.0,
+      0.9
+    ],
+    "day_color": [
+      0.96,
+      1.0,
+      0.91
+    ],
+    "day_multiplier": 0.75,
+    "night_multiplier": 0.63,
+    "range_m": 14.5,
+    "intensity": 9.0,
+    "lights": [
+      {
+        "x": -42.5,
+        "y": 4.8,
+        "z": -14.13
+      },
+      {
+        "x": -54.0,
+        "y": 4.8,
+        "z": -14.13
+      },
+      {
+        "x": -42.5,
+        "y": 4.8,
+        "z": 12.4
+      },
+      {
+        "x": -54.0,
+        "y": 4.8,
+        "z": 12.4
+      }
+    ]
+  },
+  {
+    "actor": "Spaceship portal",
+    "color": [
+      0.81,
+      0.91,
+      1.0
+    ],
+    "range_m": 25.0,
+    "intensity": 9.0,
+    "lights": [
+      {
+        "x": -106.61,
+        "y": 5.0,
+        "z": 0.0
+      },
+      {
+        "x": -44.73,
+        "y": 10.22,
+        "z": -2.65
+      },
+      {
+        "x": 11.24,
+        "y": 5.0,
+        "z": -0.11
+      }
+    ]
+  },
+  {
+    "actor": "Spaceship emblem upper fill",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "day_color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "day_multiplier": 0.2,
+    "night_multiplier": 0.95,
+    "range_m": 27.0,
+    "intensity": 7.0,
+    "lights": [
+      {
+        "x": -106.60562027,
+        "y": 22.76556221,
+        "z": -0.00089768
+      },
+      {
+        "x": 11.244111733164363,
+        "y": 22.798565748708878,
+        "z": -0.11476258290067562
+      }
+    ]
+  },
+  {
+    "actor": "Spaceship steel emblem side fill",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "day_color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "day_multiplier": 0.17,
+    "night_multiplier": 0.9,
+    "range_m": 17.0,
+    "intensity": 6.0,
+    "lights": [
+      {
+        "x": 19.0,
+        "y": 10.89,
+        "z": 10.29
+      },
+      {
+        "x": -114.36151,
+        "y": 10.857,
+        "z": -10.40566
+      }
+    ]
+  },
+  {
+    "actor": "Spaceship steel emblem lower fill",
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "day_color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "day_multiplier": 0.17,
+    "night_multiplier": 0.8,
+    "range_m": 15.0,
+    "intensity": 5.0,
+    "lights": [
+      {
+        "x": 17.42,
+        "y": 3.34,
+        "z": 0.96
+      },
+      {
+        "x": -112.78151,
+        "y": 3.307,
+        "z": -1.07566
+      }
+    ]
+  },
+  {
+    "actor": "Portal planter face fill",
+    "color": [
+      0.96,
+      0.98,
+      1.0
+    ],
+    "day_color": [
+      0.94,
+      0.98,
+      1.0
+    ],
+    "day_multiplier": 0.45,
+    "night_multiplier": 0.9,
+    "range_m": 10,
+    "intensity": 3.2,
+    "lights": [
+      {
+        "x": -104,
+        "y": 4,
+        "z": -10.5
+      },
+      {
+        "x": -104,
+        "y": 4,
+        "z": 10.5
+      },
+      {
+        "x": 8.5,
+        "y": 4,
+        "z": -10.5
+      },
+      {
+        "x": 8.5,
+        "y": 4,
+        "z": 10.5
+      }
+    ]
+  }
+]

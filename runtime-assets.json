@@ -20216,5 +20216,1047 @@
   {
     "path": "reframework/data/coh-powers/powers.json",
     "bytes": 3482485
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_crystal_emblems_detail_000_anchored.mesh.260421070",
+    "bytes": 462592
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_crystal_emblems_detail_000_west.mdf2.51",
+    "bytes": 5888
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_crystal_emblems_detail_001.mdf2.51",
+    "bytes": 5868
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_crystal_emblems_detail_001_anchored.mesh.260421070",
+    "bytes": 462592
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_canopy_01_01_detail_000.mesh.260421070",
+    "bytes": 97840
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_canopy_01_02_detail_000.mesh.260421070",
+    "bytes": 97840
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_canopy_01_03_detail_000.mesh.260421070",
+    "bytes": 97840
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_canopy_01_04_detail_000.mesh.260421070",
+    "bytes": 97840
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_canopy_01_05_detail_000.mesh.260421070",
+    "bytes": 97840
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_canopy_01_06_detail_000.mesh.260421070",
+    "bytes": 97840
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_canopy_01_07_detail_000.mesh.260421070",
+    "bytes": 97840
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_canopy_01_08_detail_000.mesh.260421070",
+    "bytes": 97840
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_canopy_01_09_detail_000.mesh.260421070",
+    "bytes": 97840
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_canopy_01_10_detail_000.mesh.260421070",
+    "bytes": 97840
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_canopy_02_01_detail_000.mesh.260421070",
+    "bytes": 97840
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_canopy_02_02_detail_000.mesh.260421070",
+    "bytes": 97840
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_canopy_02_03_detail_000.mesh.260421070",
+    "bytes": 97840
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_canopy_02_04_detail_000.mesh.260421070",
+    "bytes": 97840
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_canopy_02_05_detail_000.mesh.260421070",
+    "bytes": 97840
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_canopy_02_06_detail_000.mesh.260421070",
+    "bytes": 97840
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_canopy_02_07_detail_000.mesh.260421070",
+    "bytes": 97840
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_canopy_02_08_detail_000.mesh.260421070",
+    "bytes": 97840
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_canopy_02_09_detail_000.mesh.260421070",
+    "bytes": 97840
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_canopy_02_10_detail_000.mesh.260421070",
+    "bytes": 97840
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_contact_bark.mdf2.51",
+    "bytes": 5632
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_contact_frond_daylight.mdf2.51",
+    "bytes": 5692
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_fixed_01_detail_000.mesh.260421070",
+    "bytes": 322928
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_palm_fixed_02_detail_000.mesh.260421070",
+    "bytes": 322928
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_000_lilies_above_water.mesh.260421070",
+    "bytes": 645216
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_000_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 11682
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_001_lilies_above_water.mesh.260421070",
+    "bytes": 626144
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_001_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 20434
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_002.mesh.260421070",
+    "bytes": 1718624
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_002_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 5810
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_003.mesh.260421070",
+    "bytes": 1766096
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_003_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 8730
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_004_lilies_above_water.mesh.260421070",
+    "bytes": 621136
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_004_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 14584
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_005.mesh.260421070",
+    "bytes": 1192032
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_005_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 8708
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_006.mesh.260421070",
+    "bytes": 1173504
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_006_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 5810
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_007_lilies_above_water.mesh.260421070",
+    "bytes": 621408
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_007_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 23364
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_008_lilies_above_water.mesh.260421070",
+    "bytes": 129888
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_008_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 5818
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_009.mesh.260421070",
+    "bytes": 1718624
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_009_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 5810
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_010.mesh.260421070",
+    "bytes": 1766096
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_010_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 8730
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_011_lilies_above_water.mesh.260421070",
+    "bytes": 496704
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_011_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 20402
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_012.mesh.260421070",
+    "bytes": 1173504
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_012_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 5810
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_013.mesh.260421070",
+    "bytes": 1173504
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_013_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 5810
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_014.mesh.260421070",
+    "bytes": 472064
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_014_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 5810
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_015_lilies_above_water.mesh.260421070",
+    "bytes": 608704
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_3_detail_015_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 14594
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_000_lilies_above_water.mesh.260421070",
+    "bytes": 597360
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_000_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 23364
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_001_lilies_above_water.mesh.260421070",
+    "bytes": 212752
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_001_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 5818
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_002.mesh.260421070",
+    "bytes": 1718624
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_002_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 5810
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_003.mesh.260421070",
+    "bytes": 1766096
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_003_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 8730
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_004_lilies_above_water.mesh.260421070",
+    "bytes": 621136
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_004_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 14584
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_005.mesh.260421070",
+    "bytes": 1192032
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_005_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 8708
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_006_lilies_above_water.mesh.260421070",
+    "bytes": 1217280
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_006_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 11690
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_007_lilies_above_water.mesh.260421070",
+    "bytes": 621408
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_007_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 23364
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_008_lilies_above_water.mesh.260421070",
+    "bytes": 129888
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_008_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 5818
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_009.mesh.260421070",
+    "bytes": 1718624
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_009_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 5810
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_010.mesh.260421070",
+    "bytes": 1766096
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_010_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 8730
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_011_lilies_above_water.mesh.260421070",
+    "bytes": 338000
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_011_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 17490
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_012.mesh.260421070",
+    "bytes": 1173504
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_012_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 5810
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_013_lilies_above_water.mesh.260421070",
+    "bytes": 1387136
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_013_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 11670
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_014_lilies_above_water.mesh.260421070",
+    "bytes": 226800
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_plants_4_detail_014_texture_detail_clear_foliage.mdf2.51",
+    "bytes": 8738
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_portal_pedestal_pbr.mdf2.51",
+    "bytes": 5670
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_portal_pedestal_pbr.mesh.260421070",
+    "bytes": 13056
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_portal_ring_steady.mdf2.51",
+    "bytes": 5882
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_portal_ring_steady.mesh.260421070",
+    "bytes": 87344
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_ripple_detail_000.mdf2.51",
+    "bytes": 5584
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_ripple_detail_000.mesh.260421070",
+    "bytes": 624
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_ripple_detail_000_realistic_water.mdf2.51",
+    "bytes": 5932
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_saved_hulls_detail_000.mesh.260421070",
+    "bytes": 67104
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_saved_hulls_detail_000_planter_lightbar.mdf2.51",
+    "bytes": 8288
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_saved_hulls_detail_001.mesh.260421070",
+    "bytes": 67104
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_saved_hulls_detail_001_planter_lightbar.mdf2.51",
+    "bytes": 8288
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_stair_height_detail_000.mdf2.51",
+    "bytes": 11058
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_stair_height_detail_000.mesh.260421070",
+    "bytes": 474544
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_stair_height_detail_001.mdf2.51",
+    "bytes": 5548
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_stair_height_detail_001.mesh.260421070",
+    "bytes": 800032
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_stair_height_detail_001_replaced_rim.mesh.260421070",
+    "bytes": 800032
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_stair_height_detail_002.mdf2.51",
+    "bytes": 8440
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_stair_height_detail_002.mesh.260421070",
+    "bytes": 16464
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_stair_seams_complete_detail_000.mdf2.51",
+    "bytes": 5548
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_stair_seams_complete_detail_000.mesh.260421070",
+    "bytes": 156368
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_stair_seams_complete_detail_001.mdf2.51",
+    "bytes": 5548
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_stair_seams_complete_detail_001.mesh.260421070",
+    "bytes": 503792
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_000.mdf2.51",
+    "bytes": 14670
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_000_aligned_stairs_without_emblem.mesh.260421070",
+    "bytes": 614800
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_000_texture_detail_stair_pbr_planter_lightbar.mdf2.51",
+    "bytes": 15096
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_000_without_emblem.mesh.260421070",
+    "bytes": 614800
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_001_aligned_stairs_saved_level.mesh.260421070",
+    "bytes": 389888
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_001_rune_pulse_aligned_stairs_saved_level.mesh.260421070",
+    "bytes": 389888
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_001_rune_pulse_texture_detail.mdf2.51",
+    "bytes": 20436
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_001_texture_detail.mdf2.51",
+    "bytes": 20428
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_002.mdf2.51",
+    "bytes": 8086
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_002.mesh.260421070",
+    "bytes": 321712
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_002_saved_level.mesh.260421070",
+    "bytes": 321712
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_002_texture_detail.mdf2.51",
+    "bytes": 8288
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_003.mdf2.51",
+    "bytes": 8086
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_003_saved_level_without_biglights13.mesh.260421070",
+    "bytes": 580592
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_003_texture_detail.mdf2.51",
+    "bytes": 8288
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_003_without_biglights13.mesh.260421070",
+    "bytes": 580592
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_004.mdf2.51",
+    "bytes": 15716
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_004.mesh.260421070",
+    "bytes": 314368
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_004_aligned_stairs_saved_level.mesh.260421070",
+    "bytes": 314368
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_004_texture_detail_stair_pbr.mdf2.51",
+    "bytes": 16142
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_005_aligned_stairs_saved_level.mesh.260421070",
+    "bytes": 427440
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_005_rune_pulse_aligned_stairs_saved_level.mesh.260421070",
+    "bytes": 427440
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_005_rune_pulse_texture_detail.mdf2.51",
+    "bytes": 19152
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_005_texture_detail.mdf2.51",
+    "bytes": 19144
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_006.mdf2.51",
+    "bytes": 8086
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_006.mesh.260421070",
+    "bytes": 321712
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_006_saved_level.mesh.260421070",
+    "bytes": 321712
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_006_texture_detail.mdf2.51",
+    "bytes": 8288
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_007.mdf2.51",
+    "bytes": 8086
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_007.mesh.260421070",
+    "bytes": 632368
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_007_saved_level.mesh.260421070",
+    "bytes": 632368
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_007_texture_detail.mdf2.51",
+    "bytes": 8288
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_008_aligned_stairs_saved_level.mesh.260421070",
+    "bytes": 317632
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_008_rune_pulse_aligned_stairs_saved_level.mesh.260421070",
+    "bytes": 317632
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_008_rune_pulse_texture_detail.mdf2.51",
+    "bytes": 17526
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_008_texture_detail.mdf2.51",
+    "bytes": 17518
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_009_aligned_stairs_saved_level.mesh.260421070",
+    "bytes": 112608
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_009_rune_pulse_aligned_stairs_saved_level.mesh.260421070",
+    "bytes": 112608
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_009_rune_pulse_texture_detail_stair_pbr.mdf2.51",
+    "bytes": 19356
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_009_texture_detail_stair_pbr.mdf2.51",
+    "bytes": 19348
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_010_birthstones_without_emblem.mesh.260421070",
+    "bytes": 260816
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_010_rune_pulse_birthstones_without_emblem.mesh.260421070",
+    "bytes": 260816
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_010_rune_pulse_texture_detail_stair_pbr_champagne_bronze_birthstone_mosaic.mdf2.51",
+    "bytes": 15428
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_static_detail_010_texture_detail_stair_pbr_champagne_bronze_birthstone_mosaic.mdf2.51",
+    "bytes": 15420
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_upper_floor_detail_000.mdf2.51",
+    "bytes": 8458
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_upper_floor_detail_000.mesh.260421070",
+    "bytes": 2992
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_water_detail_000.mesh.260421070",
+    "bytes": 3696
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_water_detail_000_realistic_water.mdf2.51",
+    "bytes": 5848
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_water_detail_001.mesh.260421070",
+    "bytes": 1504
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_water_detail_001_realistic_water.mdf2.51",
+    "bytes": 5848
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_water_detail_002.mesh.260421070",
+    "bytes": 2672
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/spaceship_water_detail_002_realistic_water.mdf2.51",
+    "bytes": 5848
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/albedo_0001.tex.251211553",
+    "bytes": 1880
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/albedo_0004.tex.251211553",
+    "bytes": 5603288
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/albedo_0005.tex.251211553",
+    "bytes": 5603288
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/albedo_0006.tex.251211553",
+    "bytes": 5603288
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/albedo_0007.tex.251211553",
+    "bytes": 5603288
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/albedo_0008.tex.251211553",
+    "bytes": 5603288
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/albedo_0009.tex.251211553",
+    "bytes": 5603288
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/albedo_0011.tex.251211553",
+    "bytes": 5603288
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/albedo_0012.tex.251211553",
+    "bytes": 5603288
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/albedo_0013.tex.251211553",
+    "bytes": 5603288
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/albedo_0016_mask_hd_solid_mips.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/albedo_0017_mask_hd_solid_mips.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/albedo_0018_mask_hd_solid_mips.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/albedo_0019_mask_hd_solid_mips.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/albedo_0020_mask_hd_solid_mips.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/albedo_0021_mask_hd_solid_mips.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/albedo_0022_mask_hd_solid_mips.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/albedo_0023_mask_hd_solid_mips.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/albedo_0024_mask_hd_solid_mips.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/albedo_0025_mask_hd_solid_mips.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/albedo_0026_mask_hd_solid_mips.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/albedo_0027_mask_hd_solid_mips.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/mi_amaryllis_sgzkv_4k_normalroughness_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/mi_arrowhead_plant_sjsmd_4k_normalroughness_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/mi_bird_of_paradise_wfypeifha_4k_normalroughness_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/mi_cat_palm_tjejafeia_4k_normalroughness_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/mi_dragon_tree_siumt_4k_normalroughness_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/mi_inchplant_ubolffeia_4k_normalroughness_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/mi_lily_of_the_valley_tkehfifia_4k_normalroughness_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/mi_money_plant_uchmfdyia_4k_normalroughness_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/mi_rembrandt_water_lily_uc2kajgia_4k_normalroughness_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/mi_spotted_dumbcane_sjbmg_4k_normalroughness_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/mi_taro_sjli7_4k_normalroughness_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/mi_variegated_croton_shfof_4k_normalroughness_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_christmas_runes.tex.251211553",
+    "bytes": 5603288
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_crystal_emblems_color.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_crystal_emblems_emission.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_crystal_emblems_normalroughness.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_crystal_emblems_west_color.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_crystal_emblems_west_emission.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_emblem_birthstone_mosaic_color.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_emblem_birthstone_mosaic_emission.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_emblem_birthstone_mosaic_normalroughness.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_landing_color.tex.251211553",
+    "bytes": 5595624
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_landing_normalroughness.tex.251211553",
+    "bytes": 5595624
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_leaf_color_0016_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_leaf_color_0017_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_leaf_color_0018_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_leaf_color_0019_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_leaf_color_0020_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_leaf_color_0021_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_leaf_color_0022_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_leaf_color_0023_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_leaf_color_0024_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_leaf_color_0025_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_leaf_color_0026_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_leaf_color_0027_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_ocean_wake_mask.tex.251211553",
+    "bytes": 352712
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_palm_bark_normal.tex.251211553",
+    "bytes": 1401304
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_palm_leaf_color_hd.tex.251211553",
+    "bytes": 5595624
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_palm_leaf_mask_hd_solid_mips.tex.251211553",
+    "bytes": 5595624
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_portal_fixture_emission.tex.251211553",
+    "bytes": 5595624
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_portal_wheel_source_color.tex.251211553",
+    "bytes": 5595624
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_portal_wheel_source_normalroughness.tex.251211553",
+    "bytes": 5595624
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_realistic_water_color.tex.251211553",
+    "bytes": 5595624
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_realistic_water_contact.tex.251211553",
+    "bytes": 5595624
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_realistic_water_normal.tex.251211553",
+    "bytes": 5595624
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_ripple_mask.tex.251211553",
+    "bytes": 360376
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_rune_pulse_emissive.tex.251211553",
+    "bytes": 44564584
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_scrolling_water_normal.tex.251211553",
+    "bytes": 1408968
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_steps_concrete_color.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_steps_concrete_normalroughness.tex.251211553",
+    "bytes": 5595624
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_steps_gold_normalroughness.tex.251211553",
+    "bytes": 5595624
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_steps_steel_color.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_steps_steel_normalroughness.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_surface_0004_color_hd.tex.251211553",
+    "bytes": 5595624
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_surface_0004_normal_hd.tex.251211553",
+    "bytes": 352712
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_surface_0006_color_hd.tex.251211553",
+    "bytes": 5595624
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_surface_0011_normal_hd.tex.251211553",
+    "bytes": 1401304
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_surface_0012_normal_hd.tex.251211553",
+    "bytes": 1401304
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_surface_0015_color_hd.tex.251211553",
+    "bytes": 5595624
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_surface_0015_normal_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_tiled_floor_color_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_tiled_floor_normalroughness_hd.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_upper_floor_slate_color.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship/textures/spaceship_upper_floor_slate_normalroughness.tex.251211553",
+    "bytes": 22372856
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship_blue_deck/myproject2_spaceship_blue_deck-floor-terrain.mcol.29030",
+    "bytes": 7131038,
+    "archive": "pak_mods/ConceptZones_myproject2_spaceship_blue_deck_Floor.pak"
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship_blue_deck/myproject2_spaceship_blue_deck-floor.coco.11",
+    "bytes": 414,
+    "archive": "pak_mods/ConceptZones_myproject2_spaceship_blue_deck_Floor.pak"
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship_blue_deck/myproject2_spaceship_blue_deck-floor.pfb.18",
+    "bytes": 754,
+    "archive": "pak_mods/ConceptZones_myproject2_spaceship_blue_deck_Floor.pak"
+  },
+  {
+    "path": "natives/stm/concept_zones/myproject2_spaceship_blue_deck/myproject2_spaceship_blue_deck.mcol.29030",
+    "bytes": 7131038
+  },
+  {
+    "path": "natives/stm/vfx/effects/concept_zones/spaceship_rex_planter_neutral.efx.5965310",
+    "bytes": 6089
+  },
+  {
+    "path": "natives/stm/vfx/effects/ddon_reborn/rex_fire_cage_dark_gray_outer_4.efx.5965310",
+    "bytes": 6089,
+    "archive": "pak_mods/DDON_Reborn_Rex_Elementa_Probe.pak"
+  },
+  {
+    "path": "natives/stm/vfx/material/primitivemesh/rg_primmesh_simplification_000_02.mdf2.51",
+    "bytes": 3664,
+    "archive": "pak_mods/DDON_Reborn_Rex_Elementa_Probe.pak"
+  },
+  {
+    "path": "natives/stm/vfx/mesh/simple/rx_placed_000_00.mesh.260421070",
+    "bytes": 1018688,
+    "archive": "pak_mods/DDON_Reborn_Rex_Elementa_Probe.pak"
+  },
+  {
+    "path": "pak_mods/ConceptZones_myproject2_spaceship_blue_deck_Floor.pak",
+    "bytes": 7132758
   }
 ]

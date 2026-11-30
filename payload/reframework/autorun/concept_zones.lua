@@ -1,6 +1,12 @@
 local manifest = json.load_file("concept_zones/manifest.json")
 if not manifest then return end
 local collision = require("ConceptZones/collision")
+local spaceship_arena = require("ConceptZones/spaceship_arena")
+local spaceship_traversal = require("ConceptZones/spaceship_traversal")
+local spaceship_deck = require("ConceptZones/spaceship_deck_boundary")
+local spaceship_rex
+local foliage_brush = require("ConceptZones/spaceship_foliage_brush")
+local spaceship_stairs = require("ConceptZones/spaceship_stair_lighting")
 local RECOVERY = "concept_zones/return.json"
 local PLACEMENT = "concept_zones/placement.json"
 local WATER_SETTINGS = "concept_zones/water.json"
@@ -14,6 +20,11 @@ local CARRIER_ID = 115
 local MESH_COMPONENT = sdk.typeof("via.render.Mesh")
 local COMPOSITE_COMPONENT = sdk.typeof("via.physics.CompositeColliderSet")
 local IDENTITY = Quaternion.identity()
+local QUATERNION_W_FIRST = math.abs(Quaternion.new(1, 0, 0, 0).w) > 0.5
+local function rotation_xyzw(x, y, z, w)
+    if QUATERNION_W_FIRST then return Quaternion.new(w, x, y, z) end
+    return Quaternion.new(x, y, z, w)
+end
 local CHUNK_TIMEOUT = 20
 local WATER_ANIMATION_INTERVAL = 1 / 30
 local water_atlases = {}
@@ -88,7 +99,14 @@ local function save_load_report(force)
     local report = {
         version = 1, time = now, map = run.entry.map, zone = run.entry.name, phase = run.phase,
         map_origin_dd2 = run.base, water_style = run.water_style, world_clearance = run.isolation,
-        samples = run.placements, manual_samples = run.manual_samples,
+        samples = run.placements, manual_samples = run.manual_samples, local_lighting = run.local_lighting,
+        planter_water = run.planter_water and {ripple_count = run.planter_water.ripple_count,
+            contacts = run.planter_water.contacts, active_pool = run.planter_water.active_pool,
+            pools = #run.planter_water.pools},
+        upper_arena = run.arena and {boss_active = run.arena.boss ~= nil,
+            floor_y = run.arena.layout.floor_y, ceiling = run.arena.ceiling,
+            protected_landings = run.traversal.prevented_fall_damage or 0},
+        rex_orbs = run.rex_status,
         source_mesh_placements = run.map.source_mesh_placements,
         render_item_count = run.part_count, items = items, error = run.load_error,
         foliage = foliage and {
@@ -112,6 +130,8 @@ local function save_load_report(force)
 end
 
 local function draw_render_model(model, visible)
+    local bounds = run and run.part_bounds[model.part]
+    if bounds and bounds.ripple_slot then visible = visible and model.ripple_active == true end
     model.object:set_DrawSelf(visible)
     if model.renderer_object and model.renderer_object ~= model.object then
         model.renderer_object:set_DrawSelf(visible)
@@ -138,6 +158,13 @@ end
 local function close()
     if not run then return end
     save_load_report(true)
+    for _, lights in ipairs(run.local_lights or {}) do destroy_pillar_lights(lights) end
+    if run.rune_lights then destroy_pillar_lights(run.rune_lights) end
+    spaceship_stairs.clear(run.stair_lighting, destroy_pillar_lights)
+    for _, orb in ipairs(run.rex_orbs) do
+        pcall(spaceship_rex.stop, orb)
+        destroy_pillar_lights(orb)
+    end
     if run.floor_object and run.floor_object:get_Valid() then
         pcall(function() run.floor_object:destroy(run.floor_object) end)
     end
@@ -149,9 +176,11 @@ local function close()
     run = nil
 end
 
+local WARP_LIFT = 0.12
+
 local function warp(player, transform, scene, destination)
     local local_position = world(scene, destination)
-    local position = Vector3f.new(local_position.x, local_position.y + 0.12, local_position.z)
+    local position = Vector3f.new(local_position.x, local_position.y + WARP_LIFT, local_position.z)
     local field = sdk.find_type_definition("app.CharacterWarpOption"):get_field("ResetPosRotContext")
     local option = assert(field and field:get_data(nil), "DD2's character warp option is unavailable.")
     player:call("warp(via.vec3, via.Quaternion, app.CharacterWarpOption)", position, transform:get_Rotation(), option)
@@ -210,14 +239,32 @@ local function open_render_resources(part, character, position)
     return model
 end
 
-local function model_position(model, scene)
+local function model_origin(model)
+    local bounds = run.part_bounds[model.part]
+    local p = (model.character and model.character.position)
+        or (bounds and bounds.palm_canopy and bounds.palm_canopy.position)
+        or (bounds and (bounds.planter_anchor or bounds.render_anchor))
     local origin = run.base
-    local p = model.character and model.character.position
-    if p then origin = point(origin.x + p[1], origin.y + p[2], origin.z + p[3]) end
-    return world(scene, origin)
+    return p and point(origin.x + p[1], origin.y + p[2], origin.z + p[3]) or origin
+end
+
+local function model_position(model, scene)
+    return world(scene, model_origin(model))
+end
+
+local function carrier_position(model)
+    local bounds = run.part_bounds[model.part]
+    local anchored = bounds and (bounds.planter_anchor or bounds.palm_canopy or bounds.render_anchor)
+    return universal(anchored and model_origin(model) or run.base)
 end
 
 local function character_motion(model)
+    if model.character.track then
+        model.portal_track = assert(run.portal_tracks and run.portal_tracks[model.character.track],
+            "Missing source portal motion track.")
+        run.loop_models[#run.loop_models + 1] = model
+        return
+    end
     local path = model.character.motion
     if not path then return end
     local renderer = model.renderer_object
@@ -238,6 +285,10 @@ local function character_motion(model)
     layer:call("changeMotion(System.UInt32, System.UInt32, System.Single, System.Single, via.motion.InterpolationMode, via.motion.InterpolationCurve)",
         bank_id, model.character.clip, 0.0, 0.0, 1, 1)
     model.motion_holder, model.motion_bank = resource, bank
+    if model.character.loop then
+        model.loop_layer, model.loop_bank = layer, bank_id
+        run.loop_models[#run.loop_models + 1] = model
+    end
     log.info("[Concept Zones] Requested character animation " .. model.character.name)
 end
 
@@ -278,7 +329,7 @@ local function bind_carrier(model, scene)
     local anchor = model_position(model, scene)
     model.transform:set_Position(Vector3f.new(anchor.x, anchor.y, anchor.z))
     local rotation = model.character and model.character.rotation
-    model.transform:set_Rotation(rotation and Quaternion.new(table.unpack(rotation)) or IDENTITY)
+    model.transform:set_Rotation(rotation and rotation_xyzw(table.unpack(rotation)) or IDENTITY)
     local scale = model.character and model.character.scale
     model.transform:set_LocalScale(scale and Vector3f.new(table.unpack(scale)) or Vector3f.new(1, 1, 1))
     log.info("[Concept Zones] Attaching render part to stock prefab " .. model.part)
@@ -299,16 +350,20 @@ local function position_models(scene)
     if prior and prior.x == p.x and prior.y == p.y and prior.z == p.z then return end
     local v = Vector3f.new(p.x, p.y, p.z)
     for _, model in ipairs(run.models) do
-        if model.transform then
-            if model.character then
+        local bounds = run.part_bounds[model.part]
+        if model.transform and not model.portal_track and not (bounds and bounds.ripple_slot) then
+            if model.character or (bounds and (bounds.planter_anchor or bounds.palm_canopy or bounds.render_anchor)) then
                 local position = model_position(model, scene)
                 model.transform:set_Position(Vector3f.new(position.x, position.y, position.z))
             else
                 model.transform:set_Position(v)
             end
         end
-        if model.pillar_lights then position_pillar_lights(model, p) end
+        if model.pillar_lights and not model.portal_track then position_pillar_lights(model, p) end
     end
+    for _, lights in ipairs(run.local_lights or {}) do position_pillar_lights(lights, p) end
+    if run.rune_lights then position_pillar_lights(run.rune_lights, p) end
+    spaceship_stairs.reposition(run.stair_lighting, p, position_pillar_lights)
     run.model_origin = point(p.x, p.y, p.z)
 end
 
@@ -465,12 +520,21 @@ local function begin(entry, player, scene, transform)
         phase = "floor", placements = {}, manual_samples = {}, part_bounds = {},
         material_waiters = {}, geometry_count = 0,
         water_animation_models = {}, water_animation_time = 0,
+        loop_models = {}, rex_orbs = {}, rex_status = {},
     }
     run.collider = collision.open("$natives/stm/" .. map.collision)
     local floor = collision.floor(run.collider, entry.x, entry.z, entry.y - 0.2, entry.y + 0.2)
     assert(floor, "The selected zone entry has no verified footing.")
     run.foot = point(entry.x, floor, entry.z)
     run.base = point(origin.x - entry.x, origin.y, origin.z - entry.z)
+    if entry.map == "myproject2_spaceship" then
+        local layout = assert(json.load_file("concept_zones/spaceship_upper_arena.json"), "Missing Upper Floor arena geometry")
+        run.arena = spaceship_arena.new(layout)
+        run.traversal = spaceship_traversal.new(player)
+        if map.deck_boundary then
+            run.deck_boundary = spaceship_deck.validate(json.load_file(map.deck_boundary))
+        end
+    end
     run.queue = {}
     for _, part in ipairs(map.parts) do
         if type(part) == "string" then
@@ -486,6 +550,22 @@ local function begin(entry, player, scene, transform)
         for _, model in ipairs(CHARACTER_MANIFEST.models) do
             run.queue[#run.queue + 1] = {path = model.path, character = model}
         end
+    end
+    for _, portal in ipairs(map.portal_models or {}) do
+        run.queue[#run.queue + 1] = {path = portal.path, character = portal}
+    end
+    if map.portal_tracks then
+        run.portal_tracks = assert(json.load_file(map.portal_tracks), "Missing Spaceship portal motion tracks")
+    end
+    if map.portal_lighting then
+        run.portal_lighting = json.load_file(map.portal_lighting)
+    end
+    if map.planter_water then
+        local water = require("ConceptZones/spaceship_ocean")
+        local layout = assert(json.load_file(map.planter_water), "Missing Spaceship planter water layout")
+        run.planter_water_api, run.planter_water = water, water.new(layout.pools, layout.ripple_slots)
+        run.water_contacts = require("ConceptZones/spaceship_water_contacts")
+        run.planter_models, run.palm_motion, run.ripple_renderers = {}, {}, {}
     end
     run.part_count = #run.queue
     if map.foliage and map.foliage.stream_layout then
@@ -651,9 +731,24 @@ local function walk(scene, player, transform)
     end
     local x, z = actual.x - run.base.x, actual.z - run.base.z
     local y = actual.y - run.base.y
+    if run.deck_boundary then
+        -- Native edge faces stop ordinary movement. Direct position changes can skip that sweep.
+        local px, py, pz = spaceship_deck.correction(run.deck_boundary, x, y, z, WARP_LIFT)
+        if px then
+            warp(player, transform, scene, to_world(point(px, py, pz)))
+            return
+        end
+    end
     local now = os.clock()
     local safe = run.last_ground
-    if player:get_IsGround() then
+    local grounded = player:get_IsGround()
+    local protected_drop = false
+    if run.traversal then
+        local eligible = grounded and spaceship_arena.can_launch(run.arena, x, y, z)
+            and collision.floor(run.collider, x, z, y - 0.35, y + 0.25) ~= nil
+        protected_drop = spaceship_traversal.update(run.traversal, now, grounded, eligible)
+    end
+    if grounded then
         run.fall_reported = false
         run.recovery_until = nil
         if now >= (run.next_checkpoint or 0) then
@@ -669,7 +764,14 @@ local function walk(scene, player, transform)
             log.info(("[Concept Zones] Fall in %s at map coordinates x=%.2f y=%.2f z=%.2f. Floor above: %s."):format(
                 run.entry.name, x, y, z, floor and ("%.2f"):format(floor) or "none"))
         end
-        if actual.y < safe.y - 3.5 and not collision.floor(run.collider, x, z, y - 2, y + 0.12) then
+        if actual.y < safe.y - 3.5 then
+            if collision.floor(run.collider, x, z, y - 2, y + 0.12) then return end
+            if protected_drop then
+                local lower_deck, tolerance = run.foot.y, 0.45
+                local ceiling = math.min(y + 0.12, lower_deck + tolerance)
+                if ceiling >= lower_deck - tolerance
+                    and collision.floor(run.collider, x, z, lower_deck - tolerance, ceiling) then return end
+            end
             if run.recovery_until then
                 if now < run.recovery_until then return end
                 return_ground(player, transform, scene, run.ground)
@@ -715,6 +817,13 @@ local function water_atlas(name)
             for index, offset in ipairs(atlas.offsets) do
                 atlas.frames[index] = Vector4f.new(atlas.scale[1], atlas.scale[2], offset[1], offset[2])
             end
+            if atlas.crest_offsets then
+                assert(#atlas.crest_offsets == #atlas.offsets, "Water crest animation is out of sync")
+                atlas.crest_frames = {}
+                for index, offset in ipairs(atlas.crest_offsets) do
+                    atlas.crest_frames[index] = Vector4f.new(atlas.scale[1], atlas.scale[2], offset[1], offset[2])
+                end
+            end
         end
         water_atlases[name] = atlas
     end
@@ -729,18 +838,23 @@ local function bind_water_animation(model, expected_slots)
         local atlas_name = expected_slots[name]
         if atlas_name then
             local atlas = water_atlas(atlas_name)
-            local variables, found = {}, {}
+            local variables, found, rune_rate = {}, {}, nil
             local required = {}
             if atlas.offset_parameters then
                 for axis, parameter in ipairs(atlas.offset_parameters) do
                     required[parameter] = axis
                 end
+            elseif atlas.vector_parameter then
+                required[atlas.vector_parameter] = true
             else
                 required.UvScaleOffset_Map1 = true
-                if atlas.channels.emissive then required.EmissionMap_ScaleOffset = true end
+                if atlas.channels.emissive then
+                    required.EmissionMap_ScaleOffset = atlas.crest_frames and "crest" or true
+                end
             end
             for variable = 0, component:getMaterialVariableNum(slot) - 1 do
                 local parameter = component:getMaterialVariableName(slot, variable)
+                if atlas.kind == "runes" and parameter == "Emission_Rate" then rune_rate = variable end
                 if required[parameter] then
                     variables[#variables + 1] = {index = variable, axis = required[parameter]}
                     found[parameter] = true
@@ -749,7 +863,8 @@ local function bind_water_animation(model, expected_slots)
             for parameter in pairs(required) do
                 assert(found[parameter], "Missing " .. parameter .. " on " .. name)
             end
-            bindings[#bindings + 1] = {slot = slot, variables = variables, atlas = atlas, frame = 1}
+            bindings[#bindings + 1] = {slot = slot, variables = variables, atlas = atlas, frame = 1,
+                rune_rate = rune_rate}
             bound_slots[name] = atlas_name
         end
     end
@@ -768,10 +883,15 @@ local function add_pillar_lighting(model, glow)
     local color = Vector3f.new(table.unpack(glow.color))
     local origin = world(run.scene, run.base)
     model.pillar_lights = {}
+    model.light_color = glow.color
+    model.light_day_color = glow.day_color
+    model.light_day_multiplier = glow.day_multiplier
+    model.light_night_multiplier = glow.night_multiplier
     for index, position in ipairs(glow.lights) do
         local object = assert(create_object:call(nil, "Concept " .. glow.actor .. " glow " .. index, 0),
             "DD2 could not create a glow object"):add_ref()
-        model.pillar_lights[#model.pillar_lights + 1] = {object = object, position = position}
+        local record = {object = object, position = position}
+        model.pillar_lights[#model.pillar_lights + 1] = record
         object:call(".ctor")
         object:get_Transform():set_Position(Vector3f.new(origin.x + position.x, origin.y + position.y, origin.z + position.z))
         local light = assert(object:call("createComponent(System.Type)", point_light), "DD2 could not create a glow light")
@@ -781,6 +901,7 @@ local function add_pillar_lighting(model, glow)
         light:call("set_ReferenceEffectiveRange", glow.range_m)
         light:call("set_Color", color)
         light:call("set_Intensity", glow.intensity)
+        record.component, record.intensity = light, glow.intensity
     end
 end
 
@@ -796,6 +917,189 @@ local function enable_pillar_lighting(model)
         destroy_pillar_lights(model)
         model.pillar_lighting = {state = "failed", actor = glow.actor, error = tostring(err)}
         log.error("[Concept Zones] Local glow lighting failed for " .. glow.actor .. " | " .. tostring(err))
+    end
+end
+
+local function enable_zone_lighting()
+    local path = run.map.local_lighting
+    if not path then return end
+    local groups = json.load_file(path)
+    if not groups then
+        run.local_lighting = {state = "failed", error = "Lighting layout could not be loaded."}
+        log.error("[Concept Zones] Could not load " .. path)
+        return
+    end
+    run.local_lights = {}
+    local count = 0
+    local ok, err = pcall(function()
+        for _, group in ipairs(groups) do
+            local holder = {}
+            run.local_lights[#run.local_lights + 1] = holder
+            add_pillar_lighting(holder, group)
+            count = count + #holder.pillar_lights
+        end
+    end)
+    if ok then
+        run.local_lighting = {state = "ready", lights = count}
+        log.info(("[Concept Zones] %s lighting ready (%d point lights)"):format(run.entry.name, count))
+    else
+        for _, lights in ipairs(run.local_lights) do destroy_pillar_lights(lights) end
+        run.local_lights = nil
+        run.local_lighting = {state = "failed", error = tostring(err)}
+        log.error("[Concept Zones] Zone lighting failed: " .. tostring(err))
+    end
+end
+
+local function spaceship_light_profile(hour)
+    local dusk = math.max(0, math.min(1, (hour - 18) / 2))
+    local dawn = math.max(0, math.min(1, (7 - hour) / 2))
+    local night = math.max(dusk, dawn)
+    local transition = night * night * (3 - 2 * night)
+    return 0.20 + 1.20 * transition, transition
+end
+
+local function update_spaceship_lighting()
+    if run.entry.map ~= "myproject2_spaceship" or not run.local_lights or run.lighting_clock_failed then return end
+    local now = os.clock()
+    if now < (run.next_lighting_update or 0) then return end
+    run.next_lighting_update = now + 0.5
+    local clock = sdk.get_managed_singleton("app.TimeManager")
+    if not clock then return end
+    local ok, err = pcall(function()
+        local hour, minute = clock:get_InGameHour(), clock:get_InGameMinute()
+        if type(hour) ~= "number" or type(minute) ~= "number" then return end
+        local time = (hour + minute / 60) % 24
+        local multiplier, night_mix = spaceship_light_profile(time)
+        local previous = run.local_lighting.multiplier
+        if previous == multiplier then return end
+        for _, holder in ipairs(run.local_lights) do
+            local rgb = holder.light_color
+            local day = holder.light_day_color
+            local red, green, blue = rgb[1] * 0.78, rgb[2] * 0.92, rgb[3]
+            if day then red, green, blue = day[1], day[2], day[3] end
+            local color = Vector3f.new(red + (rgb[1] - red) * night_mix,
+                green + (rgb[2] - green) * night_mix, blue + (rgb[3] - blue) * night_mix)
+            local strength = multiplier
+            if holder.light_day_multiplier and holder.light_night_multiplier then
+                strength = holder.light_day_multiplier
+                    + (holder.light_night_multiplier - holder.light_day_multiplier) * night_mix
+            end
+            for _, light in ipairs(holder.pillar_lights) do
+                light.component:call("set_Color", color)
+                light.component:call("set_Intensity", light.intensity * strength)
+            end
+        end
+        run.local_lighting.game_time = time
+        run.local_lighting.multiplier = multiplier
+        run.report_dirty = true
+    end)
+    if not ok then
+        run.lighting_clock_failed = true
+        run.local_lighting.clock_error = tostring(err)
+        run.report_dirty = true
+        log.error("[Concept Zones] Spaceship time-of-day lighting failed: " .. tostring(err))
+    end
+end
+
+local function update_stair_lighting(position)
+    if not run.stair_lighting then return end
+    local hour = run.local_lighting and run.local_lighting.game_time or 12
+    local _, night = spaceship_light_profile(hour)
+    local ok, reason = pcall(spaceship_stairs.update, run.stair_lighting, position, os.clock(), night,
+        add_pillar_lighting, destroy_pillar_lights)
+    if not ok then
+        spaceship_stairs.clear(run.stair_lighting, destroy_pillar_lights)
+        run.stair_lighting = nil
+        log.error("[Concept Zones] Spaceship stair lighting unavailable: " .. tostring(reason))
+    end
+end
+
+local function update_rex_orbs(scene)
+    if #run.rex_orbs == 0 then return end
+    local now = os.clock()
+    if now < (run.next_rex_update or 0) then return end
+    run.next_rex_update = now + 1 / 30
+    local hour = run.local_lighting and run.local_lighting.game_time or 12
+    local _, darkness = spaceship_light_profile(hour)
+    for i, orb in ipairs(run.rex_orbs) do
+        local ok, reason = pcall(function()
+            local x, y, z, w, r, g, b, hover, alpha, light_gain, scale = spaceship_rex.sample(orb, now, darkness)
+            local ax, ay, az = table.unpack(orb.spec.position)
+            local anchor = world(scene, to_world(point(ax, ay + hover, az)))
+            local position = Vector3f.new(anchor.x, anchor.y, anchor.z)
+            spaceship_rex.pose(orb, now, position, rotation_xyzw(x, y, z, w), scale, r, g, b, alpha)
+            local lamp = orb.pillar_lights and orb.pillar_lights[1]
+            if lamp then
+                lamp.object:get_Transform():set_Position(position)
+                lamp.component:call("set_Color", Vector3f.new(r, g, b))
+                lamp.component:call("set_Intensity", orb.handle and lamp.intensity * light_gain or 0)
+            end
+        end)
+        local status = ok and (orb.running and "running" or orb.handle and "opening" or "waiting") or "failed"
+        local error_message = (not ok and tostring(reason)) or orb.error
+        local previous = run.rex_status[i]
+        if not previous or previous.state ~= status or previous.error ~= error_message then
+            run.rex_status[i] = {actor = orb.spec.name, state = status, effect = orb.effect_path, error = error_message}
+            run.report_dirty = true
+            if error_message then log.error("[Concept Zones] " .. orb.spec.name .. " | " .. error_message) end
+        end
+    end
+end
+
+local function enable_rex_orbs()
+    local specs = run.map.rex_orbs
+    if not specs or #specs == 0 then return end
+    local ok, result = pcall(require, "ConceptZones/spaceship_rex_orbs")
+    if not ok then
+        local reason = tostring(result)
+        for i, spec in ipairs(specs) do
+            run.rex_status[i] = {actor = spec.name, state = "failed", error = reason}
+        end
+        log.error("[Concept Zones] Placed Rex orbs unavailable: " .. reason)
+        return
+    end
+    spaceship_rex = result
+    for _, spec in ipairs(specs) do
+        local orb = spaceship_rex.new(spec, os.clock(), os.time())
+        run.rex_orbs[#run.rex_orbs + 1] = orb
+        local lit, reason = pcall(add_pillar_lighting, orb, {actor = spec.name, color = {0.88, 0.65, 0.30},
+            intensity = spec.intensity, range_m = spec.range_m, lights = {point(table.unpack(spec.position))}})
+        if not lit then
+            destroy_pillar_lights(orb)
+            log.error("[Concept Zones] Rex orb lighting unavailable: " .. tostring(reason))
+        end
+    end
+end
+
+local function enable_rune_lighting()
+    local layout = run.map.rune_lighting
+    if not layout then return end
+    run.rune_lights = {}
+    local ok, reason = pcall(add_pillar_lighting, run.rune_lights, layout)
+    if not ok then
+        destroy_pillar_lights(run.rune_lights)
+        log.error("[Concept Zones] Rune lighting unavailable: " .. tostring(reason))
+    end
+end
+
+local function update_rune_lighting(player_position)
+    if not run.rune_lights then return end
+    local now = os.clock()
+    if now < (run.next_rune_light or 0) then return end
+    run.next_rune_light = now + 1 / 12
+    local hour = run.local_lighting and run.local_lighting.game_time or 12
+    local _, night = spaceship_light_profile(hour)
+    run.rune_strength = 3.1 - 0.8 * night
+    local t = run.water_animation_time * 2 * math.pi / 12.8
+    for _, lamp in ipairs(run.rune_lights.pillar_lights or {}) do
+        local position = lamp.position
+        local dx, dy, dz = player_position.x - position.x, player_position.y - position.y, player_position.z - position.z
+        local distance = math.sqrt(dx*dx + dy*dy + dz*dz)
+        local proximity = 1 - math.min(1, distance / 8)
+        local wave = 0.92 + 0.08 * math.cos(position.phase - 2 * t)
+        local color = 0.5 + 0.5 * math.cos(position.phase - t)
+        lamp.component:call("set_Color", Vector3f.new(0.78 + 0.22 * color, 0.86 - 0.12 * color, 0.47 + 0.10 * color))
+        lamp.component:call("set_Intensity", lamp.intensity * (0.61 + 0.39 * night) * wave * (0.80 + 0.20 * proximity))
     end
 end
 
@@ -815,6 +1119,11 @@ local function apply_water_frames(model, elapsed)
     local changed = false
     for _, binding in ipairs(model.water_animation_bindings) do
         local atlas = binding.atlas
+        if binding.rune_rate and run.rune_strength
+            and math.abs(run.rune_strength - (binding.last_rune_rate or 0)) >= 0.02 then
+            model.component:setMaterialFloat(binding.slot, binding.rune_rate, run.rune_strength)
+            binding.last_rune_rate = run.rune_strength
+        end
         local index = math.floor(elapsed * atlas.fps) % #atlas.frames + 1
         if binding.frame ~= index then
             for _, variable in ipairs(binding.variables) do
@@ -823,6 +1132,7 @@ local function apply_water_frames(model, elapsed)
                 if atlas.offset_parameters then
                     applied = model.component:setMaterialFloat(binding.slot, variable.index, frame[variable.axis])
                 else
+                    if variable.axis == "crest" then frame = atlas.crest_frames[index] end
                     applied = model.component:setMaterialFloat4(binding.slot, variable.index, frame)
                 end
                 assert(applied ~= false, "DD2 rejected water atlas UVs for slot " .. binding.slot)
@@ -851,10 +1161,324 @@ local function update_water_animation()
         elseif changed and model.water_animation.state == "bound" then
             model.water_animation.state = "running"
             run.report_dirty = true
-            log.info("[Concept Zones] Water atlas animation running: " .. model.part .. " | " .. model.material_path)
+            local kind = model.water_animation_bindings[1].atlas.kind == "runes" and "Rune" or "Water"
+            log.info("[Concept Zones] " .. kind .. " atlas animation running: " .. model.part .. " | " .. model.material_path)
             enable_pillar_lighting(model)
         end
     end
+end
+
+local function apply_wake_material(model, pulse, elapsed)
+    local binding = model.wake_material
+    if not binding then return end
+    local repeat_m = 3.5
+    local atlas = binding.atlas or water_atlas("spaceship_planter_current")
+    local index = math.floor(elapsed * atlas.fps) % #atlas.offsets + 1
+    local phase = atlas.offsets[index]
+    local u, v = pulse.width * 2 / repeat_m, pulse.length * 2 / repeat_m
+    local origin_u, origin_v = (pulse.x - pulse.width) / repeat_m, (pulse.z - pulse.length) / repeat_m
+    local offset_u, offset_v = (origin_u + phase[1]) % 1, (origin_v + phase[2]) % 1
+    local component, slot, variables = model.component, binding.slot, binding.variables
+    local ok, reason = pcall(function()
+        if binding.pbr then
+            local uv = Vector4f.new(u, v, offset_u, offset_v)
+            assert(component:setMaterialFloat4(slot, variables.UvScaleOffset_Map1, uv) ~= false)
+            local crest = uv
+            if atlas.crest_offsets then
+                local shift = atlas.crest_offsets[index]
+                crest = Vector4f.new(u, v, (origin_u + shift[1]) % 1, (origin_v + shift[2]) % 1)
+            end
+            assert(component:setMaterialFloat4(slot, variables.EmissionMap_ScaleOffset, crest) ~= false)
+            local reflection = atlas.wake_reflection
+            local emission = atlas.emissive_scale or 0.13
+            local glint = reflection and reflection.emission or 0.30
+            assert(component:setMaterialFloat(slot, variables.Emission_Rate, emission + glint * pulse.opacity) ~= false)
+            if reflection then
+                local specular = reflection.specular + reflection.boost * pulse.opacity
+                local alpha = 0.55 + 0.45 * math.min(1, pulse.opacity / 0.55)
+                assert(component:setMaterialFloat(slot, variables.SpecularReflectance, specular) ~= false)
+                assert(component:setMaterialFloat4(slot, variables.LevelPow_AlphaMap,
+                    Vector4f.new(0, alpha, 1, 0)) ~= false)
+            end
+        else
+            local values = {UVScale_U = u, UVScale_V = v, UVOfs_U = offset_u, UVOfs_V = offset_v,
+                Transparent = 0.64 * pulse.opacity}
+            for name, index in pairs(variables) do
+                assert(component:setMaterialFloat(slot, index, values[name]) ~= false)
+            end
+        end
+    end)
+    if not ok then
+        model.wake_material = nil
+        log.info("[Concept Zones] Wake material update failed for " .. model.part .. ": " .. tostring(reason))
+    end
+end
+
+local function planter_pivot_offset(x, z, pivot)
+    local dx, dz = pivot[1], pivot[2]
+    local cross = -2 * x * z
+    local w = math.sqrt(1 - x*x - z*z)
+    return 2*z*z*dx + cross*dz, 2*w*(x*dz - z*dx), 2*x*x*dz + cross*dx
+end
+
+local function update_planter_water(scene, player, transform)
+    local pond = run.planter_water
+    if not pond then return end
+    local now = os.clock()
+    if now < (run.next_planter_update or 0) then return end
+    run.next_planter_update = now + 1 / 24
+    local water = run.planter_water_api
+    local prior_pool, prior_count, prior_contacts = pond.active_pool, pond.ripple_count, pond.contacts
+    water.update(pond, now)
+    run.water_contacts.update(pond, water, scene, player, transform, now, map_position)
+    water.reflect(pond, now)
+    run.foliage_trace = foliage_brush.trace(run.foliage_trace, map_position(transform:get_UniversalPosition()), now)
+    for _, model in ipairs(run.planter_models) do
+        local plant = model.water_plant
+        local wave_x, wave_z = water.plant_motion(pond, plant, now, run.water_animation_time)
+        local offset_x, offset_y, offset_z = 0, 0, 0
+        if plant.float_pivot then
+            -- Keep lily pads at the waterline when the planting bed sways.
+            local scale = math.min(1, plant.float_max_tilt / math.max(math.abs(wave_x), math.abs(wave_z), 1e-9))
+            wave_x, wave_z = wave_x * scale, wave_z * scale
+            offset_x, offset_y, offset_z = planter_pivot_offset(wave_x, wave_z, plant.float_pivot)
+        end
+        local x, z = wave_x, wave_z
+        if plant.brush then
+            local bx, bz = foliage_brush.bend(plant.brush, run.foliage_trace, now, plant.hanging)
+            x, z = x + bx, z + bz
+            if plant.pivot and (bx ~= 0 or bz ~= 0 or plant.brushed) then
+                local dx, dy, dz = planter_pivot_offset(x, z, plant.pivot)
+                local wx, wy, wz = planter_pivot_offset(wave_x, wave_z, plant.pivot)
+                offset_x, offset_y, offset_z = offset_x + dx - wx, offset_y + dy - wy, offset_z + dz - wz
+                plant.brushed = true
+            end
+        end
+        if plant.float_pivot or plant.brushed then
+            local anchor = model_position(model, scene)
+            model.transform:set_Position(Vector3f.new(anchor.x + offset_x, anchor.y + offset_y, anchor.z + offset_z))
+            plant.brushed = x ~= wave_x or z ~= wave_z
+        end
+        model.transform:set_Rotation(rotation_xyzw(x, 0, z, math.sqrt(1 - x*x - z*z)))
+    end
+    if prior_pool ~= pond.active_pool or prior_count ~= pond.ripple_count or prior_contacts ~= pond.contacts then
+        run.report_dirty = true
+    end
+    for slot, model in pairs(run.ripple_renderers) do
+        local pulse = water.ripple(pond, slot, now)
+        if pulse then
+            local position = world(scene, to_world(pulse))
+            model.transform:set_Position(Vector3f.new(position.x, position.y, position.z))
+            model.transform:set_LocalScale(Vector3f.new(pulse.width, 1, pulse.length))
+            local half = pulse.yaw / 2
+            model.transform:set_Rotation(rotation_xyzw(0, math.sin(half), 0, math.cos(half)))
+            apply_wake_material(model, pulse, run.water_animation_time)
+        end
+        local active = pulse ~= nil
+        if model.ripple_active ~= active then
+            model.ripple_active = active
+            draw_render_model(model, active)
+        end
+    end
+end
+
+local function pose_portal_lights(model, origin, qx, qy, qz, qw)
+    if not model.pillar_lights then return end
+    local sx, sy, sz = table.unpack(model.character.scale)
+    for _, light in ipairs(model.pillar_lights) do
+        local p = light.position
+        local x, y, z = p.x * sx, p.y * sy, p.z * sz
+        -- Rotate the fixture's local position with the same quaternion as the portal mesh.
+        local tx, ty, tz = 2 * (qy * z - qz * y), 2 * (qz * x - qx * z), 2 * (qx * y - qy * x)
+        light.object:get_Transform():set_Position(Vector3f.new(
+            origin.x + x + qw * tx + qy * tz - qz * ty,
+            origin.y + y + qw * ty + qz * tx - qx * tz,
+            origin.z + z + qw * tz + qx * ty - qy * tx))
+    end
+    local hour = run.local_lighting and run.local_lighting.game_time or 12
+    local _, night = spaceship_light_profile(hour)
+    if model.portal_night == night then return end
+    model.portal_night = night
+    for _, light in ipairs(model.pillar_lights) do
+        light.component:call("set_Intensity", light.intensity * (0.28 + 0.72 * night))
+    end
+    if model.portal_emission then
+        local bind = model.portal_emission
+        local day, dark = table.unpack(run.portal_lighting.emission)
+        local ok, applied = pcall(function()
+            return model.component:setMaterialFloat(bind.slot, bind.index, day + (dark - day) * night)
+        end)
+        if not ok or applied == false then model.portal_emission = nil end
+    end
+end
+
+local function portal_pose(track, elapsed)
+    if track.pivot then
+        local angle = (elapsed % (2 * track.duration)) / track.duration * (2 * math.pi * track.direction)
+        local sine, cosine = math.sin(angle), math.cos(angle)
+        local cy, cz = table.unpack(track.pivot)
+        local x, y, z, qx, qy, qz, qw = table.unpack(track.start)
+        local sy, sz = y - cy, z - cz
+        local s, c = math.sin(angle * 0.5), math.cos(angle * 0.5)
+        return x, cy + cosine * sy - sine * sz, cz + sine * sy + cosine * sz,
+            c*qx + s*qw, c*qy - s*qz, c*qz + s*qy, c*qw - s*qx
+    end
+    local frame = (elapsed % track.duration) / track.duration * (#track.poses - 1)
+    local index = math.floor(frame) + 1
+    local mix = frame - math.floor(frame)
+    local a, b = track.poses[index], track.poses[index + 1]
+    local x = a[1] + (b[1] - a[1]) * mix
+    local y = a[2] + (b[2] - a[2]) * mix
+    local z = a[3] + (b[3] - a[3]) * mix
+    local qx = a[4] + (b[4] - a[4]) * mix
+    local qy = a[5] + (b[5] - a[5]) * mix
+    local qz = a[6] + (b[6] - a[6]) * mix
+    local qw = a[7] + (b[7] - a[7]) * mix
+    local length = math.sqrt(qx*qx + qy*qy + qz*qz + qw*qw)
+    return x, y, z, qx / length, qy / length, qz / length, qw / length
+end
+
+local function pose_portal(model, scene, elapsed)
+    local x, y, z, qx, qy, qz, qw = portal_pose(model.portal_track, elapsed)
+    local position = world(scene, to_world(point(x, y, z)))
+    model.transform:set_Position(Vector3f.new(position.x, position.y, position.z))
+    model.transform:set_Rotation(rotation_xyzw(qx, qy, qz, qw))
+    if model.pillar_lights then
+        local ok, reason = pcall(pose_portal_lights, model, position, qx, qy, qz, qw)
+        if not ok then
+            if not model.pillar_lighting then error(reason) end
+            destroy_pillar_lights(model)
+            model.pillar_lighting = {state = "failed", actor = model.character.name, error = tostring(reason)}
+            run.report_dirty = true
+            log.error("[Concept Zones] Moving ring lighting failed: " .. tostring(reason))
+        end
+    end
+end
+
+local function update_portal_loops(scene)
+    if #run.loop_models == 0 then return end
+    local now = os.clock()
+    run.portal_clock = run.portal_clock or now
+    local check_motion = now >= (run.next_motion_loop_check or 0)
+    if check_motion then run.next_motion_loop_check = now + 1 / 30 end
+    for i = #run.loop_models, 1, -1 do
+        local model = run.loop_models[i]
+        local ok, err = pcall(function()
+            if model.portal_track then
+                pose_portal(model, scene, now - run.portal_clock)
+                return
+            end
+            if not check_motion then return end
+            local layer = model.loop_layer
+            local finish = layer:get_EndFrame()
+            if finish > 1 and layer:get_Frame() >= finish - 0.2 then
+                layer:call("changeMotion(System.UInt32, System.UInt32, System.Single, System.Single, via.motion.InterpolationMode, via.motion.InterpolationCurve)",
+                    model.loop_bank, model.character.clip, 0.0, 0.0, 1, 1)
+            end
+        end)
+        if not ok then
+            table.remove(run.loop_models, i)
+            log.error("[Concept Zones] Portal loop failed: " .. tostring(err))
+        end
+    end
+end
+
+local function attach_planter_water(model, bounds)
+    local pond = run.planter_water
+    local water = run.planter_water_api
+    if bounds.palm_canopy then
+        local canopy = bounds.palm_canopy
+        local x, _, z = table.unpack(canopy.position)
+        local pool, clearance
+        for _, candidate in ipairs(pond.pools) do
+            if candidate.name == canopy.pool then
+                pool, clearance = water.locate(pond, point(x, candidate.y, z))
+                break
+            end
+        end
+        model.water_plant = {pool = pool, clearance = clearance, x = x, z = z, reach = 1.0, phase = x + z,
+            brush = foliage_brush.new(canopy.contacts, canopy.position, 0.071), hanging = true}
+        run.planter_models[#run.planter_models + 1] = model
+    elseif bounds.planter_anchor then
+        local x, y, z = table.unpack(bounds.planter_anchor)
+        local px, pz = (bounds.min_x + bounds.max_x) * 0.5, (bounds.min_z + bounds.max_z) * 0.5
+        local palm_group = bounds.name:match("^(spaceship_palms_%d+)_")
+        local pool, clearance
+        if not palm_group then
+            pool, clearance = water.locate(pond, point(px, y, pz))
+            if pool then x, z = px, pz end
+        end
+        if not pool then pool, clearance = water.locate(pond, point(x, y, z)) end
+        local plant = {pool = pool, clearance = clearance, x = x, z = z,
+            reach = palm_group and 2.25 or 0.7, phase = bounds.planter_phase or 0}
+        if palm_group then
+            run.palm_motion[palm_group] = run.palm_motion[palm_group] or plant
+            plant = run.palm_motion[palm_group]
+        end
+        if bounds.foliage_brush and #bounds.foliage_brush > 0 then
+            plant.brush = foliage_brush.new(bounds.foliage_brush, {0, 0, 0}, 0.048)
+            local sum_x, sum_z = 0, 0
+            for _, contact in ipairs(plant.brush.points) do
+                sum_x, sum_z = sum_x + contact.x, sum_z + contact.z
+            end
+            local count = #plant.brush.points
+            plant.pivot = {sum_x / count - bounds.planter_anchor[1], sum_z / count - bounds.planter_anchor[3]}
+        end
+        if bounds.lily_pad_bounds then
+            local lily = bounds.lily_pad_bounds
+            plant.float_pivot = {(lily.min_x + lily.max_x) * 0.5 - bounds.planter_anchor[1],
+                (lily.min_z + lily.max_z) * 0.5 - bounds.planter_anchor[3]}
+            plant.float_max_tilt = 0.016 / math.max(1, lily.max_x - lily.min_x + lily.max_z - lily.min_z)
+        end
+        model.water_plant = plant
+        run.planter_models[#run.planter_models + 1] = model
+    end
+    if bounds.ripple_slot then
+        run.ripple_renderers[bounds.ripple_slot] = model
+        local pbr = bounds.wake_atlas ~= nil or model.material_path:match("_ocean_visible%.mdf2$") ~= nil
+        if not pbr and not model.material_path:match("_ocean%.mdf2$") then return end
+        local names = pbr and {UvScaleOffset_Map1 = true, EmissionMap_ScaleOffset = true, Emission_Rate = true}
+            or {UVScale_U = true, UVScale_V = true, UVOfs_U = true, UVOfs_V = true, Transparent = true}
+        local expected = pbr and 3 or 5
+        local atlas = bounds.wake_atlas and water_atlas(bounds.wake_atlas)
+        if atlas and atlas.wake_reflection then
+            names.SpecularReflectance, names.LevelPow_AlphaMap = true, true
+            expected = expected + 2
+        end
+        local component = model.component
+        for slot = 0, component:get_MaterialNum() - 1 do
+            local variables, count = {}, 0
+            for index = 0, component:getMaterialVariableNum(slot) - 1 do
+                local name = component:getMaterialVariableName(slot, index)
+                if names[name] and not variables[name] then variables[name], count = index, count + 1 end
+            end
+            if count == expected then
+                model.wake_material = {slot = slot, variables = variables, pbr = pbr, atlas = atlas}
+                return
+            end
+        end
+        log.info("[Concept Zones] Wake UV or fade parameters unavailable for " .. model.part)
+    end
+end
+
+local function attach_portal_lighting(model)
+    local settings = run.portal_lighting
+    if not model.portal_track or not settings then return end
+    add_pillar_lighting(model, settings)
+    local component = model.component
+    for slot = 0, component:get_MaterialNum() - 1 do
+        if component:getMaterialName(slot) == settings.slot then
+            for index = 0, component:getMaterialVariableNum(slot) - 1 do
+                if component:getMaterialVariableName(slot, index) == "Emission_Rate" then
+                    model.portal_emission = {slot = slot, index = index}
+                    break
+                end
+            end
+        end
+    end
+    pose_portal(model, run.scene, os.clock() - (run.portal_clock or os.clock()))
+    model.pillar_lighting = {state = "ready", actor = model.character.name, lights = #model.pillar_lights}
+    log.info("[Concept Zones] Moving ring lighting ready: " .. model.character.name)
 end
 
 local function finish_material(model)
@@ -865,8 +1489,17 @@ local function finish_material(model)
         if not ok then
             log.error("[Concept Zones] Character animation unavailable: " .. model.character.name .. " | " .. tostring(err))
         end
+        if model.portal_track and run.portal_lighting then
+            local lit, reason = pcall(attach_portal_lighting, model)
+            if not lit then
+                destroy_pillar_lights(model)
+                model.pillar_lighting = {state = "failed", actor = model.character.name, error = tostring(reason)}
+                log.error("[Concept Zones] Moving ring lighting unavailable: " .. tostring(reason))
+            end
+        end
     end
     local bounds = run.part_bounds[model.part]
+    if run.planter_water and bounds then attach_planter_water(model, bounds) end
     if bounds and bounds.water_animations then
         local expected_slots = bounds.water_animations[model.material_path]
         if expected_slots then
@@ -914,7 +1547,7 @@ local function retry_material(model, now)
         deadline = now + CHUNK_TIMEOUT,
     }
     model.replacement = replacement
-    replacement.object = assert(run.prefab:call("instantiate(via.Position)", universal(run.base)),
+    replacement.object = assert(run.prefab:call("instantiate(via.Position)", carrier_position(replacement)),
         "Could not create the replacement renderer.")
     replacement.object:set_DrawSelf(false)
     model.material_state = "retrying"
@@ -982,7 +1615,7 @@ local function poll_pending_render(scene)
             return
         end
         log.info("[Concept Zones] Instantiating stock prefab for " .. model.part)
-        local carrier = assert(run.prefab:call("instantiate(via.Position)", universal(run.base)),
+        local carrier = assert(run.prefab:call("instantiate(via.Position)", carrier_position(model)),
             "Failed to instantiate the stock DD2 render carrier.")
         model.object = carrier
         carrier:set_DrawSelf(false)
@@ -1191,6 +1824,23 @@ local function tick()
     if run.phase == "landing" or run.phase == "walking" then
         if run.phase == "walking" then
             position_models(scene)
+            update_spaceship_lighting()
+            local position = map_position(transform:get_UniversalPosition())
+            update_rune_lighting(position)
+            update_stair_lighting(position)
+            update_rex_orbs(scene)
+            update_planter_water(scene, player, transform)
+            update_portal_loops(scene)
+            if run.arena then
+                local ok, err = pcall(spaceship_arena.update_boss, run.arena, os.clock(),
+                    map_position(transform:get_UniversalPosition()), map_position, function(boss, boss_transform, destination)
+                        warp(boss, boss_transform, scene, to_world(destination))
+                    end, action == "assign_arena_boss")
+                if not ok and err ~= run.arena.last_error then
+                    log.error("[Concept Zones] Spaceship boss boundary: " .. tostring(err))
+                    run.arena.last_error = err
+                end
+            end
             poll_materials(scene)
             stream_foliage(scene, transform)
             status = render_status()
@@ -1218,6 +1868,17 @@ local function tick()
     end
     position_models(scene)
     run.phase = "walking"
+    enable_zone_lighting()
+    enable_rune_lighting()
+    enable_rex_orbs()
+    if run.entry.map == "myproject2_spaceship" then
+        local layout = json.load_file("concept_zones/spaceship-stair-lighting.json")
+        if layout then
+            run.stair_lighting = spaceship_stairs.new(layout)
+            log.info(("[Concept Zones] Responsive lighting prepared for %d stair flights."):format(#layout))
+        end
+    end
+    update_spaceship_lighting()
     capture_placement("rendered", scene, player, transform)
     log.info("[Concept Zones] " .. run.entry.name .. " loaded. DD2 confirmed native footing.")
     status = render_status()
@@ -1243,6 +1904,13 @@ local function guard(callback)
     announce(tostring(err))
 end
 
+if not spaceship_traversal.install_hook(function()
+    if run and run.entered then return run.traversal end
+end) then log.error("[Concept Zones] The Spaceship fall damage hook is unavailable.") end
+spaceship_arena.install_combat_hook(function()
+    if run and run.phase == "walking" then return run.arena, map_position end
+end)
+
 re.on_application_entry("UpdateBehavior", function() guard(tick) end)
 re.on_script_reset(function()
     if run and run.entered then
@@ -1266,6 +1934,14 @@ re.on_draw_ui(function()
     if run then
         if imgui.button(run.entered and "Return to ground" or "Cancel load") then request = "leave" end
         if run.entered and imgui.button("Capture missing-mesh location") then request = "capture" end
+        if run.arena and run.phase == "walking" and run.nearby_position
+            and spaceship_arena.can_fight(run.arena, run.nearby_position) then
+            if run.arena.boss then
+                imgui.text("Upper Floor boss bound to the arena")
+            elseif imgui.button("Bind nearest enemy on Upper Floor as boss") then
+                request = "assign_arena_boss"
+            end
+        end
         if run.nearest_items and imgui.tree_node("Nearest render items") then
             local p = run.nearby_position
             imgui.text(("Map position (m): %.1f, %.1f, %.1f"):format(p.x, p.y, p.z))

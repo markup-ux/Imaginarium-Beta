@@ -267,14 +267,62 @@
     },
     {
       "path": "reframework/autorun/concept_zones.lua",
-      "bytes": 62898,
-      "sha256": "30615d8ad9c4693c57b72d4f72baa3981df93500111d203f44dc056ecad32a17",
+      "bytes": 95745,
+      "sha256": "7720ceca34261d0240392f2c65af0400f6ea42c0742d8dee19b35d97da2ca6ee",
       "distribution": "included overlay"
     },
     {
       "path": "reframework/autorun/ConceptZones/collision.lua",
       "bytes": 5012,
       "sha256": "44d7effdfdccd884b8b3dcdedfbfdc9d70b5f95c6473caf954eb009c7268b357",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/ConceptZones/spaceship_arena.lua",
+      "bytes": 7071,
+      "sha256": "a1e8c1f36dd10964f0a1da61d72dcbded904c823e7ef6efba5a735319c13de41",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/ConceptZones/spaceship_deck_boundary.lua",
+      "bytes": 1003,
+      "sha256": "46140fc33404d70b2f63d93ad0bbb81d5269b817d181cfd7ee958e05ef95e3b2",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/ConceptZones/spaceship_foliage_brush.lua",
+      "bytes": 3289,
+      "sha256": "065f9aeaf763b1dd54f99b5c63a57a69e6089d6434f2f1f2b9389650841080fb",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/ConceptZones/spaceship_ocean.lua",
+      "bytes": 11100,
+      "sha256": "2b2f8d1053384aef1151a1b6ca0a965f579ca49ec32a85e09152f2041245992c",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/ConceptZones/spaceship_rex_orbs.lua",
+      "bytes": 5303,
+      "sha256": "28b67281aa894d6a242af5c8008401d65edef6550a8d037cc7283f672488f2ef",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/ConceptZones/spaceship_stair_lighting.lua",
+      "bytes": 4043,
+      "sha256": "44c71214627c717df42babe2ec3802f6f390349831e97c4ed00a51a37aeac96a",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/ConceptZones/spaceship_traversal.lua",
+      "bytes": 1651,
+      "sha256": "231bb9ea7c6f3125ffc2731e603eca010bf6198e4dcf99e4ac37167967221633",
+      "distribution": "included overlay"
+    },
+    {
+      "path": "reframework/autorun/ConceptZones/spaceship_water_contacts.lua",
+      "bytes": 2992,
+      "sha256": "338ace0704076d223b5e560b4c632581fa1a4269a147902eacb2c3b0c8f2ccee",
       "distribution": "included overlay"
     },
     {

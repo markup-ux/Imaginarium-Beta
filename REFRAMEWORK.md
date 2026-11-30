@@ -8,7 +8,7 @@ Press **Insert** in DD2 to open REFramework. **Script Generated UI** is the home
 - **VocationAndSkillBuilder** manages custom vocation and skill packs. The included local packs are **Gravity Magic** and **Rimefist**. The bundled example in the upstream distribution is **Ember Swordsman (Default)**. Credit [Bloodragon](https://www.nexusmods.com/dragonsdogma2/mods/1917) for VSB and [_DragonCore](https://www.nexusmods.com/dragonsdogma2/mods/1916). Each test account generates its own VSB ranks and unlocks.
 - **Skill Creator** is a separate framework for creating and equipping custom skills and vocations through DD2's vocation system. Credit [Nickesponja](https://www.nexusmods.com/dragonsdogma2/mods/1337). The same author provides [_NickCore](https://www.nexusmods.com/dragonsdogma2/mods/1311), the shared input, motion, and spawn library.
 - **Nick's devtools** exposes position, time/weather, inventory, spawning, and animation tools. Use **Position tools** for coordinates and flight, **Time and weather tools** for visual comparisons, and the spawners in the test account. Credit [Nickesponja](https://www.nexusmods.com/dragonsdogma2/mods/1144).
-- **Concept Zones** enters Main, switches water styles on the next visit, and reports nearby meshes and material load status. Use **Return to ground** before closing the game.
+- **Concept Zones** enters Main or **MyProject2 — Spaceship**, switches water styles on the next visit, and reports nearby meshes and material load status. Use **Return to ground** before closing the game.
 - **Echo Anchors**, **Highwind Court**, **Ride Griffon Native Flight**, and **Magick Barrier Toggle** provide the corresponding travel, scene, flight, and barrier controls. Map, motion, and effect packs in the dependency inventory supply the associated resources.
 - **DDON Reborn and CoH probes** expose experimental flight, ice control, bard, geomancer, shield, and Rex animation/effect tests. Open the panel that matches the effect you want to test. Some effects rely on external game assets described in the dependency list.
 - **Twinned Keys** contains the manual key grant. It stays idle on startup and script reset.
@@ -45,7 +45,7 @@ Menu labels below are taken from the installed Lua when declared literally. Help
 - `coh_ice_blast.lua` — Standalone ice blast probe.
 - `coh_power_actions.lua` — Power action routing library.
 - `CombatTraining.lua` — Configure and spawn training enemies. UI labels include **Combat Training Arena**.
-- `concept_zones.lua` — Enter and leave Main and inspect map loading. UI labels include **Concept Zones**, **Nearest render items**, **Nearby water materials**.
+- `concept_zones.lua` — Enter and leave Main or Spaceship and inspect map loading. UI labels include **Concept Zones**, **Nearest render items**, **Nearby water materials**.
 - `cursor_live.lua` — Local developer bridge.
 - `CustomDifficulty.lua` — Difficulty, encounter, and economy settings.
 - `ddon_coh_direct_mesh_test.lua` — External effect mesh test. UI labels include **CoH Direct FX - reload status**.

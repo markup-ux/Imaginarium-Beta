@@ -1,11 +1,12 @@
 # Imaginarium Beta
 
-Imaginarium Beta is a Dragon’s Dogma 2 mod project for the Steam PC edition. The source release includes the Main map runtime, Scholar and current Skill Maker loadouts, original gameplay scripts, and portable settings. The dependency inventory records the remaining scripts, native plugins, and asset packs used in the reference installation.
+Imaginarium Beta is a Dragon’s Dogma 2 mod project for the Steam PC edition. The source release includes the Main and Spaceship map runtimes, Scholar and current Skill Maker loadouts, original gameplay scripts, and portable settings. The dependency inventory records the remaining scripts, native plugins, and asset packs used in the reference installation.
 
 ## Find your way around
 
 - **Scholar spells and controls.** Press **Insert** and open **Script Generated UI → Skill Maker → Skillsets**. Choose **Scholar** for the saved spellbook or **Imaginarium Current** for the reference loadout. Enable the adjacent controls **Load** checkbox before loading the skillset. See the [Scholar guide](SCHOLAR.md) for spell bindings and dependencies.
 - **Main map.** Open **Script Generated UI → Concept Zones → Main** from stable outdoor ground. Use **Return to ground** when leaving.
+- **Spaceship map.** With the Spaceship assets installed, open **Script Generated UI → Concept Zones → MyProject2 — Spaceship** from stable outdoor ground. The map includes the animated portal rings, interactive planters, and upper-floor arena. Use **Return to ground** when leaving.
 - **FX import.** Bring exported meshes, textures, and sound from another game into DD2. Homecoming’s Ice Control is the reference implementation tested in game. [General FX importer](tools/fx-import/README.md) · [Homecoming adapter and power catalog](tools/coh-ice-control/README.md)
 - **Other mods.** The [REFramework guide](REFRAMEWORK.md) lists the installed scripts, menu labels, plugin roles, and creator credits. The [reference profile](reframework-profile.json) records the installed files and checksums.
 - **Twinned Keys.** Reset Scripts grants zero keys by default. The **Twinned Keys** panel has a button for explicitly granting two to the current test character.
