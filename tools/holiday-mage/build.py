@@ -1,4 +1,4 @@
-"""Package the Holiday Mage texture aliases and the Sacred Arbor effects."""
+"""Package the Holiday Mage outfit, clear-candle lantern, and Sacred Arbor effects."""
 from __future__ import annotations
 
 import argparse
@@ -118,6 +118,19 @@ def verify_tree_pack(path):
     return len(effects)
 
 
+def verify_lantern_pack(path):
+    pak = Pak(path)
+    family = "character/_kit/_equipment/lantern/lantern_000/lantern_000"
+    mesh = pak.read(NATIVE + family + ".mesh.260421070")
+    if not mesh.startswith(b"MESH"):
+        raise ValueError("The clear-candle lantern mesh is invalid.")
+    for root in (NATIVE, NATIVE + "streaming/"):
+        for kind in ("albd", "nrmr", "atoc", "wpms"):
+            texture = pak.read(root + family + "_" + kind + ".tex" + TEX_VERSION)
+            if not texture.startswith(b"TEX\0"):
+                raise ValueError(f"The clear-candle lantern {kind} texture is invalid.")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("game", type=Path, help="Reference DD2 installation with the authored holiday packs")
@@ -125,7 +138,9 @@ def main():
     args = parser.parse_args()
     packs = args.game / "pak_mods"
     tree_pack = packs / "SacredArborLayeredLights.pak"
+    lantern_pack = packs / "BAMageClearCandleLantern.pak"
     effect_count = verify_tree_pack(tree_pack)
+    verify_lantern_pack(lantern_pack)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=args.output.parent) as directory:
         outfit_pack = Path(directory) / "HolidayMage.pak"
@@ -138,6 +153,7 @@ def main():
             release.write(HERE / "preview.png", "preview.png")
             release.write(HERE / "install.py", "install.py")
             release.write(tree_pack, "payload/pak_mods/SacredArborLayeredLights.pak")
+            release.write(lantern_pack, "payload/pak_mods/BAMageClearCandleLantern.pak")
             release.write(outfit_pack, "payload/pak_mods/HolidayMage.pak")
             release.writestr("payload/reframework/data/Transmogify/holiday_mage_materials.json",
                              json.dumps(materials, indent=2) + "\n")

@@ -11,7 +11,7 @@ HERE = Path(__file__).resolve().parent
 PRESET = "Holiday Mage"
 SETTINGS = Path("reframework/data/Transmogify/settings_v4.json")
 SOURCE = Path("reframework/data/Transmogify/holiday_mage_preset.json")
-PACKS = ("HolidayMage.pak", "SacredArborLayeredLights.pak")
+PACKS = ("HolidayMage.pak", "SacredArborLayeredLights.pak", "BAMageClearCandleLantern.pak")
 SECTIONS = ("sets", "setArmorColors", "setEmpty", "setEyes", "setGlow", "setHideSheathed", "setSize")
 
 
