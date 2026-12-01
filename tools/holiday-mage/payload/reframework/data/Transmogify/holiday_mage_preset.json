@@ -1,0 +1,93 @@
+{
+  "sets": {
+    "Accessory\\Mask": "[0005] NPC_BOTH_5",
+    "Archer Weapon": "NONE",
+    "Body": "[0051] Soaring Surcoat",
+    "Cape": "HIDE",
+    "Fighter Weapon": "NONE",
+    "Head": "[2420] NPC_MAL_2420",
+    "Leg": "[5131] Skirmisher's Breeches",
+    "Mage Weapon": "[0783237470] NPC_WEAPON",
+    "Magic Archer Weapon": "NONE",
+    "Shield": "NONE",
+    "Sorcerer Weapon": "[2277566015] Helical Archistaff",
+    "Spearhand Weapon": "[843807730] Favored Branches",
+    "Thief Left Weapon": "NONE",
+    "Thief Right Weapon": "NONE",
+    "Trickster Weapon": "NONE",
+    "Warrior Weapon": "NONE"
+  },
+  "setArmorColors": {
+    "Accessory\\Mask": {
+      "5": {
+        "holidayDetails": true,
+        "theme": "Holiday"
+      }
+    },
+    "Body": {
+      "51": {
+        "holidayDetails": true,
+        "theme": "Holiday"
+      }
+    },
+    "Head": {
+      "2420": {
+        "holidayDetails": true,
+        "theme": "Holiday"
+      }
+    },
+    "Leg": {
+      "5131": {
+        "holidayDetails": true,
+        "theme": "Holiday"
+      }
+    }
+  },
+  "setEmpty": {
+    "Accessory\\Mask": true
+  },
+  "setEyes": {
+    "left": {
+      "b": 0.0037311362102627754,
+      "enabled": true,
+      "g": 0.06296294927597046,
+      "intensity": 0.10000000149011612,
+      "r": 0.011628709733486176
+    },
+    "right": {
+      "b": 0.0037311362102627754,
+      "enabled": true,
+      "g": 0.06296294927597046,
+      "intensity": 0.10000000149011612,
+      "r": 0.011628709733486176
+    },
+    "same": true
+  },
+  "setGlow": {
+    "Mage Weapon": {
+      "b": 0.23358023166656494,
+      "enabled": true,
+      "g": 0.48888885974884033,
+      "intensity": 0.38999998569488525,
+      "r": 0.26762136816978455,
+      "sheathed_intensity": 0.03999999910593033
+    }
+  },
+  "setHideSheathed": {
+    "*": false,
+    "Mage Weapon": false
+  },
+  "setSize": {
+    "Archer Weapon": 100,
+    "Fighter Weapon": 100,
+    "Mage Weapon": 100,
+    "Magic Archer Weapon": 100,
+    "Shield": 100,
+    "Sorcerer Weapon": 100,
+    "Spearhand Weapon": 80,
+    "Thief Left Weapon": 100,
+    "Thief Right Weapon": 100,
+    "Trickster Weapon": 100,
+    "Warrior Weapon": 100
+  }
+}
