@@ -39,7 +39,7 @@ def music(root):
     yield (AUDIO / "library.json").as_posix(), json_bytes(library)
 
 
-def runtime(root, texture_source=None):
+def runtime(root, replacement_overlay=None):
     manifest = read_json(root / CONCEPT / "manifest.json")
     entries = [entry for entry in manifest["entries"] if entry["map"] == MAP]
     scene = manifest["maps"][MAP]
@@ -65,19 +65,27 @@ def runtime(root, texture_source=None):
     packs = sorted(p.relative_to(root) for p in (root / "pak_mods").glob("Bastok*.pak"))
     if Path("pak_mods/BastokStudy_FullQuality.pak") not in packs:
         raise ValueError("The live install is missing Bastok's full-quality archive.")
-    replacements = {}
-    if texture_source is not None:
-        replacements = {Path("pak_mods") / p.name: p for p in texture_source.glob("Bastok*.pak")}
-        if not replacements or replacements.keys() - set(packs):
-            raise ValueError("The full-resolution texture directory must contain matching Bastok PAKs.")
     paths += packs
     for path in (root / NATIVE).rglob("*"):
         relative = path.relative_to(root)
         if (path.is_file() and path.suffix[1:].isdigit() and Path(path.stem).suffix.lower() in NATIVE_TYPES
                 and any("bastok" in part.lower() for part in relative.parts)):
             paths.append(relative)
+    replacements = {}
+    if replacement_overlay is not None:
+        for path in set(paths):
+            replacement = replacement_overlay / path
+            if not replacement.is_file():
+                continue
+            if (path not in packs and (not path.is_relative_to(NATIVE) or not path.name.endswith(".tex.251211553"))
+                    or replacement.stat().st_size != (root / path).stat().st_size):
+                raise ValueError(f"Texture replacement differs from the live file layout: {path}")
+            replacements[path] = replacement
+        overlay_files = {p for p in replacement_overlay.rglob("*") if p.is_file()}
+        if not replacements or overlay_files - set(replacements.values()) - {replacement_overlay / "textures-replaced.tsv"}:
+            raise ValueError("The replacement overlay contains unexpected or unmatched files.")
     for path in sorted(set(paths)):
-        source_root = texture_source if path in replacements else root
+        source_root = replacement_overlay if path in replacements else root
         source = replacements.get(path, root / path).resolve(strict=True)
         if not source.is_relative_to(source_root):
             raise ValueError(f"Runtime resource is outside the game directory: {path}")
@@ -156,14 +164,14 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("game", type=Path)
     parser.add_argument("output", type=Path)
-    parser.add_argument("--texture-source", type=Path, help="Directory containing the full-resolution Bastok PAKs")
+    parser.add_argument("--replacement-overlay", type=Path, help="Replace third-party textures with the original material overlay")
     args = parser.parse_args()
     root, output = args.game.resolve(), args.output.resolve()
     if not (root / "DD2.exe").is_file() or output.exists():
         parser.error("Choose the reference DD2 install and a new output directory.")
     try:
-        texture_source = args.texture_source.resolve(strict=True) if args.texture_source else None
-        audio, overlay = list(music(root)), list(runtime(root, texture_source))
+        replacements = args.replacement_overlay.resolve(strict=True) if args.replacement_overlay else None
+        audio, overlay = list(music(root)), list(runtime(root, replacements))
         inventory = {"format": 2, "archives": {}, "files": {}, "split": {}}
         output.parent.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(prefix=".bastok-", dir=output.parent) as work:

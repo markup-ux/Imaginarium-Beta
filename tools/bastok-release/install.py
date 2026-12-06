@@ -50,6 +50,15 @@ def safe_path(root, name):
     return path
 
 
+def extended_path(path):
+    value = str(path)
+    if value.startswith("\\\\?\\"):
+        return path
+    if value.startswith("\\\\"):
+        return Path("\\\\?\\UNC\\" + value[2:])
+    return Path("\\\\?\\" + value)
+
+
 def unpack(package, inventory, stage=None):
     used = set()
     for name, expected in inventory["archives"].items():
@@ -96,7 +105,8 @@ def make_library_portable(stage, game, inventory):
         if relative in used or relative not in inventory["files"]:
             raise ValueError(f"Missing or duplicate packaged audio reference: {name}")
         used.add(relative)
-        track["file"] = str(safe_path(game, relative))
+        safe_path(extended_path(game), relative)
+        track["file"] = str(game / relative)
     library_path.write_text(json.dumps(library, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
@@ -130,14 +140,15 @@ def install(package, inventory, game):
     )
     if re.search(r"^DD2\.exe\s", processes, re.IGNORECASE | re.MULTILINE):
         raise ValueError("Close Dragon's Dogma 2 before installing Bastok.")
-    with tempfile.TemporaryDirectory(prefix=".bastok-install-", dir=game) as work:
+    destination = extended_path(game)
+    with tempfile.TemporaryDirectory(prefix=".bastok-install-", dir=destination) as work:
         stage = Path(work)
         unpack(package, inventory, stage)
         join_split_paks(stage, inventory)
         make_library_portable(stage, game, inventory)
         pending = []
         for name, record in inventory["files"].items():
-            source, target = stage / name, safe_path(game, name)
+            source, target = stage / name, safe_path(destination, name)
             if target.exists():
                 if not target.is_file():
                     raise ValueError(f"Install path already exists as a directory: {target}")
