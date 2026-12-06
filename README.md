@@ -1,14 +1,17 @@
 # Imaginarium Beta
 
-Imaginarium Beta is a Dragon’s Dogma 2 mod project for the Steam PC edition. The source release includes the Main and Spaceship map runtimes, Scholar and current Skill Maker loadouts, original gameplay scripts, and portable settings. The dependency inventory records the remaining scripts, native plugins, and asset packs used in the reference installation.
+Imaginarium Beta is a Dragon’s Dogma 2 mod project for the Steam PC edition. It includes playable map projects, Scholar and current Skill Maker loadouts, original gameplay scripts, and portable settings. The dependency inventory records the scripts, native plugins, and asset packs used in the reference installation.
+
+## Maps
+
+- **Bastok.** Explore the terrace, aquarium, and streets in the local Bastok study. The current build includes the 41-track jukebox. The public map download is pending permission for the imported city mesh. [Bastok map guide](maps/bastok/INSTALL.md)
+- **Spaceship.** Explore the ship’s decks, upper-floor arena, and reactive water. Enter through **Script Generated UI → Concept Zones → MyProject2 — Spaceship**. [Spaceship map guide](maps/spaceship/INSTALL.md) · [Windows download](https://github.com/markup-ux/Imaginarium-Beta/releases/tag/spaceship-v1.0.0)
+- **Main.** Enter through **Script Generated UI → Concept Zones → Main** from stable outdoor ground. Use **Return to ground** when leaving.
 
 ## Find your way around
 
 - **Scholar spells and controls.** Press **Insert** and open **Script Generated UI → Skill Maker → Skillsets**. Choose **Scholar** for the saved spellbook or **Imaginarium Current** for the reference loadout. Enable the adjacent controls **Load** checkbox before loading the skillset. See the [Scholar guide](SCHOLAR.md) for spell bindings and dependencies.
 - **Holiday Mage.** Wear the holiday BAMage outfit, candy cane wand, and clear-candle lantern, then visit Sacred Arbor for the 3D Christmas lights and showcase camera. [Download Holiday Mage](https://github.com/markup-ux/Imaginarium-Beta/releases/tag/holiday-mage-v1.0.1) · [Outfit preview and setup](tools/holiday-mage/README.md)
-- **Main map.** Open **Script Generated UI → Concept Zones → Main** from stable outdoor ground. Use **Return to ground** when leaving.
-- **Spaceship map.** Download the [Windows Spaceship release](https://github.com/markup-ux/Imaginarium-Beta/releases/tag/spaceship-v1.0.0) for the compiled map, REFramework for DD2, and the installer. Follow the [installation guide](tools/spaceship-release/INSTALL.md), then open **Script Generated UI → Concept Zones → MyProject2 — Spaceship** from stable outdoor ground. Use **Return to ground** when leaving.
-- **Bastok study.** The [Bastok packaging and installation guide](tools/bastok-release/INSTALL.md) covers the local release candidate and its 41-track soundtrack.
 - **FX import.** Bring exported meshes, textures, and sound from another game into DD2. Homecoming’s Ice Control is the reference implementation tested in game. [General FX importer](tools/fx-import/README.md) · [Homecoming adapter and power catalog](tools/coh-ice-control/README.md)
 - **Other mods.** The [REFramework guide](REFRAMEWORK.md) lists the installed scripts, menu labels, plugin roles, and creator credits. The [reference profile](reframework-profile.json) records the installed files and checksums.
 - **Twinned Keys.** Reset Scripts grants zero keys by default. The **Twinned Keys** panel has a button for explicitly granting two to the current test character.

@@ -10,7 +10,7 @@ import numpy as np
 
 from install import CHUNK
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "motion-library"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools" / "motion-library"))
 from viewer_codecs.pak import Pak, path_hash
 
 

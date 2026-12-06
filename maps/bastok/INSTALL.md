@@ -22,15 +22,15 @@ The soundtrack archive contains the 41 original audio files. It retains the play
 Run this with DD2 closed and pass a fresh output directory:
 
 ```powershell
-python tools/bastok-release/build.py 'D:\SteamLibrary\steamapps\common\Dragons Dogma 2' 'dist/Bastok-reference'
+python maps/bastok/build.py 'D:\SteamLibrary\steamapps\common\Dragons Dogma 2' 'dist/Bastok-reference'
 ```
 
 The reference snapshot uses the live installation's performance-tuned textures. To build with original city materials and an original animated water atlas, install NumPy in your build environment and stage a replacement overlay. The commands below run from the Imaginarium checkout.
 
 ```powershell
 $game = 'D:\SteamLibrary\steamapps\common\Dragons Dogma 2'
-python tools/bastok-release/original_textures.py $game 'dist/Bastok-original-overlay'
-python tools/bastok-release/build.py $game 'dist/Bastok-original' --replacement-overlay 'dist/Bastok-original-overlay'
+python maps/bastok/original_textures.py $game 'dist/Bastok-original-overlay'
+python maps/bastok/build.py $game 'dist/Bastok-original' --replacement-overlay 'dist/Bastok-original-overlay'
 ```
 
 The replacement tool preserves the live map's texture dimensions, formats, mip counts, and atlas timing. Its report lists the loose and packed textures it changed. Both builds copy the 41 audio files byte for byte.
