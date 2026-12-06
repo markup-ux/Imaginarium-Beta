@@ -5,7 +5,7 @@ The reference build is Steam PC build `26256634` with REFramework nightly `49c21
 ## Install and play
 
 1. Install [REFramework for DD2](https://github.com/praydog/REFramework-nightly/releases/tag/nightly-01441-49c21b26d50b23a333e9025743c8d45c46bb460e), [ScriptCore](https://www.nexusmods.com/dragonsdogma2/mods/30), [DD2 Method Library](https://www.nexusmods.com/dragonsdogma2/mods/1574), and the `reframework-io-extend.dll` from [Character Manager](https://www.nexusmods.com/dragonsdogma2/mods/1529).
-2. Close DD2. Keep the map and soundtrack ZIPs, `Bastok-package.json`, and `install.py` in the same folder. With Python 3.9 or later, run the installer against your Steam game directory. Leave enough free space for the installed files and the downloads. The installer verifies the ZIPs and files, then sets the jukebox library paths to your installation.
+2. Close DD2. Keep the map and soundtrack ZIPs, `Bastok-package.json`, and `install.py` from one build in the same folder. With Python 3.9 or later, run the installer against your Steam game directory. Allow extra free space for temporary files when installing the full-resolution archives. The installer verifies the files, rejoins split PAKs, and sets the jukebox library paths to your installation.
 
    ```powershell
    python .\install.py 'D:\SteamLibrary\steamapps\common\Dragons Dogma 2'
@@ -25,6 +25,12 @@ Run this with DD2 closed and pass a fresh output directory:
 python tools/bastok-release/build.py 'D:\SteamLibrary\steamapps\common\Dragons Dogma 2' 'dist/Bastok-reference'
 ```
 
-The tool snapshots compiled PAKs, loose and streaming resources, the Bastok manifest and runtime, and the jukebox as installed. It copies audio files and compiled textures byte for byte. The reference installation and the original source textures are used in place.
+The tool snapshots compiled PAKs, loose and streaming resources, the Bastok manifest and runtime, and the jukebox as installed. This reference installation currently has the texture trial's lighter PAKs active. Build the full-resolution edition from the preserved original PAKs with:
+
+```powershell
+python tools/bastok-release/build.py 'D:\SteamLibrary\steamapps\common\Dragons Dogma 2' 'dist/Bastok-full-resolution' --texture-source '../DD2SceneKit/Bastok Texture Trial/full/pak_mods'
+```
+
+The optional directory supplies the eight original full-resolution PAKs. Both builds copy audio files and compiled textures byte for byte. Oversized PAKs span ZIPs and are restored to their original bytes during installation.
 
 The map ZIPs are a local release candidate. The live material inventory references Megascans and Paragon assets. Confirm that the specific imported assets are licensed for redistribution in a DD2 mod before uploading those ZIPs. The soundtrack is cleared by its creator. A clean in-game pass still needs to verify entry and return, surfaces, collision, the terrace and aquarium, the peoplemover, and jukebox playback.

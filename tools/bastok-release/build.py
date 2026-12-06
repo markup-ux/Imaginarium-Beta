@@ -39,7 +39,7 @@ def music(root):
     yield (AUDIO / "library.json").as_posix(), json_bytes(library)
 
 
-def runtime(root):
+def runtime(root, texture_source=None):
     manifest = read_json(root / CONCEPT / "manifest.json")
     entries = [entry for entry in manifest["entries"] if entry["map"] == MAP]
     scene = manifest["maps"][MAP]
@@ -65,6 +65,11 @@ def runtime(root):
     packs = sorted(p.relative_to(root) for p in (root / "pak_mods").glob("Bastok*.pak"))
     if Path("pak_mods/BastokStudy_FullQuality.pak") not in packs:
         raise ValueError("The live install is missing Bastok's full-quality archive.")
+    replacements = {}
+    if texture_source is not None:
+        replacements = {Path("pak_mods") / p.name: p for p in texture_source.glob("Bastok*.pak")}
+        if not replacements or replacements.keys() - set(packs):
+            raise ValueError("The full-resolution texture directory must contain matching Bastok PAKs.")
     paths += packs
     for path in (root / NATIVE).rglob("*"):
         relative = path.relative_to(root)
@@ -72,8 +77,9 @@ def runtime(root):
                 and any("bastok" in part.lower() for part in relative.parts)):
             paths.append(relative)
     for path in sorted(set(paths)):
-        source = (root / path).resolve(strict=True)
-        if not source.is_relative_to(root):
+        source_root = texture_source if path in replacements else root
+        source = replacements.get(path, root / path).resolve(strict=True)
+        if not source.is_relative_to(source_root):
             raise ValueError(f"Runtime resource is outside the game directory: {path}")
         yield path.as_posix(), source
 
@@ -81,15 +87,31 @@ def runtime(root):
 def write_parts(stage, group, files, inventory):
     def size(item):
         _, source = item
-        return len(source) if isinstance(source, bytes) else source.stat().st_size
+        if isinstance(source, bytes):
+            return len(source)
+        if isinstance(source, tuple):
+            return source[2]
+        return source.stat().st_size
 
+    entries = []
+    for destination, source in files:
+        length = size((destination, source))
+        if length <= MAX_PART:
+            entries.append((destination, source))
+            continue
+        if not destination.startswith("pak_mods/") or not destination.endswith(".pak"):
+            raise ValueError(f"Only oversized PAKs can be split across release archives: {destination}")
+        keys = []
+        for index, offset in enumerate(range(0, length, MAX_PART), 1):
+            name = f"{destination}.bastok-part{index:02d}"
+            keys.append(name)
+            entries.append((name, (source, offset, min(MAX_PART, length - offset))))
+        inventory["split"][destination] = keys
     batch = []
     total = 0
     part = 0
-    for item in sorted(files, key=lambda file: (-size(file), file[0])):
+    for item in sorted(entries, key=lambda file: (-size(file), file[0])):
         length = size(item)
-        if length > MAX_PART:
-            raise ValueError(f"Single asset exceeds the release upload limit: {item[0]}")
         if batch and total + length > MAX_PART:
             part += 1
             write_part(stage, f"Bastok-{group}-{part:02d}.zip", batch, inventory)
@@ -106,11 +128,22 @@ def write_part(stage, name, batch, inventory):
     with ZipFile(stage / name, "x", compression=ZIP_STORED) as archive:
         for destination, source in batch:
             checksum = sha256()
+            offset = 0
+            if isinstance(source, tuple):
+                source, offset, length = source
+            else:
+                length = len(source) if isinstance(source, bytes) else source.stat().st_size
             data = BytesIO(source) if isinstance(source, bytes) else source.open("rb")
             with data, archive.open(destination, "w") as target:
-                while chunk := data.read(1024 * 1024):
+                data.seek(offset)
+                remaining = length
+                while remaining:
+                    chunk = data.read(min(1024 * 1024, remaining))
+                    if not chunk:
+                        raise ValueError(f"Source changed during packaging: {destination}")
                     target.write(chunk)
                     checksum.update(chunk)
+                    remaining -= len(chunk)
             member = archive.getinfo(destination)
             inventory["files"][destination] = {"sha256": checksum.hexdigest(), "size": member.file_size, "zip": name}
     if (stage / name).stat().st_size >= 2**31:
@@ -123,13 +156,15 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("game", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--texture-source", type=Path, help="Directory containing the full-resolution Bastok PAKs")
     args = parser.parse_args()
     root, output = args.game.resolve(), args.output.resolve()
     if not (root / "DD2.exe").is_file() or output.exists():
         parser.error("Choose the reference DD2 install and a new output directory.")
     try:
-        audio, overlay = list(music(root)), list(runtime(root))
-        inventory = {"format": 1, "archives": {}, "files": {}}
+        texture_source = args.texture_source.resolve(strict=True) if args.texture_source else None
+        audio, overlay = list(music(root)), list(runtime(root, texture_source))
+        inventory = {"format": 2, "archives": {}, "files": {}, "split": {}}
         output.parent.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(prefix=".bastok-", dir=output.parent) as work:
             stage = Path(work) / "package"

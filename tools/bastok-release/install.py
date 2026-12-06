@@ -100,6 +100,27 @@ def make_library_portable(stage, game, inventory):
     library_path.write_text(json.dumps(library, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def join_split_paks(stage, inventory):
+    files = inventory["files"]
+    for name, parts in inventory.get("split", {}).items():
+        if (not re.fullmatch(r"pak_mods/Bastok[A-Za-z0-9_]+\.pak", name)
+                or name in files or len(parts) < 2):
+            raise ValueError(f"Invalid split PAK: {name}")
+        checksum = sha256()
+        with safe_path(stage, name).open("xb") as target:
+            for index, part in enumerate(parts, 1):
+                if part != f"{name}.bastok-part{index:02d}" or part not in files:
+                    raise ValueError(f"Invalid or missing segment for {name}: {part}")
+                source = safe_path(stage, part)
+                with source.open("rb") as data:
+                    while chunk := data.read(CHUNK):
+                        target.write(chunk)
+                        checksum.update(chunk)
+                source.unlink()
+                del files[part]
+        files[name] = {"sha256": checksum.hexdigest()}
+
+
 def install(package, inventory, game):
     missing = [name for name in REQUIRED if not safe_path(game, name).is_file()]
     if missing:
@@ -112,6 +133,7 @@ def install(package, inventory, game):
     with tempfile.TemporaryDirectory(prefix=".bastok-install-", dir=game) as work:
         stage = Path(work)
         unpack(package, inventory, stage)
+        join_split_paks(stage, inventory)
         make_library_portable(stage, game, inventory)
         pending = []
         for name, record in inventory["files"].items():
@@ -150,7 +172,7 @@ def main():
         if not args.verify and (args.game is None or not args.game.resolve().is_dir()):
             raise ValueError("Choose your Windows DD2 installation directory or use --verify.")
         inventory = read_json(args.package / "Bastok-package.json")
-        if inventory["format"] != 1 or not inventory["archives"] or LIBRARY not in inventory["files"]:
+        if inventory["format"] not in {1, 2} or not inventory["archives"] or LIBRARY not in inventory["files"]:
             raise ValueError("Invalid Bastok package inventory.")
         if args.verify:
             unpack(args.package, inventory)
