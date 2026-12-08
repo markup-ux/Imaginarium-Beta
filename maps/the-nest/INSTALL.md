@@ -1,6 +1,6 @@
 # The Nest for Dragon’s Dogma 2
 
-The Nest is a mountain wildlife sanctuary built around an old gemstone mine. Climb through gardens, crystal galleries and waterfalls to the summit terraces, where adult and young griffins share four nesting sites.
+The Nest is a mountain wildlife sanctuary built around an old gemstone mine. Climb through gardens, crystal galleries and waterfalls to the summit terraces, where adult and young griffins share four nesting sites. [See the in-game showcase and screenshots](PREVIEW.md).
 
 ## Install the DD2 map
 
