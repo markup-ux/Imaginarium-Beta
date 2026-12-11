@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RollForward>Major</RollForward>
+    <DefaultItemExcludes>$(DefaultItemExcludes);inspect/**</DefaultItemExcludes>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="REE-Lib">
+      <HintPath>..\..\compiler-final-albedos\REE-Lib.dll</HintPath>
+    </Reference>
+    <Reference Include="Standart.Hash.xxHash">
+      <HintPath>..\..\compiler-final-albedos\Standart.Hash.xxHash.dll</HintPath>
+    </Reference>
+    <Reference Include="ZstdSharp">
+      <HintPath>..\..\compiler-final-albedos\ZstdSharp.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

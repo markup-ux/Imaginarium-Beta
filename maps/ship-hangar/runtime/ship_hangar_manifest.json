@@ -1,0 +1,1061 @@
+{
+  "maps": {
+    "ship_hangar": {
+      "parts": [
+        {
+          "name": "cap_gear_detail_000",
+          "min_x": -18.8,
+          "min_z": 47.98,
+          "max_x": -4.45,
+          "max_z": 52.02,
+          "path": "concept_zones/ship_hangar/cap_gear_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/cap_gear_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/cap_gear_detail_000.mdf2"
+        },
+        {
+          "name": "cap_gear_detail_001",
+          "min_x": 9.95,
+          "min_z": 49.68,
+          "max_x": 11.05,
+          "max_z": 50.32,
+          "path": "concept_zones/ship_hangar/cap_gear_detail_001",
+          "mesh_path": "concept_zones/ship_hangar/cap_gear_detail_001.mesh",
+          "material_path": "concept_zones/ship_hangar/cap_gear_detail_001.mdf2"
+        },
+        {
+          "name": "cap_hull_detail_000",
+          "min_x": -17.2,
+          "min_z": 38.6,
+          "max_x": 16.8,
+          "max_z": 61.4,
+          "path": "concept_zones/ship_hangar/cap_hull_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/cap_hull_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/cap_hull_detail_000.mdf2"
+        },
+        {
+          "name": "cap_hull_detail_001",
+          "min_x": -6,
+          "min_z": 48.6,
+          "max_x": 14.4,
+          "max_z": 51.4,
+          "path": "concept_zones/ship_hangar/cap_hull_detail_001",
+          "mesh_path": "concept_zones/ship_hangar/cap_hull_detail_001.mesh",
+          "material_path": "concept_zones/ship_hangar/cap_hull_detail_001.mdf2"
+        },
+        {
+          "name": "cap_window_detail_000",
+          "min_x": -3,
+          "min_z": 47.52,
+          "max_x": 11,
+          "max_z": 52.48,
+          "path": "concept_zones/ship_hangar/cap_window_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/cap_window_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/cap_window_detail_000.mdf2"
+        },
+        {
+          "name": "capital_ceil_detail_000",
+          "min_x": -26,
+          "min_z": 15.35,
+          "max_x": 26,
+          "max_z": 84,
+          "path": "concept_zones/ship_hangar/capital_ceil_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/capital_ceil_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/capital_ceil_detail_000.mdf2"
+        },
+        {
+          "name": "capital_floor_detail_000",
+          "min_x": -26,
+          "min_z": 16,
+          "max_x": 26,
+          "max_z": 84,
+          "path": "concept_zones/ship_hangar/capital_floor_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/capital_floor_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/capital_floor_detail_000.mdf2"
+        },
+        {
+          "name": "capital_wall_detail_000",
+          "min_x": -26,
+          "min_z": 16,
+          "max_x": 26,
+          "max_z": 84,
+          "path": "concept_zones/ship_hangar/capital_wall_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/capital_wall_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/capital_wall_detail_000.mdf2"
+        },
+        {
+          "name": "caution_detail_000",
+          "min_x": -66,
+          "min_z": -55.26,
+          "max_x": 57.2,
+          "max_z": 23.15,
+          "path": "concept_zones/ship_hangar/caution_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/caution_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/caution_detail_000.mdf2"
+        },
+        {
+          "name": "caution_detail_001",
+          "min_x": -48.376045,
+          "min_z": 21.6,
+          "max_x": -37.811867,
+          "max_z": 109.82577,
+          "path": "concept_zones/ship_hangar/caution_detail_001",
+          "mesh_path": "concept_zones/ship_hangar/caution_detail_001.mesh",
+          "material_path": "concept_zones/ship_hangar/caution_detail_001.mdf2"
+        },
+        {
+          "name": "caution_detail_002",
+          "min_x": 0.74,
+          "min_z": -58.75,
+          "max_x": 48.8,
+          "max_z": -24.14,
+          "path": "concept_zones/ship_hangar/caution_detail_002",
+          "mesh_path": "concept_zones/ship_hangar/caution_detail_002.mesh",
+          "material_path": "concept_zones/ship_hangar/caution_detail_002.mdf2"
+        },
+        {
+          "name": "caution_detail_003",
+          "min_x": -0.8,
+          "min_z": 11.25,
+          "max_x": 58.8,
+          "max_z": 56.7,
+          "path": "concept_zones/ship_hangar/caution_detail_003",
+          "mesh_path": "concept_zones/ship_hangar/caution_detail_003.mesh",
+          "material_path": "concept_zones/ship_hangar/caution_detail_003.mdf2"
+        },
+        {
+          "name": "deck_detail_000",
+          "min_x": -82,
+          "min_z": 8,
+          "max_x": 36,
+          "max_z": 32,
+          "path": "concept_zones/ship_hangar/deck_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/deck_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/deck_detail_000.mdf2"
+        },
+        {
+          "name": "depot_ceil_detail_000",
+          "min_x": -62,
+          "min_z": 84,
+          "max_x": -26,
+          "max_z": 118,
+          "path": "concept_zones/ship_hangar/depot_ceil_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/depot_ceil_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/depot_ceil_detail_000.mdf2"
+        },
+        {
+          "name": "depot_floor_detail_000",
+          "min_x": -62,
+          "min_z": 84,
+          "max_x": -26,
+          "max_z": 118,
+          "path": "concept_zones/ship_hangar/depot_floor_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/depot_floor_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/depot_floor_detail_000.mdf2"
+        },
+        {
+          "name": "depot_wall_detail_000",
+          "min_x": -62,
+          "min_z": 84,
+          "max_x": -26,
+          "max_z": 118,
+          "path": "concept_zones/ship_hangar/depot_wall_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/depot_wall_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/depot_wall_detail_000.mdf2"
+        },
+        {
+          "name": "drop_ceil_detail_000",
+          "min_x": 26,
+          "min_z": -40,
+          "max_x": 68,
+          "max_z": 0,
+          "path": "concept_zones/ship_hangar/drop_ceil_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/drop_ceil_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/drop_ceil_detail_000.mdf2"
+        },
+        {
+          "name": "drop_floor_detail_000",
+          "min_x": 26,
+          "min_z": -40,
+          "max_x": 68,
+          "max_z": 0,
+          "path": "concept_zones/ship_hangar/drop_floor_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/drop_floor_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/drop_floor_detail_000.mdf2"
+        },
+        {
+          "name": "drop_wall_detail_000",
+          "min_x": 26,
+          "min_z": -40,
+          "max_x": 68,
+          "max_z": 0,
+          "path": "concept_zones/ship_hangar/drop_wall_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/drop_wall_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/drop_wall_detail_000.mdf2"
+        },
+        {
+          "name": "fluor_ceil_detail_000",
+          "min_x": 26,
+          "min_z": 42,
+          "max_x": 58,
+          "max_z": 72,
+          "path": "concept_zones/ship_hangar/fluor_ceil_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/fluor_ceil_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/fluor_ceil_detail_000.mdf2"
+        },
+        {
+          "name": "fluor_floor_detail_000",
+          "min_x": 26,
+          "min_z": 42,
+          "max_x": 58,
+          "max_z": 72,
+          "path": "concept_zones/ship_hangar/fluor_floor_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/fluor_floor_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/fluor_floor_detail_000.mdf2"
+        },
+        {
+          "name": "fluor_wall_detail_000",
+          "min_x": 26,
+          "min_z": 42,
+          "max_x": 58,
+          "max_z": 72,
+          "path": "concept_zones/ship_hangar/fluor_wall_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/fluor_wall_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/fluor_wall_detail_000.mdf2"
+        },
+        {
+          "name": "gantry_detail_000",
+          "min_x": -68,
+          "min_z": -38,
+          "max_x": 64,
+          "max_z": 48,
+          "path": "concept_zones/ship_hangar/gantry_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/gantry_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/gantry_detail_000.mdf2"
+        },
+        {
+          "name": "gantry_floor_detail_000",
+          "min_x": -68,
+          "min_z": -38,
+          "max_x": -16,
+          "max_z": 48,
+          "path": "concept_zones/ship_hangar/gantry_floor_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/gantry_floor_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/gantry_floor_detail_000.mdf2"
+        },
+        {
+          "name": "gantry_wall_detail_000",
+          "min_x": -68,
+          "min_z": -38,
+          "max_x": -16.2,
+          "max_z": 48,
+          "path": "concept_zones/ship_hangar/gantry_wall_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/gantry_wall_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/gantry_wall_detail_000.mdf2"
+        },
+        {
+          "name": "glass_detail_000",
+          "min_x": -45.351215,
+          "min_z": -56.41561,
+          "max_x": -30.7,
+          "max_z": -18.729801,
+          "path": "concept_zones/ship_hangar/glass_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/glass_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/glass_detail_000.mdf2"
+        },
+        {
+          "name": "glass_detail_001",
+          "min_x": -46.67308,
+          "min_z": 25.584389,
+          "max_x": -40.6,
+          "max_z": 63.4,
+          "path": "concept_zones/ship_hangar/glass_detail_001",
+          "mesh_path": "concept_zones/ship_hangar/glass_detail_001.mesh",
+          "material_path": "concept_zones/ship_hangar/glass_detail_001.mdf2"
+        },
+        {
+          "name": "glass_detail_002",
+          "min_x": -0.39944375,
+          "min_z": -58.66574,
+          "max_x": 56.4,
+          "max_z": -0.65,
+          "path": "concept_zones/ship_hangar/glass_detail_002",
+          "mesh_path": "concept_zones/ship_hangar/glass_detail_002.mesh",
+          "material_path": "concept_zones/ship_hangar/glass_detail_002.mdf2"
+        },
+        {
+          "name": "glass_detail_003",
+          "min_x": -0.39944375,
+          "min_z": -0.02,
+          "max_x": 54.35,
+          "max_z": 56.41561,
+          "path": "concept_zones/ship_hangar/glass_detail_003",
+          "mesh_path": "concept_zones/ship_hangar/glass_detail_003.mesh",
+          "material_path": "concept_zones/ship_hangar/glass_detail_003.mdf2"
+        },
+        {
+          "name": "hall_floor_detail_000",
+          "min_x": -16,
+          "min_z": -14,
+          "max_x": 16,
+          "max_z": 16,
+          "path": "concept_zones/ship_hangar/hall_floor_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/hall_floor_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/hall_floor_detail_000.mdf2"
+        },
+        {
+          "name": "hall_frame_detail_000",
+          "min_x": -14.5,
+          "min_z": -12,
+          "max_x": 14.5,
+          "max_z": 14,
+          "path": "concept_zones/ship_hangar/hall_frame_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/hall_frame_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/hall_frame_detail_000.mdf2"
+        },
+        {
+          "name": "hall_wall_detail_000",
+          "min_x": -16,
+          "min_z": -14,
+          "max_x": 16,
+          "max_z": 16,
+          "path": "concept_zones/ship_hangar/hall_wall_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/hall_wall_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/hall_wall_detail_000.mdf2"
+        },
+        {
+          "name": "hull_black_detail_000",
+          "min_x": -54.202797,
+          "min_z": -57.1,
+          "max_x": -0.35,
+          "max_z": -18.533365,
+          "path": "concept_zones/ship_hangar/hull_black_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/hull_black_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_black_detail_000.mdf2"
+        },
+        {
+          "name": "hull_black_detail_001",
+          "min_x": -77.85,
+          "min_z": -70,
+          "max_x": 60,
+          "max_z": 27,
+          "path": "concept_zones/ship_hangar/hull_black_detail_001",
+          "mesh_path": "concept_zones/ship_hangar/hull_black_detail_001.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_black_detail_001.mdf2"
+        },
+        {
+          "name": "hull_black_detail_002",
+          "min_x": -54.235,
+          "min_z": 1.5,
+          "max_x": -1.55,
+          "max_z": 115.52,
+          "path": "concept_zones/ship_hangar/hull_black_detail_002",
+          "mesh_path": "concept_zones/ship_hangar/hull_black_detail_002.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_black_detail_002.mdf2"
+        },
+        {
+          "name": "hull_black_detail_003",
+          "min_x": -55.35,
+          "min_z": 25.2875,
+          "max_x": -41.065,
+          "max_z": 99.66568,
+          "path": "concept_zones/ship_hangar/hull_black_detail_003",
+          "mesh_path": "concept_zones/ship_hangar/hull_black_detail_003.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_black_detail_003.mdf2"
+        },
+        {
+          "name": "hull_black_detail_004",
+          "min_x": -40.82076,
+          "min_z": 107.99421,
+          "max_x": -35.32058,
+          "max_z": 112.46524,
+          "path": "concept_zones/ship_hangar/hull_black_detail_004",
+          "mesh_path": "concept_zones/ship_hangar/hull_black_detail_004.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_black_detail_004.mdf2"
+        },
+        {
+          "name": "hull_black_detail_005",
+          "min_x": -0.38935998,
+          "min_z": -57.895,
+          "max_x": 57.5,
+          "max_z": -18.82729,
+          "path": "concept_zones/ship_hangar/hull_black_detail_005",
+          "mesh_path": "concept_zones/ship_hangar/hull_black_detail_005.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_black_detail_005.mdf2"
+        },
+        {
+          "name": "hull_black_detail_006",
+          "min_x": -1.1408318,
+          "min_z": -59.32,
+          "max_x": 54.535,
+          "max_z": -0.3,
+          "path": "concept_zones/ship_hangar/hull_black_detail_006",
+          "mesh_path": "concept_zones/ship_hangar/hull_black_detail_006.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_black_detail_006.mdf2"
+        },
+        {
+          "name": "hull_black_detail_007",
+          "min_x": -1.35,
+          "min_z": 1.4,
+          "max_x": 49.4,
+          "max_z": 56.7125,
+          "path": "concept_zones/ship_hangar/hull_black_detail_007",
+          "mesh_path": "concept_zones/ship_hangar/hull_black_detail_007.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_black_detail_007.mdf2"
+        },
+        {
+          "name": "hull_blue_detail_000",
+          "min_x": -35.8,
+          "min_z": -61.4,
+          "max_x": -20.8,
+          "max_z": -50.6,
+          "path": "concept_zones/ship_hangar/hull_blue_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/hull_blue_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_blue_detail_000.mdf2"
+        },
+        {
+          "name": "hull_blue_detail_001",
+          "min_x": -11,
+          "min_z": 45.95,
+          "max_x": 9,
+          "max_z": 54.05,
+          "path": "concept_zones/ship_hangar/hull_blue_detail_001",
+          "mesh_path": "concept_zones/ship_hangar/hull_blue_detail_001.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_blue_detail_001.mdf2"
+        },
+        {
+          "name": "hull_blue_detail_002",
+          "min_x": 36.075,
+          "min_z": 47.8,
+          "max_x": 48.9,
+          "max_z": 64.2,
+          "path": "concept_zones/ship_hangar/hull_blue_detail_002",
+          "mesh_path": "concept_zones/ship_hangar/hull_blue_detail_002.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_blue_detail_002.mdf2"
+        },
+        {
+          "name": "hull_orange_detail_000",
+          "min_x": -54.840454,
+          "min_z": -27.999832,
+          "max_x": -44.320126,
+          "max_z": -11.910505,
+          "path": "concept_zones/ship_hangar/hull_orange_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/hull_orange_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_orange_detail_000.mdf2"
+        },
+        {
+          "name": "hull_orange_detail_001",
+          "min_x": -78,
+          "min_z": -27.6,
+          "max_x": 11.4,
+          "max_z": 115.5,
+          "path": "concept_zones/ship_hangar/hull_orange_detail_001",
+          "mesh_path": "concept_zones/ship_hangar/hull_orange_detail_001.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_orange_detail_001.mdf2"
+        },
+        {
+          "name": "hull_red_detail_000",
+          "min_x": -46.85,
+          "min_z": 60.5,
+          "max_x": -41.3,
+          "max_z": 61.85,
+          "path": "concept_zones/ship_hangar/hull_red_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/hull_red_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_red_detail_000.mdf2"
+        },
+        {
+          "name": "hull_red_detail_001",
+          "min_x": -0.75,
+          "min_z": -4.4,
+          "max_x": 0.75,
+          "max_z": 2.31,
+          "path": "concept_zones/ship_hangar/hull_red_detail_001",
+          "mesh_path": "concept_zones/ship_hangar/hull_red_detail_001.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_red_detail_001.mdf2"
+        },
+        {
+          "name": "hull_red_detail_002",
+          "min_x": 37.6,
+          "min_z": 8.55,
+          "max_x": 57.9,
+          "max_z": 66,
+          "path": "concept_zones/ship_hangar/hull_red_detail_002",
+          "mesh_path": "concept_zones/ship_hangar/hull_red_detail_002.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_red_detail_002.mdf2"
+        },
+        {
+          "name": "hull_silver_detail_000",
+          "min_x": -55.15396,
+          "min_z": -21.729408,
+          "max_x": -40.280273,
+          "max_z": -18.282122,
+          "path": "concept_zones/ship_hangar/hull_silver_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/hull_silver_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_silver_detail_000.mdf2"
+        },
+        {
+          "name": "hull_silver_detail_001",
+          "min_x": -55.2,
+          "min_z": 24.874529,
+          "max_x": -40.2,
+          "max_z": 27.125448,
+          "path": "concept_zones/ship_hangar/hull_silver_detail_001",
+          "mesh_path": "concept_zones/ship_hangar/hull_silver_detail_001.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_silver_detail_001.mdf2"
+        },
+        {
+          "name": "hull_silver_detail_002",
+          "min_x": 21.5,
+          "min_z": -64.4,
+          "max_x": 36,
+          "max_z": -51.6,
+          "path": "concept_zones/ship_hangar/hull_silver_detail_002",
+          "mesh_path": "concept_zones/ship_hangar/hull_silver_detail_002.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_silver_detail_002.mdf2"
+        },
+        {
+          "name": "hull_white_detail_000",
+          "min_x": -51.477013,
+          "min_z": -64.2,
+          "max_x": -21.1,
+          "max_z": -18.854828,
+          "path": "concept_zones/ship_hangar/hull_white_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/hull_white_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_white_detail_000.mdf2"
+        },
+        {
+          "name": "hull_white_detail_001",
+          "min_x": -51.45,
+          "min_z": 1.8,
+          "max_x": -1.7,
+          "max_z": 71.2,
+          "path": "concept_zones/ship_hangar/hull_white_detail_001",
+          "mesh_path": "concept_zones/ship_hangar/hull_white_detail_001.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_white_detail_001.mdf2"
+        },
+        {
+          "name": "hull_white_detail_002",
+          "min_x": -0.9265562,
+          "min_z": -58.76,
+          "max_x": 54.2,
+          "max_z": 1.45,
+          "path": "concept_zones/ship_hangar/hull_white_detail_002",
+          "mesh_path": "concept_zones/ship_hangar/hull_white_detail_002.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_white_detail_002.mdf2"
+        },
+        {
+          "name": "hull_white_detail_003",
+          "min_x": -2.342587,
+          "min_z": -3.4,
+          "max_x": 77.4,
+          "max_z": 65.35,
+          "path": "concept_zones/ship_hangar/hull_white_detail_003",
+          "mesh_path": "concept_zones/ship_hangar/hull_white_detail_003.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_white_detail_003.mdf2"
+        },
+        {
+          "name": "hull_yellow_detail_000",
+          "min_x": -80.2,
+          "min_z": -32,
+          "max_x": 55.2,
+          "max_z": 112.006134,
+          "path": "concept_zones/ship_hangar/hull_yellow_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/hull_yellow_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/hull_yellow_detail_000.mdf2"
+        },
+        {
+          "name": "interior_detail_000",
+          "min_x": -48.57944,
+          "min_z": -56.9,
+          "max_x": -27.55,
+          "max_z": -18.609488,
+          "path": "concept_zones/ship_hangar/interior_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/interior_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/interior_detail_000.mdf2"
+        },
+        {
+          "name": "interior_detail_001",
+          "min_x": -49.712597,
+          "min_z": 25.1,
+          "max_x": -35.951916,
+          "max_z": 111.5485,
+          "path": "concept_zones/ship_hangar/interior_detail_001",
+          "mesh_path": "concept_zones/ship_hangar/interior_detail_001.mesh",
+          "material_path": "concept_zones/ship_hangar/interior_detail_001.mdf2"
+        },
+        {
+          "name": "interior_detail_002",
+          "min_x": -0.9,
+          "min_z": -59.1,
+          "max_x": 32.6,
+          "max_z": -51.55,
+          "path": "concept_zones/ship_hangar/interior_detail_002",
+          "mesh_path": "concept_zones/ship_hangar/interior_detail_002.mesh",
+          "material_path": "concept_zones/ship_hangar/interior_detail_002.mdf2"
+        },
+        {
+          "name": "interior_detail_003",
+          "min_x": -1.05,
+          "min_z": 2,
+          "max_x": 78,
+          "max_z": 68,
+          "path": "concept_zones/ship_hangar/interior_detail_003",
+          "mesh_path": "concept_zones/ship_hangar/interior_detail_003.mesh",
+          "material_path": "concept_zones/ship_hangar/interior_detail_003.mdf2"
+        },
+        {
+          "name": "lance_paint_detail_000",
+          "min_x": 32.443493,
+          "min_z": 6.58,
+          "max_x": 58.537125,
+          "max_z": 33.42,
+          "path": "concept_zones/ship_hangar/lance_paint_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/lance_paint_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/lance_paint_detail_000.mdf2"
+        },
+        {
+          "name": "light_cyan_detail_000",
+          "min_x": -35.88,
+          "min_z": -56.12,
+          "max_x": -35.6,
+          "max_z": -55.88,
+          "path": "concept_zones/ship_hangar/light_cyan_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/light_cyan_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/light_cyan_detail_000.mdf2"
+        },
+        {
+          "name": "light_cyan_detail_001",
+          "min_x": -46.84681,
+          "min_z": 71.62,
+          "max_x": -36.399303,
+          "max_z": 109.49837,
+          "path": "concept_zones/ship_hangar/light_cyan_detail_001",
+          "mesh_path": "concept_zones/ship_hangar/light_cyan_detail_001.mesh",
+          "material_path": "concept_zones/ship_hangar/light_cyan_detail_001.mdf2"
+        },
+        {
+          "name": "light_cyan_detail_002",
+          "min_x": -58,
+          "min_z": -124.45,
+          "max_x": 60,
+          "max_z": 162.45,
+          "path": "concept_zones/ship_hangar/light_cyan_detail_002",
+          "mesh_path": "concept_zones/ship_hangar/light_cyan_detail_002.mesh",
+          "material_path": "concept_zones/ship_hangar/light_cyan_detail_002.mdf2"
+        },
+        {
+          "name": "light_orange_detail_000",
+          "min_x": -64,
+          "min_z": -59.6,
+          "max_x": -28.8,
+          "max_z": 38.25,
+          "path": "concept_zones/ship_hangar/light_orange_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/light_orange_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/light_orange_detail_000.mdf2"
+        },
+        {
+          "name": "light_orange_detail_001",
+          "min_x": -48.42,
+          "min_z": 24.267181,
+          "max_x": -45.6,
+          "max_z": 27.732819,
+          "path": "concept_zones/ship_hangar/light_orange_detail_001",
+          "mesh_path": "concept_zones/ship_hangar/light_orange_detail_001.mesh",
+          "material_path": "concept_zones/ship_hangar/light_orange_detail_001.mdf2"
+        },
+        {
+          "name": "light_orange_detail_002",
+          "min_x": 31.4,
+          "min_z": -58.9,
+          "max_x": 56.48,
+          "max_z": -19.356972,
+          "path": "concept_zones/ship_hangar/light_orange_detail_002",
+          "mesh_path": "concept_zones/ship_hangar/light_orange_detail_002.mesh",
+          "material_path": "concept_zones/ship_hangar/light_orange_detail_002.mdf2"
+        },
+        {
+          "name": "light_red_detail_000",
+          "min_x": -55.39626,
+          "min_z": -56.729515,
+          "max_x": -0.15248615,
+          "max_z": -18.703775,
+          "path": "concept_zones/ship_hangar/light_red_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/light_red_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/light_red_detail_000.mdf2"
+        },
+        {
+          "name": "light_red_detail_001",
+          "min_x": -55.37,
+          "min_z": 25.270487,
+          "max_x": -18.82,
+          "max_z": 62.4,
+          "path": "concept_zones/ship_hangar/light_red_detail_001",
+          "mesh_path": "concept_zones/ship_hangar/light_red_detail_001.mesh",
+          "material_path": "concept_zones/ship_hangar/light_red_detail_001.mdf2"
+        },
+        {
+          "name": "light_red_detail_002",
+          "min_x": -50,
+          "min_z": -83.1,
+          "max_x": 57.7,
+          "max_z": 70,
+          "path": "concept_zones/ship_hangar/light_red_detail_002",
+          "mesh_path": "concept_zones/ship_hangar/light_red_detail_002.mesh",
+          "material_path": "concept_zones/ship_hangar/light_red_detail_002.mdf2"
+        },
+        {
+          "name": "light_red_detail_003",
+          "min_x": 49.37,
+          "min_z": 55.270485,
+          "max_x": 49.37,
+          "max_z": 56.729515,
+          "path": "concept_zones/ship_hangar/light_red_detail_003",
+          "mesh_path": "concept_zones/ship_hangar/light_red_detail_003.mesh",
+          "material_path": "concept_zones/ship_hangar/light_red_detail_003.mdf2"
+        },
+        {
+          "name": "light_white_detail_000",
+          "min_x": -67.55,
+          "min_z": -88.6,
+          "max_x": 64.8,
+          "max_z": 81.4,
+          "path": "concept_zones/ship_hangar/light_white_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/light_white_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/light_white_detail_000.mdf2"
+        },
+        {
+          "name": "light_white_detail_001",
+          "min_x": -50.25,
+          "min_z": 90.25,
+          "max_x": -49.75,
+          "max_z": 114.25,
+          "path": "concept_zones/ship_hangar/light_white_detail_001",
+          "mesh_path": "concept_zones/ship_hangar/light_white_detail_001.mesh",
+          "material_path": "concept_zones/ship_hangar/light_white_detail_001.mdf2"
+        },
+        {
+          "name": "light_white_detail_002",
+          "min_x": -0.65052265,
+          "min_z": -58.84,
+          "max_x": 0.65052265,
+          "max_z": -3.52,
+          "path": "concept_zones/ship_hangar/light_white_detail_002",
+          "mesh_path": "concept_zones/ship_hangar/light_white_detail_002.mesh",
+          "material_path": "concept_zones/ship_hangar/light_white_detail_002.mdf2"
+        },
+        {
+          "name": "pad_floor_detail_000",
+          "min_x": -110,
+          "min_z": -148,
+          "max_x": 100,
+          "max_z": 174,
+          "path": "concept_zones/ship_hangar/pad_floor_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/pad_floor_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/pad_floor_detail_000.mdf2"
+        },
+        {
+          "name": "pad_trim_detail_000",
+          "min_x": -110,
+          "min_z": -148,
+          "max_x": 100,
+          "max_z": 174,
+          "path": "concept_zones/ship_hangar/pad_trim_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/pad_trim_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/pad_trim_detail_000.mdf2"
+        },
+        {
+          "name": "red_ceil_detail_000",
+          "min_x": 16,
+          "min_z": -40,
+          "max_x": 64,
+          "max_z": 42,
+          "path": "concept_zones/ship_hangar/red_ceil_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/red_ceil_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/red_ceil_detail_000.mdf2"
+        },
+        {
+          "name": "red_floor_detail_000",
+          "min_x": 16,
+          "min_z": -40,
+          "max_x": 64,
+          "max_z": 42,
+          "path": "concept_zones/ship_hangar/red_floor_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/red_floor_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/red_floor_detail_000.mdf2"
+        },
+        {
+          "name": "red_wall_detail_000",
+          "min_x": 16.2,
+          "min_z": -40,
+          "max_x": 64,
+          "max_z": 42,
+          "path": "concept_zones/ship_hangar/red_wall_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/red_wall_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/red_wall_detail_000.mdf2"
+        },
+        {
+          "name": "seat_detail_000",
+          "min_x": -45.727196,
+          "min_z": -56.34,
+          "max_x": -30.35,
+          "max_z": -19.20056,
+          "path": "concept_zones/ship_hangar/seat_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/seat_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/seat_detail_000.mdf2"
+        },
+        {
+          "name": "seat_detail_001",
+          "min_x": -51.15,
+          "min_z": 4.8,
+          "max_x": -0.5,
+          "max_z": 115.1,
+          "path": "concept_zones/ship_hangar/seat_detail_001",
+          "mesh_path": "concept_zones/ship_hangar/seat_detail_001.mesh",
+          "material_path": "concept_zones/ship_hangar/seat_detail_001.mdf2"
+        },
+        {
+          "name": "seat_detail_002",
+          "min_x": -0.34,
+          "min_z": -59.05,
+          "max_x": 55.95,
+          "max_z": -20.95,
+          "path": "concept_zones/ship_hangar/seat_detail_002",
+          "mesh_path": "concept_zones/ship_hangar/seat_detail_002.mesh",
+          "material_path": "concept_zones/ship_hangar/seat_detail_002.mdf2"
+        },
+        {
+          "name": "seat_detail_003",
+          "min_x": 0.5,
+          "min_z": 4.8,
+          "max_x": 68,
+          "max_z": 66.5,
+          "path": "concept_zones/ship_hangar/seat_detail_003",
+          "mesh_path": "concept_zones/ship_hangar/seat_detail_003.mesh",
+          "material_path": "concept_zones/ship_hangar/seat_detail_003.mdf2"
+        },
+        {
+          "name": "sky_ceil_detail_000",
+          "min_x": -48,
+          "min_z": -76,
+          "max_x": -8,
+          "max_z": -38,
+          "path": "concept_zones/ship_hangar/sky_ceil_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/sky_ceil_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/sky_ceil_detail_000.mdf2"
+        },
+        {
+          "name": "sky_day_detail_000",
+          "min_x": -12,
+          "min_z": -4,
+          "max_x": 12,
+          "max_z": 11,
+          "path": "concept_zones/ship_hangar/sky_day_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/sky_day_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/sky_day_detail_000.mdf2"
+        },
+        {
+          "name": "sky_dusk_detail_000",
+          "min_x": -51.1,
+          "min_z": -64,
+          "max_x": -22,
+          "max_z": -50,
+          "path": "concept_zones/ship_hangar/sky_dusk_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/sky_dusk_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/sky_dusk_detail_000.mdf2"
+        },
+        {
+          "name": "sky_floor_detail_000",
+          "min_x": -48,
+          "min_z": -76,
+          "max_x": -8,
+          "max_z": -38,
+          "path": "concept_zones/ship_hangar/sky_floor_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/sky_floor_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/sky_floor_detail_000.mdf2"
+        },
+        {
+          "name": "sky_wall_detail_000",
+          "min_x": -48,
+          "min_z": -76,
+          "max_x": -8,
+          "max_z": -38,
+          "path": "concept_zones/ship_hangar/sky_wall_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/sky_wall_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/sky_wall_detail_000.mdf2"
+        },
+        {
+          "name": "structure_detail_000",
+          "min_x": -110.6,
+          "min_z": -148.6,
+          "max_x": 100.6,
+          "max_z": 174.6,
+          "path": "concept_zones/ship_hangar/structure_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/structure_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/structure_detail_000.mdf2"
+        },
+        {
+          "name": "trim_detail_000",
+          "min_x": -61.7,
+          "min_z": -74,
+          "max_x": 64.7,
+          "max_z": 82,
+          "path": "concept_zones/ship_hangar/trim_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/trim_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/trim_detail_000.mdf2"
+        },
+        {
+          "name": "tube_ceil_detail_000",
+          "min_x": -8,
+          "min_z": -90,
+          "max_x": 8,
+          "max_z": -14,
+          "path": "concept_zones/ship_hangar/tube_ceil_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/tube_ceil_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/tube_ceil_detail_000.mdf2"
+        },
+        {
+          "name": "tube_floor_detail_000",
+          "min_x": -8,
+          "min_z": -90,
+          "max_x": 8,
+          "max_z": -14,
+          "path": "concept_zones/ship_hangar/tube_floor_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/tube_floor_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/tube_floor_detail_000.mdf2"
+        },
+        {
+          "name": "tube_wall_detail_000",
+          "min_x": -8,
+          "min_z": -90,
+          "max_x": 8,
+          "max_z": -14,
+          "path": "concept_zones/ship_hangar/tube_wall_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/tube_wall_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/tube_wall_detail_000.mdf2"
+        },
+        {
+          "name": "twin_ceil_detail_000",
+          "min_x": -62,
+          "min_z": 48,
+          "max_x": -26,
+          "max_z": 84,
+          "path": "concept_zones/ship_hangar/twin_ceil_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/twin_ceil_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/twin_ceil_detail_000.mdf2"
+        },
+        {
+          "name": "twin_floor_detail_000",
+          "min_x": -62,
+          "min_z": 48,
+          "max_x": -26,
+          "max_z": 84,
+          "path": "concept_zones/ship_hangar/twin_floor_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/twin_floor_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/twin_floor_detail_000.mdf2"
+        },
+        {
+          "name": "twin_wall_detail_000",
+          "min_x": -62,
+          "min_z": 48,
+          "max_x": -26,
+          "max_z": 84,
+          "path": "concept_zones/ship_hangar/twin_wall_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/twin_wall_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/twin_wall_detail_000.mdf2"
+        },
+        {
+          "name": "vault_ceil_detail_000",
+          "min_x": 8,
+          "min_z": -76,
+          "max_x": 68,
+          "max_z": -40,
+          "path": "concept_zones/ship_hangar/vault_ceil_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/vault_ceil_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/vault_ceil_detail_000.mdf2"
+        },
+        {
+          "name": "vault_floor_detail_000",
+          "min_x": 8,
+          "min_z": -76,
+          "max_x": 68,
+          "max_z": -40,
+          "path": "concept_zones/ship_hangar/vault_floor_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/vault_floor_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/vault_floor_detail_000.mdf2"
+        },
+        {
+          "name": "vault_wall_detail_000",
+          "min_x": 8,
+          "min_z": -76,
+          "max_x": 68,
+          "max_z": -40,
+          "path": "concept_zones/ship_hangar/vault_wall_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/vault_wall_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/vault_wall_detail_000.mdf2"
+        },
+        {
+          "name": "wall_dark_detail_000",
+          "min_x": -7.55,
+          "min_z": -86,
+          "max_x": 7.55,
+          "max_z": -18.52,
+          "path": "concept_zones/ship_hangar/wall_dark_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/wall_dark_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/wall_dark_detail_000.mdf2"
+        },
+        {
+          "name": "wall_white_detail_000",
+          "min_x": -16,
+          "min_z": -86,
+          "max_x": 78,
+          "max_z": 68,
+          "path": "concept_zones/ship_hangar/wall_white_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/wall_white_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/wall_white_detail_000.mdf2"
+        },
+        {
+          "name": "wet_ceil_detail_000",
+          "min_x": -68,
+          "min_z": -38,
+          "max_x": -26,
+          "max_z": 0,
+          "path": "concept_zones/ship_hangar/wet_ceil_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/wet_ceil_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/wet_ceil_detail_000.mdf2"
+        },
+        {
+          "name": "wet_floor_detail_000",
+          "min_x": -68,
+          "min_z": -38,
+          "max_x": -26,
+          "max_z": 0,
+          "path": "concept_zones/ship_hangar/wet_floor_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/wet_floor_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/wet_floor_detail_000.mdf2"
+        },
+        {
+          "name": "wet_wall_detail_000",
+          "min_x": -68,
+          "min_z": -38,
+          "max_x": -26,
+          "max_z": 0,
+          "path": "concept_zones/ship_hangar/wet_wall_detail_000",
+          "mesh_path": "concept_zones/ship_hangar/wet_wall_detail_000.mesh",
+          "material_path": "concept_zones/ship_hangar/wet_wall_detail_000.mdf2"
+        }
+      ],
+      "collision": "concept_zones/ship_hangar/ship_hangar.mcol.29030",
+      "floor_prefab": "concept_zones/ship_hangar/ship_hangar-floor.pfb",
+      "local_lighting": "concept_zones/ship-hangar-lighting.json",
+      "terrace_seats": "concept_zones/ship-hangar-seats.json"
+    }
+  },
+  "entries": [
+    {
+      "name": "Ship Hangar",
+      "map": "ship_hangar",
+      "x": 0.0,
+      "y": 0.0,
+      "z": -11.0
+    }
+  ]
+}

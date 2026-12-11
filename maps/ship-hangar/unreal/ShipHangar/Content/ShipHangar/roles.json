@@ -1,0 +1,338 @@
+[
+  {
+    "role": "deck",
+    "texture": "deck.png",
+    "mesh": "deck.glb",
+    "bytes": 79930
+  },
+  {
+    "role": "structure",
+    "texture": "structure.png",
+    "mesh": "structure.glb",
+    "bytes": 24840
+  },
+  {
+    "role": "gantry",
+    "texture": "gantry.png",
+    "mesh": "gantry.glb",
+    "bytes": 23850
+  },
+  {
+    "role": "wall_white",
+    "texture": "wall_white.png",
+    "mesh": "wall_white.glb",
+    "bytes": 24813
+  },
+  {
+    "role": "hall_floor",
+    "texture": "hall_floor.png",
+    "mesh": "hall_floor.glb",
+    "bytes": 79992
+  },
+  {
+    "role": "hall_wall",
+    "texture": "hall_wall.png",
+    "mesh": "hall_wall.glb",
+    "bytes": 24932
+  },
+  {
+    "role": "hall_frame",
+    "texture": "hall_frame.png",
+    "mesh": "hall_frame.glb",
+    "bytes": 24943
+  },
+  {
+    "role": "capital_floor",
+    "texture": "capital_floor.png",
+    "mesh": "capital_floor.glb",
+    "bytes": 79932
+  },
+  {
+    "role": "capital_wall",
+    "texture": "capital_wall.png",
+    "mesh": "capital_wall.glb",
+    "bytes": 24824
+  },
+  {
+    "role": "capital_ceil",
+    "texture": "capital_ceil.png",
+    "mesh": "capital_ceil.glb",
+    "bytes": 23805
+  },
+  {
+    "role": "gantry_floor",
+    "texture": "gantry_floor.png",
+    "mesh": "gantry_floor.glb",
+    "bytes": 79940
+  },
+  {
+    "role": "gantry_wall",
+    "texture": "gantry_wall.png",
+    "mesh": "gantry_wall.glb",
+    "bytes": 24851
+  },
+  {
+    "role": "wet_floor",
+    "texture": "wet_floor.png",
+    "mesh": "wet_floor.glb",
+    "bytes": 79778
+  },
+  {
+    "role": "wet_wall",
+    "texture": "wet_wall.png",
+    "mesh": "wet_wall.glb",
+    "bytes": 24865
+  },
+  {
+    "role": "wet_ceil",
+    "texture": "wet_ceil.png",
+    "mesh": "wet_ceil.glb",
+    "bytes": 23578
+  },
+  {
+    "role": "twin_floor",
+    "texture": "twin_floor.png",
+    "mesh": "twin_floor.glb",
+    "bytes": 79970
+  },
+  {
+    "role": "twin_wall",
+    "texture": "twin_wall.png",
+    "mesh": "twin_wall.glb",
+    "bytes": 24815
+  },
+  {
+    "role": "twin_ceil",
+    "texture": "twin_ceil.png",
+    "mesh": "twin_ceil.glb",
+    "bytes": 23608
+  },
+  {
+    "role": "depot_floor",
+    "texture": "depot_floor.png",
+    "mesh": "depot_floor.glb",
+    "bytes": 79972
+  },
+  {
+    "role": "depot_wall",
+    "texture": "depot_wall.png",
+    "mesh": "depot_wall.glb",
+    "bytes": 24842
+  },
+  {
+    "role": "depot_ceil",
+    "texture": "depot_ceil.png",
+    "mesh": "depot_ceil.glb",
+    "bytes": 23639
+  },
+  {
+    "role": "red_floor",
+    "texture": "red_floor.png",
+    "mesh": "red_floor.glb",
+    "bytes": 80052
+  },
+  {
+    "role": "red_wall",
+    "texture": "red_wall.png",
+    "mesh": "red_wall.glb",
+    "bytes": 24871
+  },
+  {
+    "role": "red_ceil",
+    "texture": "red_ceil.png",
+    "mesh": "red_ceil.glb",
+    "bytes": 23678
+  },
+  {
+    "role": "fluor_floor",
+    "texture": "fluor_floor.png",
+    "mesh": "fluor_floor.glb",
+    "bytes": 80009
+  },
+  {
+    "role": "fluor_wall",
+    "texture": "fluor_wall.png",
+    "mesh": "fluor_wall.glb",
+    "bytes": 24875
+  },
+  {
+    "role": "fluor_ceil",
+    "texture": "fluor_ceil.png",
+    "mesh": "fluor_ceil.glb",
+    "bytes": 23687
+  },
+  {
+    "role": "drop_floor",
+    "texture": "drop_floor.png",
+    "mesh": "drop_floor.glb",
+    "bytes": 80014
+  },
+  {
+    "role": "drop_wall",
+    "texture": "drop_wall.png",
+    "mesh": "drop_wall.glb",
+    "bytes": 24781
+  },
+  {
+    "role": "drop_ceil",
+    "texture": "drop_ceil.png",
+    "mesh": "drop_ceil.glb",
+    "bytes": 23648
+  },
+  {
+    "role": "tube_wall",
+    "texture": "tube_wall.png",
+    "mesh": "tube_wall.glb",
+    "bytes": 24900
+  },
+  {
+    "role": "tube_ceil",
+    "texture": "tube_ceil.png",
+    "mesh": "tube_ceil.glb",
+    "bytes": 23720
+  },
+  {
+    "role": "vault_floor",
+    "texture": "vault_floor.png",
+    "mesh": "vault_floor.glb",
+    "bytes": 79915
+  },
+  {
+    "role": "vault_wall",
+    "texture": "vault_wall.png",
+    "mesh": "vault_wall.glb",
+    "bytes": 24808
+  },
+  {
+    "role": "vault_ceil",
+    "texture": "vault_ceil.png",
+    "mesh": "vault_ceil.glb",
+    "bytes": 23668
+  },
+  {
+    "role": "sky_floor",
+    "texture": "sky_floor.png",
+    "mesh": "sky_floor.glb",
+    "bytes": 79913
+  },
+  {
+    "role": "sky_wall",
+    "texture": "sky_wall.png",
+    "mesh": "sky_wall.glb",
+    "bytes": 24966
+  },
+  {
+    "role": "sky_ceil",
+    "texture": "sky_ceil.png",
+    "mesh": "sky_ceil.glb",
+    "bytes": 23627
+  },
+  {
+    "role": "pad_floor",
+    "texture": "pad_floor.png",
+    "mesh": "pad_floor.glb",
+    "bytes": 79887
+  },
+  {
+    "role": "pad_trim",
+    "texture": "pad_trim.png",
+    "mesh": "pad_trim.glb",
+    "bytes": 24843
+  },
+  {
+    "role": "wall_dark",
+    "texture": "wall_dark.png",
+    "mesh": "wall_dark.glb",
+    "bytes": 24819
+  },
+  {
+    "role": "trim",
+    "texture": "trim.png",
+    "mesh": "trim.glb",
+    "bytes": 24823
+  },
+  {
+    "role": "hull_white",
+    "texture": "hull_white.png",
+    "mesh": "hull_white.glb",
+    "bytes": 81594
+  },
+  {
+    "role": "hull_silver",
+    "texture": "hull_silver.png",
+    "mesh": "hull_silver.glb",
+    "bytes": 81086
+  },
+  {
+    "role": "hull_red",
+    "texture": "hull_red.png",
+    "mesh": "hull_red.glb",
+    "bytes": 80131
+  },
+  {
+    "role": "hull_orange",
+    "texture": "hull_orange.png",
+    "mesh": "hull_orange.glb",
+    "bytes": 80169
+  },
+  {
+    "role": "hull_yellow",
+    "texture": "hull_yellow.png",
+    "mesh": "hull_yellow.glb",
+    "bytes": 80588
+  },
+  {
+    "role": "hull_blue",
+    "texture": "hull_blue.png",
+    "mesh": "hull_blue.glb",
+    "bytes": 81351
+  },
+  {
+    "role": "hull_black",
+    "texture": "hull_black.png",
+    "mesh": "hull_black.glb",
+    "bytes": 80640
+  },
+  {
+    "role": "cap_hull",
+    "texture": "cap_hull.png",
+    "mesh": "cap_hull.glb",
+    "bytes": 81619
+  },
+  {
+    "role": "cap_window",
+    "texture": "cap_window.png",
+    "mesh": "cap_window.glb",
+    "bytes": 77519
+  },
+  {
+    "role": "cap_gear",
+    "texture": "cap_gear.png",
+    "mesh": "cap_gear.glb",
+    "bytes": 81899
+  },
+  {
+    "role": "interior",
+    "texture": "interior.png",
+    "mesh": "interior.glb",
+    "bytes": 22136
+  },
+  {
+    "role": "glass",
+    "texture": "glass.png",
+    "mesh": "glass.glb",
+    "bytes": 77524
+  },
+  {
+    "role": "caution",
+    "texture": "caution.png",
+    "mesh": "caution.glb",
+    "bytes": 21421
+  },
+  {
+    "role": "seat",
+    "texture": "seat.png",
+    "mesh": "seat.glb",
+    "bytes": 23369
+  }
+]
