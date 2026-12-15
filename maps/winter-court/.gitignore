@@ -1,0 +1,14 @@
+# Editor caches and autosaves
+**/DerivedDataCache/
+**/Intermediate/
+**/Saved/
+**/.vs/
+*.blend[0-9]*
+*.blend@
+*.sln
+*.user
+
+# Extract the native release outside of the repository for local edits.
+**/WinterCourt/Content/
+**/SourceArt/
+*.blend

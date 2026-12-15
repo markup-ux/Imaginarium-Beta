@@ -1,0 +1,5 @@
+*.png binary
+*.csv text eol=lf
+*.uproject text eol=lf
+*.ini text eol=lf
+*.ps1 text eol=lf

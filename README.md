@@ -4,6 +4,7 @@ Imaginarium Beta is a Dragon’s Dogma 2 mod project for the Steam PC edition. I
 
 ## Maps
 
+- **Winter Court.** Explore two furnished castles, a music gallery and a dragon landing court. Customize the artwork, animated displays and lighting. [Preview and downloads](maps/winter-court/README.md) · [DD2 installation](maps/winter-court/INSTALL.md) · [Unreal](maps/winter-court/UNREAL.md) · [Blender](maps/winter-court/BLENDER.md) · [Creator Kit](maps/winter-court/CUSTOMIZE.md)
 - **Ship Hangar.** Walk the sci-fi yards and board the ships. Edit every surface texture in the Unreal project. [DD2 installation guide](maps/ship-hangar/INSTALL.md) · [Unreal project](maps/ship-hangar/UNREAL.md)
 - **The Nest.** Ascend through gemstone galleries and mountain gardens to waterfalls, summit terraces, and griffin nurseries. [In-game preview](maps/the-nest/PREVIEW.md) · [DD2 installation guide](maps/the-nest/INSTALL.md) · [Editable Unreal project](maps/the-nest/UNREAL.md) · [Downloads](https://github.com/markup-ux/Imaginarium-Beta/releases/tag/the-nest-v1.0.0)
 - **Bastok.** Explore the terrace, aquarium, and streets in the local Bastok study. The current build includes the 41-track jukebox. The public map download is pending permission for the imported city mesh. [Bastok map guide](maps/bastok/INSTALL.md)
